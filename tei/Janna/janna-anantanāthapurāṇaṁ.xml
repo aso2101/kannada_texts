@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" version="5.0" n="Ananta">
   <teiHeader>
     <fileDesc>
@@ -92,7 +92,7 @@
       <div type="āśvāsaṁ" n="1">
 	<pb n="1"/>
 	<head>prathamāśvāsaṁ</head>
-	<lg n="1">
+	<lg n="1" met="utpalamālike">
           <l>śrīmadanantabōdhadinanantavilōkanadindanantasau</l>
           <l>khyāmr̥tadindanantabaladiṁ tanagādudanantanāmamu</l>
           <l>ddāmadanantakarmajayadiṁ dorevettudu mattanantaji</l>
@@ -110,7 +110,7 @@
           <l>kṣmīcāturmukhabimbadiṁ paramadharmāmbhōjinīsūryarā</l>
           <l>dācāryar dayeyiṁ kalbuge madīyassvāntadiṁ dhvāntamaṁ</l>
 	</lg>
-	<lg n="4">
+	<lg n="4" met="śārdūlavikrīḍitaṁ">
           <l>nyāyajyōtiyanikki meṭṭi kumatathyāntaṅgaḷaṁ muktipā</l>
           <l>thēyaṁ nirmaḷadharmavemba nuḍi bhavyargappinaṁ tōrpupā</l>
           <l>dhyāyargānatanappe nīgenagupādēyaṁ para<note place="bottom" n="1">ka. bare.</note> brahmamiṁ</l>
@@ -123,19 +123,19 @@
           <l>caritamudātta paṭṭiyegaḷoḷ dhr̥tamaunate lōkavārteyoḷ</l>
           <l>dorevaḍedoppe sandaremagīguvaṁ sale sarvasādhugaḷ</l>
 	</lg>
-	<lg n="6">
+	<lg n="6" met="kanda">
           <l>āparamaśrīdr̥ṣṭika</l>
           <l>chāpamanebigisuva sampadakke magade dal</l>
           <l>rūparhatsiddhācā</l>
           <l>ryōpādhyāyākhya sarvasādhustavanaṁ</l>
 	</lg>
-	<lg n="7">
+	<lg n="7" met="śārdūlavikrīḍitaṁ">
           <l>vitrastāri jinēśvaraṁ paramadaivaṁ tanmataṁ jīvarā</l>
           <l>śitrāṇāgamavendu nambuvaduvindācāryarappantanaṁ<note place="bottom" n="1">ga. nambuvarivindācaripintavaṁ,</note></l>
           <l>tattrailōkyapatiṣṭamaṁ kuḍuge samyagdarśanajñānacā</l>
           <l>ritraṅgaḷ paramāmr̥tapraṇayi<note place="bottom" n="2">ga. praṇaya.</note> bhavyaśrēṇigavyākuḷaṁ</l>
 	</lg>
-	<lg n="8">
+	<lg n="8" met="mattēbhavikrīḍitaṁ">
           <l>padavinyāsaviśēṣadoḷ padavilāsaṁ sompuvettirda kā</l>
           <l>vyada meyyoḷ samudāyaśōbhe vinutasyādarthadoḷ madhyabhā</l>
           <l>gada kārtsnyaṁ nayayugyadoḷ nayanabhāvaṁ bhaṅgiyaṁ tāḷi sa</l>
@@ -160,25 +160,25 @@
           <l>sanamēnaḥprakarapraśāsanamanantaiśvaryalakṣmisamā</l>
           <l>sanamujgr̥mbhitanirvr̥tipriyatamānētrāmbujōllāsanaṁ</l>
 	</lg>
-	<lg n="12">
+	<lg n="12" met="mattēbhavikrīḍitaṁ">
           <l>anuyōgapratibhaṅguraṁ nayalatāśiṣṭaṁ dayārṇaprapū</l>
           <l>rṇanijāvāḷamupātabhavyasukhadacchāyaṁ śrutaskandhanū</l>
           <l>tanacūtaṁ sukhalīleyiṁ namage māḍkollōdisuttirke ma</l>
           <l>ttanubaddhaśrutakēvaḷiprakarakīrtiprauḍhavākprauḍhiyaṁ</l>
 	</lg>
-	<lg n="13">
+	<lg n="13" met="śārdūlavikrīḍitaṁ">
           <l>ācārōcitasaṁyamōpakaraṇavyutpādakar gr̥dhrapiṁ</l>
           <l>chācāryar caturaṅgulōddhamanarūhar dhīprabhar koṇḍakuṁ</l>
           <l>dācāryar nr̥panr̥tyavardhitasudharmar śrījaṭāsiṁhaṇaṁ</l>
           <l>dyācāryar dayegeydarakke mage śuddhācārasampattiyaṁ</l>
 	</lg>
-	<lg n="14">
+	<lg n="14" met="kanda">
           <l>sadamaḷadharmada kaṇṇuṁ</l>
           <l>padayugaḷadinesevagatiyumoṭṭe vesargo</l>
           <l>ppidaralte bhūtabaḷi pu</l>
           <l>ppadanta jinasēna vīrasēnācāryar</l>
 	</lg>
-	<lg n="15">
+	<lg n="15" met="kanda">
           <l><note place="bottom" n="1">yaśōdharacarite-padya. 4.</note>gaṇadhararō svāmigaḷō</l>
           <l>guṇadindāmayiye meṟege śuddharememmaṁ</l>
           <l>taṇipuge samantabhadrara</l>
@@ -197,13 +197,13 @@
           <l>ṇandyacāryādimuniparākārga</l>
           <l>ṇandyarpr̥thiviyoḷagellaṁ</l>
 	</lg>
-	<lg n="18">
+	<lg n="18" met="kanda">
           <l>guṇacandraṁ taividyā</l>
           <l>graṇi ghōratapaḥkr̥śānutanuguṇiyādaṁ</l>
           <l>gaṇitanabhōmaṇi jinamuni</l>
           <l>gaṇacūḍāmaṇi suśīlaguṇagaṇi negaḻdaṁ</l>
 	</lg>
-	<lg n="19">
+	<lg n="19" met="kanda">
           <l>āmunipatigaṁ śīlama</l>
           <l>hāmahimōnnategamogedaramaḷenipamaḷa</l>
           <l>rtāmalla kanakacandrama</l>
@@ -221,14 +221,14 @@
           <l>dayugaṅgaḷu paśāntiyinde balavandācāramaṁ tāḷi śā</l>
           <l>leyoḷirdudu mādhavēndramuni[sāmarthyaṁ]<note place="bottom" n="2">ka. pārmathyaṁ ; ga. pāmarthyaṁ.</note> jagadvanditaṁ</l>
 	</lg>
-	<lg n="22">
+	<lg n="22" met="kanda">
           <l>śrīmaddhaṇḍavimuktati</l>
           <l>khāmaṇigaḷ rāmacandradēvamunīndrar</l>
           <l>prēmada śiṣyāgrēsara</l>
           <l>rāmādhavacandradēvasaiddhāntikarā</l>
 	</lg>
 	<pb n="5"/>
-	<lg n="23">
+	<lg n="23" met="mattēbhavikrīḍitaṁ">
           <l>neneyalbāradu suṭṭi tōṟalaridārgaṁ rāmacandravratīṁ</l>
           <l>drana durvāranighōravīratapamēnaṁ pēḷvepeṁ dūrada</l>
           <l>rśana dūraśravaṇaṁ prasidda<note place="bottom" n="1">ga. prasiddi.</note> maladhāriprābhavaṁ kukkuṭā</l>
@@ -240,7 +240,7 @@
           <l>ṭadenasidattu nāriyeḷadumbiyamāleyakoṅke sī</l>
           <l>dudirdudu rāmacandramunināthana śāntirasātirēkadiṁ</l>
 	</lg>
-	<lg n="25">
+	<lg n="25" met="kanda">
           <l><note place="bottom" n="2">yaśōdharacarite-padya 22.</note>śrīmatkāṇūrgaṇaciṁ</l>
           <l>tāmaṇigaḷ rāmacandradēvamunīndrar</l>
           <l>tāme gaḍa gurugaḷenipa ma</l>
@@ -253,7 +253,7 @@
           <l>sakalaiśvaryagabhīramēṁ satatadānādhāramēṁ sāramō</l>
 	</lg>
 	<p><label type="metrical">va.</label>āsamyaktvacūḍāmaṇibhūṣaṇeya gurukuḷaprasiddācāryaroḷage</p>
-	<lg n="27">
+	<lg n="27" met="kanda">
           <l>jāvaḷigeya municandra</l>
           <l>traividyara viśrutaśrutapratibōdhaṁ</l>
           <l>dēvaradēvana jinapana</l>
@@ -266,7 +266,7 @@
           <l>kulabhūṣaṇarādarguru</l>
           <l>kulabhūṣaṇarādarāmunīndrara śiṣyar</l>
 	</lg>
-	<lg n="29">
+	<lg n="29" met="kanda">
           <l>bōdhanidhi sakalacandrata</l>
           <l>pōdhanaradhigatavinūtavidyātritayar</l>
           <l>mādhavacandratraivi</l>
@@ -278,13 +278,13 @@
           <l>bhrantapanatrayavāgi meṟeyuttire mādhavacandradēvasyai</l>
           <l>ddhāntika cakri kāmajayadiṁ<note place="bottom" n="1">ga. candratapadiṁ.</note> taḷedaṁ munirājalīleyuṁ<note place="bottom" n="2">ka. līleyiṁ.</note></l>
 	</lg>
-	<lg n="31">
+	<lg n="31" met="kanda">
           <l>bhūvinutanenisidaṁ pā</l>
           <l>rāvārada maṇigaḷoḷage kaustubhamentaṁ</l>
           <l>tīvibhu mādhavacandra</l>
           <l>traividyara śiṣyaroḷage gurukulatilakaṁ</l>
 	</lg>
-	<lg n="32">
+	<lg n="32" met="kanda">
           <l>jinaśāsanagurukuḷava</l>
           <l>rṇanabhūmige sīmeyādanūrjitakaviva</l>
           <l>rṇananaṭanege nāndinibaṁ</l>
@@ -296,7 +296,7 @@
           <l>kiviyaṁ tāgaloḍaṁ teraḷuvuderdegēḷappe sammōhanā</l>
           <l>stramenalbāradu sāndracandrikeyeniṇṇāradēnendapeṁ</l>
 	</lg>
-	<lg n="34">
+	<lg n="34" met="mattēbhavikrīḍitaṁ">
           <l>jananāthaṁ jagadēkanalli kaṭakōpādhyāyanānāgava</l>
           <l>rmanidānīntanaśarvavarmane gaḍaṁ jannaṅgupādhyāyaniṁ</l>
 	  <pb n="7"/>
@@ -321,13 +321,13 @@
           <l>vamoḍambaṭṭiravēlkumonde teṟanāyāsakramaṁ kāvyamaṁ</l>
           <l>samevaṅgaṁ samevaṅgamujjaḷipa sūcīyānamaṁ jīnamaṁ<note place="bottom">4 ka. jīnamuṁ.</note></l>
 	</lg>
-	<lg n="38">
+	<lg n="38" met="mattēbhavikrīḍitaṁ">
           <l>sahajambēṭṭudu munnevēṭṭudu padavyutpattivēḷkuṁ balaṁ</l>
           <l>bahukāvyānubhavaṁ kaḷāpratibhe lōkajñatvavāptāgama</l>
           <l>spr̥heyendintiduvilladirda kavigaḷ kāvyaṅgaḷaṁ māḍuvā</l>
           <l>grahamaṁ māḍidoḍāgrahaṁ poḍedavol beṇḍāgi bēḷāgarē<note place="bottom">5 ga. beḷāgadē.</note></l>
 	</lg>
-	<lg n="39">
+	<lg n="39" met="kanda">
           <l>kavirasa saṁvyutpannaṁ</l>
           <l>vividhakaḷābhijñanāgamajñaṁ baredō</l>
           <l>duva jāṇanāge nirvahi</l>
@@ -340,13 +340,13 @@
           <l>paṭiye pogaḍḍeyalte rasavr̥ttiyaṁ kavi pēḷva durjanaṁ</l>
           <l>paṭiyutumirke bāḷva manegondu baguḷḷudu bēḷkumennirē</l>
 	</lg>
-	<lg n="41">
+	<lg n="41" met="mattēbhavikrīḍitaṁ">
           <l>kr̥tinirmāṇadoḷēke durjanabhayārēkaṁ pravēkaṅge paṁ</l>
           <l>ḍitasandōhaśiraśśikhaṇḍinaṭanāndōḷapradaṁ rōmaha</l>
           <l>rṣatr̥ṇōtpādamudaśrupūrajanakaṁ tānembinaṁ pēḷvoḍā</l>
           <l>kr̥tivarṣāgamalakṣmi dhūrtadavajihvākartanaṁ māḍaḷē</l>
 	</lg>
-	<lg n="42">
+	<lg n="42" met="kanda">
           <l>ariyade padavinyāsama</l>
           <l>naliyade sārasyamaṁ parapratibheya gu</l>
           <l>ṭṭaliyade tāmuṁ kemmage</l>
@@ -371,7 +371,7 @@
           <l>ṟana posabāsigaṁmuḍiva bhōgigaḷillade bāḍi pōgadē</l>
 	</lg>
 	<pb n="9"/>
-	<lg n="46">
+	<lg n="46" met="campakamāle">
           <l>avana beḍaṅgu bēṟavana vakrate bēṟavanondu dēse bē</l>
           <l>ṟavana rasajñatāviṣayasaṅgati bēṟene pēḷtu sandavaṁ</l>
           <l>kavi paṟagabbigarnuḍida mātane pallaṭaviṭṭu kaṭṭuvaṁ</l>
@@ -383,19 +383,19 @@
           <l>jvaḷipaṁ tāḷva guṇaṁ rasakkeseyē pēḷtiṁ rājavidvatsabhā</l>
           <l>kaḷahaṁsaṁ kavibhāḷalōcananiḷāsaṁsēvyamaṁ kāvyamaṁ</l>
 	</lg>
-	<lg n="48">
+	<lg n="48" met="kanda">
           <l>ubhayakavicakravartiya</l>
           <l>sabheyaṁ pugalaṟyavalte padavākyārtha</l>
           <l>prabhavakalaṅkamalaṅkā</l>
           <l>rabhāvarasarītidūṣaṇābhāsaṅgaḷ</l>
 	</lg>
-	<lg n="49">
+	<lg n="49" met="utpalamālike">
           <l>candanapaṅkadoḷ parimaḷaṁ meṟevantire bandhadoḷ rasa</l>
           <l>syandigaḷāda mātu manamaṁ sale sōlisi pēḷtu lōkadoḷ</l>
           <l>sanda janārdanaṁ sukavivallabhanātana munde gaṇyarē</l>
           <l>candada baḷḷisaṅkaleyoḷakkaramaṁ seṟegeyda kakkasar</l>
 	</lg>
-	<lg n="50">
+	<lg n="50" met="kanda">
           <l>paḷukina karpuravaḷukina</l>
           <l>maḷayajadiṅgaḍala poḷeva muttina beḷḷiṁ</l>
           <l>gaḷa sirige sarigevarpuvu</l>
@@ -414,13 +414,13 @@
           <l>karaputraṁ kavi kammevaṁśanadhikajñaṁ kāśyapaṁ mānavō</l>
           <l>ttaranendēvogaḷva kavīndrapariṣadbāḷēkṣaṇaṁ jannanaṁ</l>
 	</lg>
-	<lg n="53">
+	<lg n="53" met="mattēbhavikrīḍitaṁ">
           <l>kavitākautukadiṁ mahāprabhuteyindaudāryadiṁ bhōgarū</l>
           <l>paviḷāsōdayadinda jannamarasaṁsandirdu celpāytuyā</l>
           <l>davasiṁhaṁ narasiṁharāyana sabhāvācōtsavaṁ<note place="bottom" n="2">ga. rājōtsavaṁ.</note> candrani</l>
           <l>rda vasantaṁ maḷayāniḷaṁ sogayisirdudyānamentantevol</l>
 	</lg>
-	<lg n="54">
+	<lg n="54" met="kanda">
           <l>bareyalkaṇmaccaradiṁ</l>
           <l>kareyalkaṇmeyye palage bare kāvyakalā</l>
           <l>pariṇateyoḷ khaḍgakaḷā</l>
@@ -432,7 +432,7 @@
           <l>tanna mayavenisi negaṟdaṁ</l>
           <l>jannaṁ narasiṁharāyanāsthāyikeyoḷ</l>
 	</lg>
-	<lg n="56">
+	<lg n="56" met="kanda">
           <l>narasiṁhana cōḷakuḷō</l>
           <l>ddharaṇana sarvajñabhūpanōlagadoḷḷiṁ</l>
           <l>dire daṇḍādhīśaṁ ku</l>
@@ -445,7 +445,7 @@
           <l>nereyalillenipa sobaginabhinavamadanaṁ</l>
 	</lg>
 	<pb n="11"/>
-	<lg n="58">
+	<lg n="58" met="kanda">
           <l>uḍe bāḷakiyara paṭukai</l>
           <l>duḍukindaṁ paṟida muñji bākuḷeyara bā</l>
           <l>ykaḍivaḍeda seḷedu baddeya</l>
@@ -463,7 +463,7 @@
           <l>ḍuvavolluyyalanindravanditananarhadēvanaṁ bhartr̥mā</l>
           <l>ḍuvudātaṁ kamradātanalte taḷeyoḷālaṁ bhavadvandvadā</l>
 	</lg>
-	<lg n="61">
+	<lg n="61" met="śārdūlavikrīḍitaṁ">
           <l>dēvādhīśananormevarṇise manōvākkāyasaṁśuddhiyiṁ</l>
           <l>dēvēndrakṣame sārvudendoḍe tadīyāścaryacāritradoḷ</l>
           <l>bhāvaṁ nindu purāṇamaṁ samedanārhantyakke haṅgēke yō</l>
@@ -475,20 +475,20 @@
           <l>vyaviḷāsaṁ kr̥timārgapāṇḍukaśilāpaṭṭāgradoḷ vākṣudhā</l>
           <l>savanaṁ śrīmadanantanāthacaritakkimbāge sambhāvisā</l>
 	</lg>
-	<lg n="63">
+	<lg n="63" met="śārdūlavikrīḍitaṁ">
           <l>endennaṁ bharadiṁ vinēyajanamellaṁ pēñe pēñalmanaṁ</l>
           <l>dandeṁ bhaktinitambinīpraṇayadindaṁ kāmi kaṇṇāṇanu</l>
           <l>tuṁ dal pūrvakaviprabandhaparipākakkintidaltendoḍaṁ</l>
           <l>kundēṁ tumbigaralgaḷoḷ birimugaḷ samprītiyaṁ māḍadē</l>
 	</lg>
 	<pb n="12"/>
-	<lg n="64">
+	<lg n="64" met="mahāsragdhare">
           <l>rasatōyaṁ bhāvagandhaṁ padasadakacayaṁ kāvyapuṣpaṁ guṇānna</l>
           <l>prasaraṁ vr̥ttapradīpaṁ vacanaruciradhūpaṁ jinaśrīphalaṁ ni</l>
           <l>prosatāytaṣṭaprakārārcaneyenisidapeṁ salganantaṅge mattā</l>
           <l>vyasaparyāścaryadoḷ satkavisamayigaḷiṁ śāntidhārāviśēṣaṁ</l>
 	</lg>
-	<lg n="65">
+	<lg n="65" met="mattēbhavikrīḍitaṁ">
           <l>besagoṇḍaṁ bharatēśvaraṁ vr̥ṣabhasēnasvāmi kailāsadoḷ</l>
           <l>besasiṭṭaṁ purunāthanōlagadoḷāsadbhattamaṁ śrēṇikaṁ</l>
           <l>besagoṇḍaṁ vipuḷādriyoḷ tiḷiye pēḷvar gautamar vardhamā</l>
@@ -501,7 +501,7 @@
           <l>vyanibandhōcitameṇṭu<note place="bottom" n="2">ka. meṇṭudu ; ga. mendu,</note> dēśanagarīrājyōtsavākhyānadiṁ</l>
 	</lg>
 	<p><label type="metrical">va.</label>adaṟoḷarhatparamēśvarana dēvaradēvana kēvalāgamalōcanake gōcaravāda lōkaprakāramentendoḍe</p>
-	<lg n="67">
+	<lg n="67" met="kanda">
           <l>adakartr̥kamadabhartr̥ka</l>
           <l>madahaṅkr̥tamantadūrdhvamadhyānōbhē</l>
           <l>dadinirpudu ṣaḍḍravyā<note place="bottom">3 ga. nippudu.</note></l>
@@ -520,13 +520,13 @@
           <l>baḷisittintuṭu lōkamātrijagamaṁ kōdiṭṭadārambōla</l>
           <l>ggaḷisirkuṁ trasanāḷavondagaladindāmūḻcūḷambaraṁ</l>
 	</lg>
-	<lg n="70">
+	<lg n="70" met="kanda">
           <l>trasanāḷadoḷallade jani</l>
           <l>yisuvakhiḷaprāṇirūpakatrasavadaṟiṁ</l>
           <l>trasanāḷaṁ pesarindā</l>
           <l>trasanāḷabahiṣṭavāda viṣṭapadeḍeyoḷ</l>
 	</lg>
-	<lg n="71">
+	<lg n="71" met="kanda">
           <l>marutāvr̥tivaregaṁ sthā</l>
           <l>varamallade puṭṭavitta mēgaṇa lōkaṁ</l>
           <l>suralōkaṁ naḍuvaṇadidu</l>
@@ -539,27 +539,27 @@
           <l>svāradoḷēkarajju parimāṇavenippudu madhyaviṣṭapaṁ</l>
 	</lg>
 	<p><label type="metrical">va.</label>āmadhyaviṣṭapada naṭṭanaḍuve</p>
-	<lg n="73">
+	<lg n="73" met="mattēbhavikrīḍitaṁ">
           <l>divijōrvīdhare karnikāviḷasitaṁ gōtrāḷi patraprapaṁ</l>
           <l>cavinaddhaṁ gajadantaśailacayacañcatkēsaraṁ dvīḥpradē</l>
           <l>śavidēhāsti taparnavabhramaduliḍvibhrāji rārājikuṁ</l>
           <l>lavaṇāmbōdhisarōvaraprathitajambūdvīpanīrēruhaṁ</l>
 	</lg>
-	<lg n="74">
+	<lg n="74" met="kanda">
           <l>ājambūdvīpamahā</l>
           <l>rājamarāḷana patatrayugamesipuvu vi</l>
 	  <pb n="14"/>
           <l>bhrājita bharatairāvata</l>
           <l>dōjegaḷavaṟoḷage teṅka bharatakṣētraṁ</l>
 	</lg>
-	<lg n="75">
+	<lg n="75" met="kanda">
           <l>ābharatadoḷatiśayasukha</l>
           <l>lābharatara naccinaccu tānene nānā</l>
           <l>śōbhāviḷasitamuṇṭu ya</l>
           <l>śōbhāviṣayaṁ vinūtakauśalaviṣayaṁ</l>
 	</lg>
 	<p><label type="metrical">va.</label>alli</p>
-	<lg n="76">
+	<lg n="76" met="campakamāle">
           <l>beḷenelanondu meṭṭineḍeyuṁ biḍalilladanēkadhānyasaṁ</l>
           <l>kuḷabahuvarṇapūrṇakaṇiśāvaḷiyiṁ navaratnarāśiyaṁ</l>
           <l>beḷedavolirpudābeḷasinoḷ paḍedūrjitapuṇyapuñjikā</l>
@@ -591,7 +591,7 @@
           <l>madanaṁ maḍadiyidiṟipida</l>
           <l>hodeyambina sarala guṟiya hiḷḷinateṟanaṁ</l>
 	</lg>
-	<lg n="81">
+	<lg n="81" met="mattēbhavikrīḍitaṁ">
           <l>maḍiyoḷ pālebigirda śāḷivanadoḷ kīrāḷiyaṁ sōvalō</l>
           <l>ḷḷiḍiyindaṁ miḍivilloḷeṣṭoḍeḍeyoḷ puṇḍrekṣuvaṁ tāge gaṁ</l>
           <l>ṭoḍedettaṁ rasameccu pāye pathikar pokkīṇṭutuṁ kaiyabā</l>
@@ -624,7 +624,7 @@
           <l>kragamaṁ nakṣatradoḷ bhaṅgada pari tereyoḷ kaṇṭakaṁ parpadoḷ ba</l>
           <l>lbage kāvyaprauḍharoḷ taḷiyuvudemeyoḷuṇṭalli bēḻilla nāḍoḷ</l>
 	</lg>
-	<lg n="86">
+	<lg n="86" met="campakamāle">
           <l>janapana kādu rakṣisuva nīti janaṅgaḷa mēlmaralpa va</l>
           <l>rdhanasukhalīleyēmpirido kundada kālpale sanda suggi baṁ</l>
           <l>danudinavirpa dīvaḷige nāyka basantana kāpu kāmadē</l>
@@ -706,20 +706,20 @@
           <l>ttide dugdābdhi kalaṅkadilli nelasittindrādriyendandu nō</l>
           <l>ḍadarārmeccadarārpuraprathitakhātīvapravistāramaṁ</l>
 	</lg>
-	<lg n="99">
+	<lg n="99" met="kanda">
           <l>tīradalampiṁ parikheya</l>
           <l>tīrada kaṇṇiṟiviyenipa tāmaregaḷigaḷ</l>
 	  <pb n="19"/>
           <l>kairavadiṁ pāyvuvu pō</l>
           <l>kairavadiṁ maṇise madanakārmukaravamuṁ</l>
 	</lg>
-	<lg n="100">
+	<lg n="100" met="kanda">
           <l>mugila maṇimaṇṭapaṅgaḷ</l>
           <l>gaganadoḷire nereyaleḷasi gāḷiya kōḷtā</l>
           <l>mugila paripariye negevudu</l>
           <l>mugilaṭṭaṇiyoḷage khacaradampatinicayaṁ</l>
 	</lg>
-	<lg n="101">
+	<lg n="101" met="kanda">
           <l>tettisidantire kōṭeya</l>
           <l>kottaḷadoḷe pariva tērkoḍaṅgeḍedoḍe kai</l>
           <l>gutti marallu rathāṅgame</l>
@@ -751,7 +751,7 @@
           <l>parilaṅghanapāpalōpadindaṁ candraṁ</l>
 	</lg>
 	<p><label type="metrical">va.</label>adalladeyumalli tūntiṭṭante nirantaraṁ suṭiva nānādēśaprasidda rājaputra vaṇillabha vāranārī bhāratikanikarada maṇibhūṣaṇamañjarīsiñjānarañjita nigharṣaṇapravarṣita parāgarāgabhūta mandamandamārutadōḷiyiṁ pariva kuruḷa katturiya keyya kappurada meyya kuṅkumada muḍida kēdageya dhūḷijāḷada suṭṭureyoḷ suṭidu negeva parimaḷapravāhasamūhadiṁ rājavīdhi vipaṇimārga gaṇikāvāṭasaraṇisantānaṁ vasantavallabhana<note place="bottom" n="1">ka. harihaya ; ga. harihari.</note> paravariyantirpudu. mattamuccaṇḍamāda bhaṇḍaṇaṅgaḷoḷ gaṇḍagarvamanuṭidu daṇḍāpanatarāda maṇḍaḷikaroḷ daṇḍuṭigoṇḍa madavētaṇḍagaṇḍabhittigaḷa puṣkaraṣaṇḍada dānadhārānīkasīkarāsāradoḷaṁ neleya māḍaṅgaḷoḷ maledu meṭṭi mellaneḍeyāḍuva callagārtiyara hullegaṇṇaḷa kāntikaumudigaḷiṁ indukāntada mattavāraṇada marakatatōraṇada kusurivesadoḷosartu suridu pañjarise negeva mañjina masakadoḷasamaśaradhāruṇīvanadhārāyantradhāreyantirpudu. mattamattalaramaneya piriya siriya karumāḍada baḷḷimāḍada gāḍi mēleye sōmasūryavīdhīsanāthamāgi mēgemēgeseva saptabhūmisāmānyasaudhasārādhārada kērigaḷa māṇikada kaḷasada muttina lambaṇada pacceya tōraṇada pavaḷada kambada imbinoḷ nigumbisi nindu pāḍuva nōḍuva kūḍuva bhāvasamuccayada sajīvamāda vicitraputrikegaḷa bittaraṅgaḷiṁ kaṇṇaḷa manaṅgaḷa maṅgaḷācaraṇamirpantirpudantumalladeyuṁ</p>
-	<lg n="106">
+	<lg n="106" met="mattēbhavikrīḍitaṁ">
           <l>puradoḷ gandhavaṇaṅgaḷoḷ śaśaviṣāṇadvīpinīstanyava</l>
           <l>surasādyaṅgaḷoḷāvudilla valamuṇṭākēriyoḷ lōhasi</l>
           <l>ddharasaṁ dēharasāyanaṁ mr̥tapunassañjīvanaṁ vikriyā</l>
@@ -766,19 +766,19 @@
           <l>yyarevaḷarante katturiya ghaṭiyanalliya ghaṭṭivaḷḷiyar</l>
 	</lg>
 	<p><label type="metrical">va.</label>adalladeyuṁ</p>
-	<lg n="108">
+	<lg n="108" met="campakamāle">
           <l>parimaḷavibhramadbhramaramālege tamma kaṭākṣamālegaḷ</l>
           <l>puruḍise mālegoḷva nevadiṁ viṭamālike māḷeyettuvī</l>
           <l>sarisada mālegaḷge beleyēnene kuṭṭalakundahāsadiṁ</l>
           <l>parapuvaracca malligeya māleyanalliya mālegārtiyar</l>
 	</lg>
-	<lg n="109">
+	<lg n="109" met="campakamāle">
           <l>manasijamantradēvateyarirpa vimānamanaṅgarāgamō</l>
           <l>hanaśarajālamirpa jayanāḷamanaṅgajarājarājyagō</l>
           <l>mini nalavindamirpa karumāḍamidembinavāra kaṇṇumaṁ</l>
           <l>manamumanēṁ kavartegoḷalārtesedirpuvo sūḷegērigaḷ</l>
 	</lg>
-	<lg n="110">
+	<lg n="110" met="campakamāle">
           <l>śaradada goṭṭigāyaḷara kēḷara kēriyoḷindukāntamaṁ</l>
           <l>diradoḷagirdu tamma taraḷēkṣaṇacandrikeyiṁ teraḷva śī</l>
           <l>karanikaraṅgaḷoḷ pasadanaṁ masuḷuttire kāydu tammahāṁ</l>
@@ -797,7 +797,7 @@
           <l>maruḷādaṁ mikkavargoṇṭinoḷe muduḍidar cittamaṁ vittamaṁ ta</l>
           <l>bbarigoṇḍa<note place="bottom" n="1">ka. ccari.</note> sidāsūḷeyarucidoḍe santāpadiṁ dainyadindaṁ<note place="bottom" n="2">ga. dhairya,</note></l>
 	</lg>
-	<lg n="113">
+	<lg n="113" met="mahāsragdhare">
           <l>makarāṅkāvāsabhōgaprahatapaṇavasaṁvādisaubhāgyaghaṇṭā</l>
           <l>nikurumbāndōḷalīlāyuvatikabarikastūrikārēṇusaṁvā</l>
           <l>hakacañcatkīrasārīparitagaḷitagāḷipradaṁ māṭakūṭāṁ</l>
@@ -810,20 +810,20 @@
           <l>karumāḍaṁ navabhūmikāprakaṭitaṁ viṣkambhavistāri baṁ</l>
           <l>dhurasandhipravibhāsi nāṭakada pāṅgiṁ cūḷikālālitaṁ</l>
 	</lg>
-	<lg n="115">
+	<lg n="115" met="mattēbhavikrīḍitaṁ">
           <l>pramukhadvārapinaddhatōraṇaharidratnaprabhālakṣmi sau</l>
           <l>dhamayōdañcitavāda cuñculoveyoḷ bālātapāsaktasu</l>
           <l>pramarāḷaṅgaḷanindracāparuciyiṁ taḷpoydu takkēkinī</l>
           <l>bhrameyaṁ māḍi śikhaṇḍimaṇḍaḷige tarkuṁ tāṇḍavōtsāhamaṁ</l>
 	</lg>
-	<lg n="116">
+	<lg n="116" met="kanda">
           <l>baḷasida nīlada muttina</l>
           <l>toḷaguva māṇikada berakeveḷagina beḷagaṁ</l>
 	  <pb n="23"/>
           <l>taḷataḷisi bisila beḷḷiṁ</l>
           <l>gaḷa kāḷada kaṇivolirpudākarumāḍaṁ</l>
 	</lg>
-	<lg n="117">
+	<lg n="117" met="mattēbhavikrīḍitaṁ">
           <l>karumāḍakke sarōjarāgaruciyiṁ kāśmīramaṁ nīḍuvaṁ</l>
           <l>tire muktāphalalambanapracurasāndrajyōtsneyiṁ nōḍuvaṁ</l>
           <l>tire suttirda viḷāsadindamesedattāliṅganaṁ māḍuvaṁ</l>
@@ -836,7 +836,7 @@
           <l>dharanikurumbamaṁ seṟeyoḷiṭṭudu tānene dānapūrani</l>
           <l>rjarakaṭasānugaḷ sobagina sāḷeyoḷirpuvu paṭṭadānegaḷ</l>
 	</lg>
-	<lg n="119">
+	<lg n="119" met="kanda">
           <l>siṅgada jaṅguḷi sarabada</l>
           <l>saṅgaḍamānr̥pana tējamaṁ maṟevokkaṁ</l>
           <l>tēṁ gaḍaṇisi<note place="bottom" n="1">ga. merevuvā.</note> meṟevuvo ceṁ</l>
@@ -867,19 +867,19 @@
       <div type="āśvāsaṁ" n="2">
 	<pb n="25"/>
 	<head>dvitīyāśvāsaṁ</head>
-	<lg n="1">
+	<lg n="1" met="kanda">
 	  <l>śrīvaranikṣākukuḷēṁ</l>
 	  <l>dīvarapīyūṣabhānu sāhityanaṭī</l>
 	  <l>bhāvakaśailūṣaṁ jaga</l>
 	  <l>tīviditayaśaṁ vinēyajanamukhatilakaṁ</l>
 	</lg>
-	<lg n="2">
+	<lg n="2" met="campakamāle">
 	  <l>siriya ghanastanaṁ tuṭidagalturamurvare parvi meṭṭi niṁ</l>
 	  <l>dire niḍidāda bāhubaḷamunnatasindhurakandharakke ba</l>
 	  <l>jvaradamaḷambamāda toḍe nīḷtu beḷantige beḷḷanāḷva pu</l>
 	  <l>kkaruhamanāḷigoḷpa nagegaṇ jagadoḷḷeseguṁ nr̥pēndranā</l>
 	</lg>
-	<lg n="3">
+	<lg n="3" met="kanda">
 	  <l>manasijakalpalatānaṁ</l>
 	  <l>danamene biṅkakke koṅkidabaḷājanamaṁ</l>
 	  <l>nanekonevōgisutirpudu</l>
@@ -891,7 +891,7 @@
 	  <l>ccōdalenipaṭṭa kārtiyaraṭaldu nr̥pālamanōjanintu nō</l>
 	  <l>ḍida kaḍegaṇṇa kāntilatikāsumanaśyaramōhapāśadoḷ</l>
 	</lg>
-	<lg n="5">
+	<lg n="5" met="mahāsragdhare">
 	  <l>smarapāśaprēritaṁ gōriya hariṇiyavol sthānamaṁ pokku tammē</l>
 	  <l>kararōcirvāriyiṁ taddarahasitavacaścandanāsēkadiṁ ta</l>
 	  <l>tvarihāsasparśasaukhyāmr̥tadinodave śītōpacāraṁ pravālā</l>
@@ -904,7 +904,7 @@
 	  <l>karihastāyatamāṁsalaṁ bhujagarājadrāghimaṁ viśvabhū</l>
 	  <l>bharamaṁ tāḷidudonde dakṣiṇabhujādaṇḍaṁ dharādhīśanā</l>
 	</lg>
-	<lg n="7">
+	<lg n="7" met="campakamāle">
 	  <l>capaḷaviśāḷalōcane jayāṅgane dhāreyoḷirdu nōḍi ma</l>
 	  <l>nnipaḷene tīkṣṇakhaḍgabidurābhadurīkṣaṇadattacittanā</l>
 	  <l>nr̥pana kr̥pāṇapaṭṭikeyanōlagipaṁ vikarāḷikāḷikā</l>
@@ -928,7 +928,7 @@
 	  <l>ranamērupārijātada</l>
 	  <l>banadoḷḷiri meṟavaḷte vanakēḷigaḷaṁ</l>
 	</lg>
-	<lg n="11">
+	<lg n="11" met="kanda">
 	  <l>bidi koṭṭa śāsanaṁ sukr̥</l>
 	  <l>tada rāśige bareda laccaṇaṁ saṁskr̥timō</l>
 	  <l>hada siddāntaṁ tāneṁ</l>
@@ -950,7 +950,7 @@
 	pratāpāḍambaranuṁ । satyatyāgaparākramaparārdhyamaṇirājita rāja<lb/>
 	ratnākaranuṁ ikṣvākuvaṁśakuśēśayākarabhūlōkadivākaranuvemba<lb/>
 	negaḻtaṁ pogaḻtegaggaḷamādaṁ.</p>
-	<lg n="12">
+	<lg n="12" met="kanda">
 	  <l>ānr̥pamakaradhvajana ma</l>
 	  <l>nōnayanamarāḷamadhupakēḷige sarasī</l>
 	  <l>jānane kairavalōcane</l>
@@ -969,7 +969,7 @@
 	  <l>jvalipāsyaṁ posamuttanāydu murdinoḷoydante nērpaṭṭa ni</l>
 	  <l>rmaladantacchavi bēḍidarge varavīvantirpuvākānteyā</l>
 	</lg>
-	<lg n="15">
+	<lg n="15" met="mattēbhavikrīḍitaṁ">
 	  <l>sumanōbāṇamanikṣucāpalateyaṁ śr̥ṅgāvaḷījīveyaṁ</l>
 	  <l>camarījāyatakētuvaṁ nayanadiṁ bhrūlēkheyiṁ bāseyiṁ</l>
 	  <l>sumavr̥ṣṭōṇiyinappu keyya jagamaṁ gelvenna śastrādhidai</l>
@@ -987,7 +987,7 @@
 	  <l>maḷeyoḷ sambhōgadiṁ sandhise nr̥pana manōrāgakīra vacaḥkō</l>
 	  <l>kiḷamālōkadvirēphaṁ taṇivuveḷasi tatprēmakāntaṁ vasantaṁ</l>
 	</lg>
-	<lg n="18">
+	<lg n="18" met="mattēbhavikrīḍitaṁ">
 	  <l>taralāpāṅgadinānr̥pālatilakaṁ muyyānta <note n="3">ka. muyyāntu,</note> rallutpayō</l>
 	  <l>dharasaṅghaṭṭade kāmukōtkuravakaṁ sompēṟu vāmētarē</l>
 	  <l>tarapādāhatiyindaśōkanolavindaṁ taḷtu santaṁ niraṁ</l>
@@ -1026,8 +1026,7 @@
       <p><label type="metrical">va.</label>mattaṁ mr̥gamadada kampiṅgaṁ mr̥gadharana sompiṅgaṁ puṭṭi<lb/>
       kaḷegaḷoḍanoḍavaḷedu <note n="5">ga. varidu</note> jāṇoḍane javvanaṁ meṟedu nāṇōḷ nanekone<lb/>
       vōgi bēṭadoḷ biridu kūṭadoḷaraltu lēsinoḷ vāsanevaḍedu<lb/>
-      jagamaṁ jakkulisuviṅgōlvillana ballāḷana kaidu <note n="6">ga. kaipu.</note> saralgaḷeyavendu<pb n="30"
-      />
+      jagamaṁ jakkulisuviṅgōlvillana ballāḷana kaidu <note n="6">ga. kaipu.</note> saralgaḷeyavendu<pb n="30"/>
       kāntāvēpalatāntakāṇḍamaṁ vasantananantamaṁ niravisidanembante<lb/>
       gāḍi rūḍhiyaṁ taḷeye tuḍugeya kembarala pasuḷebisiloḷaṁ kaḍegaṇṇa<lb/>
       kāntiya kaḍuveḷadiṅgaḷoḷaṁ muḍiya <note n="1">ga. kaṭhiṇatīṟuke.</note> karpiṭṭaḷurkegaṭṭaleyoḷaṁ mana<lb/>
@@ -1044,19 +1043,19 @@
 	<l>gravanāliṅgisi tumbi sārci kaḷeyaṁ tīrdattu mārdattu nō</l>
 	<l>ḍuviḷākāntana pakkadondu keladoḷ vīṇādarīsaṅkulaṁ</l>
       </lg>
-      <lg n="23">
+      <lg n="23" met="mattēbhavikrīḍitaṁ">
 	<l>kṣamarāpṭar nayakōvidar sakaḷaśāstrārthar svakīyānvaya</l>
 	<l>kramasiddar matibuddhavr̥ddharupadhātuddhar kulīnar nr̥pēṁ</l>
 	<l>dramr̥gēndrāsanapādaviṣṭaradoḷirdar sanda pañcāṅgamaṁ</l>
 	<l>tramamātyākr̥tivēṣamaṁ taḷedavol pañcapradānōttamar</l>
       </lg>
-      <lg n="24">
+      <lg n="24" met="campakamāle">
 	<l>parijanajīvanaṁ sakaladēśasavāhitavr̥tti bhūtaḷē</l>
 	<l>śvaradhanavr̥ddhi rājagr̥hakarma <note n="*">ga. kaḷānr̥pasē.</note> kaḷāpasamavyayaṁ niraṁ</l>
 	<l>taramivarondu kaṇṭamone bāḷmoneyāgire salpudembinaṁ</l>
 	<l>karaṇagaḷāgratassarara māle manakkesagittu līleyaṁ</l>
       </lg>
-      <lg n="25">
+      <lg n="25" met="kanda">
 	<l>ivu vidyāparvatameṁ</l>
 	<l>ba viḷāsaunnatyadinde maṇimayapīṭhā</l>
 	<l>nivahadoḷesedudu gaḍaṇaṁ</l>
@@ -1090,7 +1089,7 @@
       <p><label type="metrical">va.</label>endu mallamātaṁmāḍi poḍevaṭṭu kuḷḷirda jagajeṭṭigaḷa<lb/>
       gondaṇaṁ mānakanakācaḷana mahimeyanōlagisal banda kulaśikhari<lb/>
       śikharakaḷāpadantirdudantuvalladeyuṁ</p>
-      <lg n="28">
+      <lg n="28" met="campakamāle">
 	<l>jagamanadirpalārpa birudānta balaṅgaḷanetti nuṅgi ma</l>
 	<l>ttu guḍida bīravartisikaraṅgaḷa bāḻmodalāda cāgadō</l>
 	<pb n="32"/>
@@ -1120,8 +1119,7 @@
       <note n="4">ga. ballūliyaṁ.</note> balluligaṁ suṭṭure masagi suṭidu negedu kavvarasi kaviva sorkina sova<lb/>
       ḍiṅgaṁ rājāṅgaṇadoḷ paṟṟe bandu ninda yāvasāmajakkoṟme<lb/>
       manituṁ bāydiṭṭu bedaṟe desegeṭṭōḍeyuṁ । eralpaṭṭegetti suṭṭisida<lb/>
-      keyya suyyabharadoḷ suyidu sūsuva puṣkarada tuntuṟuṁ tuḍugi<pb n="33"
-      />
+      keyya suyyabharadoḷ suyidu sūsuva puṣkarada tuntuṟuṁ tuḍugi<pb n="33"/>
       suttida pañcāyudhada pulligeya toṅgala seṟaṅgu nāndupiṇilēṟide<lb/>
       alṭida vēṇiyoḷeṇidu miñcinañcaverasu kārmugila biḍalu kālūṟu<lb/>
       dante mēle meṟeyeyuṁ । gaṇḍamaṇḍaḷadiṁ biriviṭṭambarakkogeva<lb/>
@@ -1148,8 +1146,7 @@
       jātijāyilaṅgaḷanuyyala maṇiyanoledu biṭṭante tiripi <note n="3">ka. tamma</note> tandu<lb/>
       sammukhadoḷ kaikoḷisuva <note n="4">ka. vellāya.</note> mellāyadalli polladinu <note n="5">ga. mu.</note> llāḷasamesevu<lb/>
       chāḷadoḷaṁ kedaṟada pūvaliya kusumadesaṟu parimaḷamanaṇṭaṇṭu<lb/>
-      vāsisuvante nāsāpuṭadiṁ khurapuṭamaṁ sūsi bambalu <note n="6">ga. turuṅgalāgire.</note> turuṅgalāgi<pb n="34"
-      />
+      vāsisuvante nāsāpuṭadiṁ khurapuṭamaṁ sūsi bambalu <note n="6">ga. turuṅgalāgire.</note> turuṅgalāgi<pb n="34"/>
       revoḷisi podimaḍuva kālanavaṇigaḷoḷamēṁ navavidhada binnaṇamaṁ ninnā<lb/>
       ḷaṅge binnavisembantirudbhāvambaḍedu muridu pattisida korala koṅki<lb/>
       noḷaṁ caḷayamitta katturiya kadaḍameccadantiruccaḷisi pāysa paḍe<lb/>
@@ -1197,7 +1194,7 @@
 	<l>kavidatto nīlacēlada</l>
 	<l>javanikeviḍidante munte bhraṅgīpaṭalaṁ</l>
       </lg>
-      <lg n="36">
+      <lg n="36" met="kanda">
 	<l>āsabhege puguva khacaravi</l>
 	<l>lāsiniyar naḍeva nevade kusumāñjaliyaṁ</l>
 	<l>sūsidarembinamēnadhi</l>
@@ -1209,20 +1206,20 @@
 	<l>lalaneyene nīḷva kuṭṭima</l>
 	<l>taladoḷ mārpoḷeduvamphrikisaṟuyarucigaḷ</l>
       </lg>
-      <lg n="38">
+      <lg n="38" met="kanda">
 	<l>taruṇiyaride kaṭidappada</l>
 	<l>suracāvataraṅgiṇīpravāhāntaradoḷ</l>
 	<pb n="36"/>
 	<l>barutirdaparene raśanā</l>
 	<l>parikaraśabaḷāṁśu mulugisittōlagamaṁ</l>
       </lg>
-      <lg n="39">
+      <lg n="39" met="kanda">
 	<l>naḷinavanaśrīnivahaṁ</l>
 	<l>kaḷahaṁsamberasi bandudene latikākō</l>
 	<l>maḷeyara naḍuvōrvaṁ ni</l>
 	<l>rmaḷarūpaṁ dvijakulōttamaṁ barutirdaṁ</l>
       </lg>
-      <lg n="40">
+      <lg n="40" met="campakamāle">
 	<l>vadanadoḷirda tatvataruṇīnayanāṁśukadambadantiri</l>
 	<l>rdudu kiviyoḷ calanmakarakuṇḍalaśōbhe lalāmakaṁ lalā</l>
 	<l>ṭada nayanambolirdudesedirdudu takkupavītamātanaṁ</l>
@@ -1240,20 +1237,20 @@
 	<l>liṅgisidavolesedudu vasa</l>
 	<l>nāṅgada taḷirgāse pārvanurukaṭitaṭadoḷ</l>
       </lg>
-      <lg n="43">
+      <lg n="43" met="kanda">
 	<l>tumbi parimaḷake baḷasi ni</l>
 	<l>lumbire nirdaṇḍacandrakacchatramanā</l>
 	<l>lambisidudavana sēse tu</l>
 	<l>tumbina mandārapārijātaprasavaṁ</l>
       </lg>
-      <lg n="44">
+      <lg n="44" met="kanda">
 	<l>pintaṇa śiṣyana karaśaśi</l>
 	<l>kāntakamaṇḍulu paḷaccanesedirdudu śu</l>
 	<pb n="37"/>
 	<l>ddhāntaḥkaraṇōpādhyā</l>
 	<l>yāntēvāsiyavolādharāmarapatiyā</l>
       </lg>
-      <lg n="45">
+      <lg n="45" met="kanda">
 	<l>māṇiya kauṅkuli caritapu</l>
 	<l>rāṇada kavaḷige samānamāytu maḷavacō</l>
 	<l>bāṇaṁ tekkane tīvida</l>
@@ -1269,7 +1266,7 @@
       <p><label type="metrical">va.</label>antu bandu nr̥pēndramr̥gēndraviṣṭarakkanatidorado<lb/>
       indu nijarājyaviśiṣṭananiṣṭaśarmanembanane purōhitanaṁ muntiṭṭu<lb/>
       kāṇisaloḍaṁ</p>
-      <lg n="47">
+      <lg n="47" met="kanda">
 	<l>karanakharakumudakusumāṁ</l>
 	<l>kuraṣaṇḍaṁ vimaladantakāntiprabheyiṁ</l>
 	<l>śaradada posavelliṅgaḷo</l>
@@ -1281,8 +1278,7 @@
 	<l>aviratamanantanāmnā prēmarasōdghāvitīrthakr̥taḥ</l>
       </lg>
       <p><label type="metrical">va.</label>endāśīrvacanapurassaraṁ siddhaśēṣākṣataprastapraśastaprastaraṇa<lb/>
-      nucitapradēśadoḷirpudumānitambinīviyaccaralōkadoḷ accariye<pb n="38"
-      />
+      nucitapradēśadoḷirpudumānitambinīviyaccaralōkadoḷ accariye<pb n="38"/>
       nisidupāyana sahasramaṁ sakhīsahasraṁ kaigaiyoḷ nīḍe tāne kaḷedu<lb/>
       koṇḍu siṁhasēnamahārājaṅgaṁ jayaśyāmāmahādēvigamavaṭayisu<lb/>
       vāgaḷ keladoḷirda mantrimahattararādharāmaramukhyananīmahānu<lb/>
@@ -1294,7 +1290,7 @@
 	<l>pudiye gadgadanādamaḷerde ḍakkevāye nijēśanaṁ</l>
 	<l>kadiniḷēśana kānte ceccaramerdu biccatamappidaḷ</l>
       </lg>
-      <lg n="49">
+      <lg n="49" met="campakamāle">
 	<l>phaḷabharanamrakamralateyaṁ late tambelarindamappidaṁ</l>
 	<l>teḷasida sōdarapraṇayadiṁ lalitāṅgiyarappa nīḷva tōḷ</l>
 	<l>baḷasiduvilla permolegaḷiṁ naḍuvaṁ naḍusōṅkitilla mai</l>
@@ -1344,8 +1340,7 @@
       <p><label type="metrical">va.</label>tegedu gaganalatākusumadantireseva puṣpakadoḷ nija<lb/>
       paryaṅka......naṁ māḍi bālakiyaṁ sammōhisi vidyāprabhāvadiṁ<lb/>
       mōhise tātamātr̥janaṁ kēḷi śōkāpanōdavādanavanēnānumaṁ<lb/>
-      nuḍidu nijanivāsakkoydu * * tuhinakarakaḷeyaṁ baḷayisuva gaganavallabha<pb n="40"
-      />
+      nuḍidu nijanivāsakkoydu * * tuhinakarakaḷeyaṁ baḷayisuva gaganavallabha<pb n="40"/>
       nante kaḷākaḷāpadoḷaṁ vidyādharaviḷāsadoḷamoḍanoḍane baḷase baleya<lb/>
       maḷavigaṭṭida tāruṇyarāgadiṁ baṇṇisidante lāvaṇyarasadiṁ nuṇṇsidante<lb/>
       mandagamaneya saundaryamāścaryamanaḷaṅkegoḷise</p>
@@ -1368,7 +1363,7 @@
       ōlagamaṁ pareyulbaṟe gr̥hamahattarārvaṁśikanarmasaciva hitapurō<lb/>
       hitasauvidallarājavallabhaparimitaparijanapurajanaparītavāgi baleyaninteṁ<lb/>
       daṁ:-</p>
-      <lg n="57">
+      <lg n="57" met="mattēbhavikrīḍitaṁ">
 	<l>dharaṇībhartr̥ bhujaṅgasēnanavanīsāmrājyamaṁ kīrtiśē</l>
 	<l>kharanoḷ <note n="2">ga nirmisi,</note> nirmisi permeyaṁ paḍedudaṁ muṁ kēḷovindemma dē</l>
 	<l>varanēṁ kṣēmadoḷirdanē kuśalavē tadvallabhaṅgaṁ bhava</l>
@@ -1377,7 +1372,7 @@
       <p><label type="metrical">va.</label>endu bhāvaṁ nijaprabhāvasambhāvitanannakamrāvrēḍitamaṁ<lb/>
       meṟeyaloḍamāmr̥dumadhurabhāṣiṇi</p>
       <pb n="41"/>
-      <lg n="58">
+      <lg n="58" met="utpalamālike">
 	<l>dēvara naṇṇaniṁ nijaviḷāsanaśāsanarājyavaibhavaṁ</l>
 	<l>dēvara pempininde guruvārdhikarājavilāsagauravaṁ</l>
 	<l>dēvara tējadinde madadhīśavilāsavanūnamāgaḷiṁ</l>
@@ -1390,7 +1385,7 @@
       phalāvaḷīrgaḷita śāntarasapravāhavitānanijalatāpratānanānākhagamr̥ga<lb/>
       viśiṣṭavāgi viṣṭapatritayāgralakṣmīkēḷīśikharadante bhuvanaśēkharamāda<lb/>
       kuruvindavemba girivarakke</p>
-      <lg n="59">
+      <lg n="59" met="mahāsragdhare">
 	<l>bhuvanaikārādhyaraṁ pūjisuvesakade pōtandu māṅgalyapūjō</l>
 	<l>tsavadindaṁ bhāvanuṁ maidunanumeseye kalyāṇamaṁ māḍi dharma</l>
 	<l>śravaṇānantarya <note n="1">ka. kāryāṇunaya.</note> kāryaṁ manadoḷire jayaśyāmeginnātmajātō</l>
@@ -1402,14 +1397,14 @@
 	<l>suriyaloḍarci bandenivarindavadhārisi kēḷḷudantada</l>
 	<l>ccari savaṇō amōghavayaṇō ene tappadu tatphalōdayaṁ</l>
       </lg>
-      <lg n="61">
+      <lg n="61" met="utpalamālike">
 	<l>emba kaḷasvanastanitamāsmi tavakkeya vaktrabimbakā</l>
 	<l>dambiniyindamuccaḷisi ceccaramānaranāthayuśmikā</l>
 	<l>dambalatāmahīruhayugaṁ nijabandhujanāvaḷōkameṁ</l>
 	<l>demba kadambamagnateyanāḷtudu kaṇṭakaphullapuñjadiṁ</l>
       </lg>
       <pb n="42"/>
-      <lg n="62">
+      <lg n="62" met="mattēbhavikrīḍitaṁ">
 	<l>piridondādaradiṁ nanāndr̥parivārastrīvayaskōrvarā</l>
 	<l>mararaṁ majjanabhōjanacchadanabhūṣālēpamālāparaṁ</l>
 	<l>pareyiṁ mannisi munne tīrci gaganādr̥śrāntiyaṁ tatkathāṁ</l>
@@ -1439,7 +1434,7 @@
 	<l>vaijñate sūryaṅge soḍaraviḍuvante <note>ka. volaṁ.</note> valaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>ādoḍaṁ</p>
-      <lg n="3">
+      <lg n="3" met="kanda">
 	<l>sandhānitagurubhāṣā</l>
 	<l>sindhusudhāpāna <note>ga. sammadoḷ. ka. sammadadoḷ.</note> sammadade mattamanō</l>
 	<l>bandhujanavyāmōhani</l>
@@ -1454,13 +1449,13 @@
 	<l>t ta deseyoḷnindirpuvāmandaraveraḍakoḷḷendrīdiśāmandarakki</l>
 	<l>rpududīcībhāgamukhyaṁ bahujanapadasaṁsakhyamairāvatākhyaṁ</l>
       </lg>
-      <lg n="5">
+      <lg n="5" met="mattēbhavikrīḍitaṁ">
 	<l>vijayārdhācalakakṣavarṣa <note>ka. varavaṁśaṁ vyaṁśa. ga. vaṁśadyaṁśa.</note> varavaṁśavyaṁsakumbhasthaḷaṁ</l>
 	<l>gajadantāyatadantadaṇḍayugaḷaṁ nānānadīpūradā</l>
 	<l>najalaṁ dēśaviśiṣṭapuṣpapr̥thulāṅgaṁ tōṟi bēṟondu di</l>
 	<l>ggajamairāvatamuṇṭu jambharipugembantirpudairāvataṁ</l>
       </lg>
-      <lg n="6">
+      <lg n="6" met="kanda">
 	<l>adaṟoḷ meḻpuvāryākhaṁ</l>
 	<l>ḍada madhyadoḷakhilasukhada kaṇi cāgada bhō</l>
 	<l>gada nele pempina sompina</l>
@@ -1485,7 +1480,7 @@
 	<l>villada nandanaṁ kuḷirva nandanavillada jātijāṅgaṇaṁ</l>
       </lg>
       <pb n="45"/>
-      <lg n="10">
+      <lg n="10" met="mattēbhavikrīḍitaṁ">
 	<l>tene pālēyida śāligampugaḍaloḷ muddāḍimuddāḍi kauṁ</l>
 	<l>gina pombāḍeya naṭṭigampugaḍaloḷ cuḷḷāḍi cuḷḷāḍi mā</l>
 	<l>vinaralgoñcala teḷḷegampugaḍaloḷ tēṅkāḍi tēṅkāḍi pa</l>
@@ -1518,7 +1513,7 @@
 	<l>daranīlōtpalaramyaharmyadhavaḷāgārāṁśu rārājikuṁ</l>
       </lg>
       <pb n="46"/>
-      <lg n="13">
+      <lg n="13" met="kanda">
 	<l>uraga nara khacara kinnara</l>
 	<l>suravara puranikara śōbhegaṁ bhuvanaśubhē</l>
 	<l>taratatigamariṣṭamanā</l>
@@ -1530,13 +1525,13 @@
 	<l>nene ratnāṭnāḷa <note>ka. śālā.</note> śākhāvaḷi meṟeva madil sārasāmbhōjinījī</l>
 	<l>vananīlīvarṇasāmyaṁmeṟeva parikhe lōkāvalōkābhirāmaṁ</l>
       </lg>
-      <lg n="15">
+      <lg n="15" met="mattēbhavikrīḍitaṁ">
 	<l>puralakṣmīharitōttaraṅgarucirōdyānaṅgaḷoḷ kūḍuvō</l>
 	<l>para kaṇṭhadhvanigaḷ śravassubhagamāṣeytandu tattatparī</l>
 	<l>saravēlladdaruḍīśramānugativēgaṁ rāgadoḷ tappe ta</l>
 	<l>dduruhastaśramadaṇḍacaṇḍahatiyantakkuṁ kumārarkaḷoḷ</l>
       </lg>
-      <lg n="16">
+      <lg n="16" met="campakamāle">
 	<l>suḻiva turaṅgavāhaḷiya pūvaliyoḷ poredaṅkadāneya</l>
 	<l>gr̥ḻiya madāmbukardamadoḷardu banaṅgaḷoḷimbuvetta ta</l>
 	<l>ṇṇuḻiloḷagollu kūḍuviniyarge teraḷḷida kampu taṇṇu poṁ</l>
@@ -1548,44 +1543,44 @@
 	<l>tiyaru sr̥ṣṭisutirpudāpurada sūtrakṣētradoḷ kērikē</l>
 	<l>riya saudhōttarabhūmikāprakarabibhrattutrikāvibhramaṁ</l>
       </lg>
-      <lg n="18">
+      <lg n="18" met="campakamāle">
 	<l>taruṇiyaraṅgakāntigaḷa kūḍe kaḍal paridaḷḷi sūsuvā</l>
 	<l>bharaṇamarīcikālaharigaṁ mr̥ganābhilatāntacandanā</l>
 	<l>garughanasārasaurabhataraṅgiṇigaṁ poḷedardidantevol</l>
 	<l>parivudu hārigoṇḍa dhavaḷārada kēriya bīdibīdigaḷ</l>
       </lg>
       <pb n="47"/>
-      <lg n="19">
+      <lg n="19" met="kanda">
 	<l>āpuramanāḷvanuddhata</l>
 	<l>gōpuramaṁ vijitaśakradhanapativaruṇa</l>
 	<l>traipuramaṁ dharaṇīmaṇi</l>
 	<l>nūpuramaṁ dhr̥tamanōrathaṁ padmarathaṁ</l>
       </lg>
-      <lg n="20">
+      <lg n="20" met="mattēbhavikrīḍitaṁ">
 	<l>dhareyaṁ dakṣiṇabāhumūlamr̥ganābhīkardamaśrīsahō</l>
 	<l>dariyaṁ māḍidanagranēmiśatacūrṇībhūtavīrāribhū</l>
 	<l>varanuddhatrayapādamārgajalamārgāsētudaṇḍapracaṁ</l>
 	<l>ḍarathaṁ padmarathaṁ yaśasthagitadigvārāśipārāpathaṁ</l>
       </lg>
-      <lg n="21">
+      <lg n="21" met="campakamāle">
 	<l>manucaritakke vr̥tti nr̥panītige pañcike laukikaprava</l>
 	<l>rtanegaḷa vārtikaṁ ripuṣaḍanvayarōdada ṭippaṇaṁ dharā</l>
 	<l>varaguṇadondu ṭīku paramārthavivēkada bhāgyavendoḍā</l>
 	<l>janapatiratnaśēkharana rājaguṇaṁ budhasēvyamannirē</l>
       </lg>
-      <lg n="22">
+      <lg n="22" met="mattēbhavikrīḍitaṁ">
 	<l>dhanadārāplavamaṁ virōdhinr̥pakōṭākūpadiṁ mantrayaṁ</l>
 	<l>tranibaddhaprabhuśaktisambhr̥taghaṭīsandōhadiṁ tōḍitō</l>
 	<l>ḍi <note>ka. namatpārthivamaṁ virōdhi.</note> namatpārthivamauḷinr̥tyasuhr̥dāptānēkasatpātranaṁ</l>
 	<l>danamaṁ vardhisutirkumānr̥pana bāhāsāhasaudyānikaṁ</l>
       </lg>
-      <lg n="23">
+      <lg n="23" met="kanda">
 	<l>hārada kaṭṭaḷe vijayaya</l>
 	<l>śōramaṇiyarāgi nelase nr̥panuddharisal</l>
 	<l>vīrada vitaraṇada mahā</l>
 	<l>bhāratuḷādaṇḍamāytu bāhādaṇḍaṁ</l>
       </lg>
-      <lg n="24">
+      <lg n="24" met="kanda">
 	<l>kāmana bhujabalalakṣmiyo</l>
 	<l>kāmana bhujavijayalakṣmiyō pēḻene la</l>
 	<l>kṣmīmatiyembaḷa kulamahi</l>
@@ -1598,13 +1593,13 @@
 	<l>maravaṭṭaṁ madhuvintanaṅgate kaḷaṅkitaṁ vanāsakti ni</l>
 	<l>rneravāytēkene tallatāṅgi taḷedaḷ sauśīlyasaubhāgyamaṁ</l>
       </lg>
-      <lg n="26">
+      <lg n="26" met="campakamāle">
 	<l>taruṇamr̥gīvilōcane marāḷamadālasayāne kēkibhā</l>
 	<l>surakacabhāre kōkayugapīnapayōdhareyāke dīvamā</l>
 	<l>gire nr̥panantaraṅgavanadoḷ sale gōrigoḷirpanullasa</l>
 	<l>tkaraṇagaṇaṅgaḷaṁ kusumasāyakanemba vinōdilubdhakaṁ</l>
       </lg>
-      <lg n="27">
+      <lg n="27" met="mattēbhavikrīḍitaṁ">
 	<l>taruṇārkaṁ nelasirda pūrvagirināthaṁ pōtaśītaprabhā</l>
 	<l>karanoppirdamr̥tābdhi dārakanamēruprīti celvāda jai</l>
 	<l>trarathaṁ tānene sūnu mēgharathaniṁ taḷpāda nuṇpaṅge pa</l>
@@ -1616,7 +1611,7 @@
 	<l>varakucadoḷ taḷataḷipa muttina hāramanikki kīrtimaṁ</l>
 	<l>jari negaḻtintu padmarathanāḷvaniḷātaḷarājyalīleyaṁ</l>
       </lg>
-      <lg n="29">
+      <lg n="29" met="kanda">
 	<l>ire pariṣanmaṇḍaladoḷ</l>
 	<l>haripīṭhē ghaṭita siṁhakaṭitaṭanarasaṁ</l>
 	<l>parivr̥taparimitaparijana</l>
@@ -1640,7 +1635,7 @@
 	<l>jainabhavanakke dugdhanidhi kaṭṭida poṭṭaṇavāri kaṭṭida</l>
 	<l>ttenisidudindu sādhujanasaṅgasamāgamanaprapañcadoḷ</l>
       </lg>
-      <lg n="32">
+      <lg n="32" met="kanda">
 	<l>amr̥takaranudayadoḷ baḷe</l>
 	<l>damr̥tārṇavalahariyinde vēḷāvanamā</l>
 	<l>ḷe muṭuṅkidante banamā</l>
@@ -1664,7 +1659,7 @@
       <p><label type="metrical">va.</label>antu sabhā <note>ga. vacana.</note> sadanadiṁ taḷardu vēdikōpāntamattavāra<lb/>
       ṇakke vāraṇasādānādhipati sārcida mattavāraṇada pūrvāsanamanaḷaṁ<lb/>
       karisi</p>
-      <lg n="35">
+      <lg n="35" met="mahāsragdhare">
 	<l>yatayātaprauḍhiyiṁ miñcina mogavaḍamaṁ bīse kūraṅkuśaṁ prē</l>
 	<l>ritamattēbhakke nānāmaṇikhacitakirīṭaprabhāpuñjamudyō</l>
 	<l>titaśubhraikātapatrakkesage suradhanurjhallarīpaṭṭamaṁ vi</l>
@@ -1673,30 +1668,30 @@
       <p><label type="metrical">va.</label>antu bandu tadvanōpāntadoḷnavakīrṇapaṭṭavardhana<lb/>
       gajēndrasaparyāścaryaparyāyadhāriṇīvāranārī sahasraparītanā<lb/>
       tapōvanavīdhiyoḷ naḍetarpāgaḷ</p>
-      <lg n="36">
+      <lg n="36" met="kanda">
 	<l>puruḍise pōrade peṇṇā</l>
 	<l>turisade piśitakke paridu kollade cētaḥ</l>
 	<l>pariṇamanasukhade suḷivuvu</l>
 	<l>karikēsari beraḷepulle maresāraṅgaṁ</l>
       </lg>
-      <lg n="37">
+      <lg n="37" met="kanda">
 	<l>kariṇi karāṅguḷiyiṁ kē</l>
 	<l>sariya jaratkēsaraṅgaḷaṁ toḍedudu kē</l>
 	<l>sariṇi moleyūḍutirdudu</l>
 	<l>karēṇupōtakkamātmasañjātakkaṁ</l>
       </lg>
-      <lg n="38">
+      <lg n="38" met="kanda">
 	<l>paramatapōnidhigaḷa saṁ</l>
 	<l>carisuva baṭṭeyanagaḻdu naṭṭavisiṭ kā</l>
 	<l>yuragaṁ puḍiyoḷ poraḻu</l>
 	<l>ttire sōgeyanetti sōge piḍidudu navilaṁ</l>
       </lg>
-      <lg n="39">
+      <lg n="39" met="campakamāle">
 	<l>avanatakarṇiyunnamitavakke samuddhatarōmaharṣeyu</l>
 	<l>dvivaḷitapuccha kuṭmaḷitalōcane jōllu malaṅgi meyyano</l>
       </lg>
       <pb n="51"/>
-      <lg n="39">
+      <lg n="39" met="campakamāle">
 	<l>ḍuvinamatīkṣegūḍi nakharāṅkuradiṁ ślathakaṇṭakāṇḍakaṁ</l>
 	<l>ḍuvanapavartisittu puli pullegadondu latāvitānadoḷ</l>
       </lg>
@@ -1714,13 +1709,13 @@
 	<l>lāḍida teṟanādudānr̥pālanahr̥dayaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>tadanantaraṁ</p>
-      <lg n="42">
+      <lg n="42" met="kanda">
 	<l>mandaramaṁ balagoḷḷa pu</l>
 	<l>randaranavolappamaṅgaḷāstamaharha</l>
 	<l>nmandiravaniḷāpati bala</l>
 	<l>vandoḷagaṁ pokku negaḻda gītātōdyaṁ</l>
       </lg>
-      <lg n="43">
+      <lg n="43" met="kanda">
 	<l>jaḷadiṁ candanadiṁ taṁ</l>
 	<l>ḍuḷadiṁ pūmāleyinde caruviṁ dīpā</l>
 	<l>vaḷiyiṁ dhūpadinoppuva</l>
@@ -1738,31 +1733,31 @@
       pākṣatasugandhigandhajalapavitrībhūtacētasanāthībhūtajinālayadiṁ poṟa<lb/>
       maṭṭu gurucaraṇabhakti bhāminīnirdiṣṭaviśiṣṭamārganāsanmārgabhūṣa<lb/>
       ṇaṁ svayamprabhapracalananaḷinōpāntapradēśamaneyde varpāgaḷ</p>
-      <lg n="45">
+      <lg n="45" met="kanda">
 	<l>kāruṇyada kaṇiyenipa ta</l>
 	<l>pōramaṇara naṭṭanaḍuve bhaṭṭārakanā</l>
 	<l>cārada śīlaguṇaṅgaḷa</l>
 	<l>cāritrada naḍuvaṇātmanirpantirdaṁ</l>
       </lg>
-      <lg n="46">
+      <lg n="46" met="kanda">
 	<l>bahuśākhadaśōkānō</l>
 	<l>kahamesedudu muniya peḻge neḻalāge mana</l>
 	<l>svaheyindaṣṭamahāprā</l>
 	<l>tihāryataranereyalendu dūdaṭṭidavol</l>
       </lg>
-      <lg n="47">
+      <lg n="47" met="kanda">
 	<l>mānasamenisida śuddha</l>
 	<l>dhyānaṁ pratyakṣavāgi tānalli sukhā</l>
 	<l>sīnatevaḍedavolirdaṁ</l>
 	<l>maunasudhāsūti maṇiśilāpaṭṭakadoḷ</l>
       </lg>
-      <lg n="48">
+      <lg n="48" met="kanda">
 	<l>pullaśaranañji karbina</l>
 	<l>billaṁ talecamariverasu bisuṭante tapō</l>
 	<l>vallabhana kelada vētrala</l>
 	<l>tōllasitakaḷāpagucchamesedudu tuccaṁ</l>
       </lg>
-      <lg n="49">
+      <lg n="49" met="kanda">
 	<l>khaṇḍisidaṁ muni sumanaḥ</l>
 	<l>kāṇḍananendaḷḷi muḻugevandudu himaru</l>
 	<pb n="53"/>
@@ -1804,13 +1799,13 @@
       <p><label type="metrical">va.</label>emba niravadhi <note>ka. priyapriya.</note> prēyaprītivacanaṁ puḷakadoḷ nanetu harṣa<lb/>
       doḷaraltu ānandāśrubharadoḷ tuṭuṅki baṭiyaṁ dharmaśravaṇapraśaṁ<lb/>
       sōtkaṇṭhanāda nr̥pakaṇṭhīravaṅge</p>
-      <lg n="54">
+      <lg n="54" met="kanda">
 	<l>manadoḷagaṇa kattaleyaṁ</l>
 	<l>munināthana dantakāntikaumudi beṅkō</l>
 	<l>ḷvanamintendaṁ mr̥dumadhu</l>
 	<l>ranisargagabhīra <note>ga. dhīradivyū.</note> divyanadyōktigaḷaṁ</l>
       </lg>
-      <lg n="55">
+      <lg n="55" met="mattēbhavikrīḍitaṁ">
 	<l>nimagēnaśrutamēṁ sasaṁśayamelē bhavyōttamā śrīmadā</l>
 	<l>gamasaṁvāditajīvatatvasahitāstidravyatatvāpadā</l>
 	<l>rthamenippintivayoḷ samantu tiḷivantemmindamuntādoḍa</l>
@@ -1819,7 +1814,7 @@
       <p><label type="metrical">va.</label>endu baleyamāptāgamapramāṇamappa gr̥hasthayatimārga<lb/>
       sūcanātātparyamanāpadmarathamahārājanaṁ svayamprabhamunīśvarar<lb/>
       kiṟidudaṟoḷe tiḷivantirintendu besasidar</p>
-      <lg n="56">
+      <lg n="56" met="kanda">
 	<l>padineṇṭu dōṣadiṁ piṁ</l>
 	<l>gidanantacatuṣṭayātmakaṁ tānāptaṁ</l>
 	<l>viditāgamavādēvana</l>
@@ -1844,13 +1839,13 @@
 	<l>sakanāgaṁ kulahīnanāganeḍeyindalpāyuvāgaṁ dari</l>
 	<l>drakanāgaṁ vikalāṅganāganidu siddhaṁ nambu bhūvallabhā</l>
       </lg>
-      <lg n="60">
+      <lg n="60" met="kanda">
 	<l>vratikaṁ pañcāṇuvrata</l>
 	<l>tati kole husi kaḷavu hādaraṁ tīraduda</l>
 	<l>kkr̥timōhaṁ piṅge guṇa</l>
 	<l>vrataśikṣāvratamanēḻumaṁ taḷedātaṁ</l>
       </lg>
-      <lg n="61">
+      <lg n="61" met="kanda">
 	<l>initu guṇaṅgaḷumaṁ da</l>
 	<l>rśanaśuddhiyanāntu mūṟu pōḻtina dēvā</l>
 	<l>rcanamuṁ ṣaṭkarmamumu</l>
@@ -1882,7 +1877,7 @@
       </lg>
       <p><label type="metrical">va.</label>antānarēndraṁ munīndra kāruṇyajaladhārāsāradharmā<lb/>
       mr̥tāmbupānaprīta cētaścātakanāgi</p>
-      <lg n="64">
+      <lg n="64" met="kanda">
 	<l>tīrdudu hr̥dayakalaṅkaṁ</l>
 	<l>sārdudu puṇyānubandhamakṣayasukhamaṁ</l>
 	<l>pordalṭi paḍedenenage pu</l>
@@ -1934,7 +1929,7 @@
       </lg>
       <p><label type="metrical">va.</label>adaṁ kaṇḍu śarīrādisamastavastugaḷoḷasthiratvamane manade<lb/>
       goṇḍu nirvēgaparanāgi tannoḷintendaṁ</p>
-      <lg n="70">
+      <lg n="70" met="kanda">
 	<l>ennadoḍalennadoḍameyi</l>
 	<l>dennadu sampattiyendu muṟugade peḻkeṁ</l>
 	<l>dennadoḍalennadoḍame yi</l>
@@ -1966,20 +1961,20 @@
 	<l>ddu damēṁ javvanamēṁ taraṅgalateyēṁ sampattiyēṁ vārivā</l>
 	<l>hada sompēnidanityavendu kelarētakkodaluṁ pāḍaluṁ</l>
       </lg>
-      <lg n="75">
+      <lg n="75" met="mattēbhavikrīḍitaṁ">
 	<l>idanāṁ meccene bālyayauvanajarāmr̥tyukramaṁ vyaktamā</l>
 	<l>gadoḍaṁ sālvudidakke mottamodaloḷ tāyeñjaloḷ biṭṭa ga</l>
 	<l>rbhada māṁsāntramanoṭṭikoṇḍu koḷeyoḷ tēṅkāḍi viṇmūtradoḷ</l>
 	<l>pudidētakke baṭikke bīrydaraḍaṟiṁ martyaṁ jugupsaṁ karaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>adalladeyuṁ</p>
-      <lg n="76">
+      <lg n="76" met="mattēbhavikrīḍitaṁ">
 	<l>modaloḷ puṭṭuva nōvu sāvina samānaṁ bālyadoḷ baḻda bā</l>
 	<l>badariṣṭaṁ navayauvanaṁ mudamukhaṁ sarvapramādakke tāṁ</l>
 	<l>sadanaṁ būdiyaboṭṭu bīdiya soḍar muppinnegaṁ balleneṁ</l>
 	<l>bide dal citravanityanāṭakada jōhaṁ tīrdudiṁ sāladē</l>
       </lg>
-      <lg n="77">
+      <lg n="77" met="mattēbhavikrīḍitaṁ">
 	<l>karavālaṁ piḍidettalaśvagajamaṁ māppāḍigottal manō</l>
 	<l>hariyar bandoḍalampu pompuḷise maivettaltanūbhōgavā</l>
 	<l>sphuritōrudvayavēgamarcchatabhujōdyōgaṁ saḍiltandama</l>
@@ -1991,7 +1986,7 @@
 	<l>ḍaṭivudu naretereyiṁ ma</l>
 	<l>ttaṭipar nōḍuvaradento peṇḍira mogamaṁ</l>
       </lg>
-      <lg n="79">
+      <lg n="79" met="kanda">
 	<l>vīrarasaṁ moneyoḷ śr̥ṁ</l>
 	<l>gārarasaṁ maneyoḷaḷavigaṭṭidire jasamaṁ</l>
 	<l>tāradoḍe polludu yaśō</l>
@@ -2017,7 +2012,7 @@
       <p><label type="metrical">va.</label>sabhābhavanamaṇiviṣṭarādhiṣṭitaniṣṭabandhusanābhijanamantrimaha<lb/>
       ttaramakuṭabaddhaprasiddhaparijanamaṁ barisi nijamanōgatōdyōgama<lb/>
       navargoḍambaḍe tiḷipi baleyamārājādhirājaṁ yuvarājanaṁ</p>
-      <lg n="82">
+      <lg n="82" met="kanda">
 	<l>baravēḻaloḍaṁ vinayame</l>
 	<l>parijaṁ paḍedantu bandu tanayaṁ bhūbhr̥</l>
 	<l>ccaraṇāmbujanakhatārā</l>
@@ -2039,7 +2034,7 @@
 	<l>sr̥tisammōhanapātranaṁ sutana ninnaṁ pettumāṁ karmasaṁ</l>
 	<l>tatiyaṁ tūḻdoḍindu lōkapitr̥sāmānyatvamaṁ tāḷenē</l>
       </lg>
-      <lg n="85">
+      <lg n="85" met="kanda">
 	<l>adayindaṁ pravrajyā</l>
 	<l>sudatige kaigoṭṭa tōḷge bhūmiya bharama</l>
 	<l>ppudasahyamanāgisada</l>
@@ -2054,7 +2049,7 @@
 	<l>pāvaḍardante poyyaḍedanante muṟuṅgidanante cinteyoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antirda magana mogamaṁ nōḍi</p>
-      <lg n="87">
+      <lg n="87" met="kanda">
 	<l>bhrāntaravol maruguvarē</l>
 	<l>cintisuvare paramasaukhyalābhō <note>ka. dyama.</note> dayadoḷ</l>
 	<l>santasamaṁ taḷeyade nī</l>
@@ -2084,7 +2079,7 @@
 	<l>bhūnāgaṁ pottu dēva nittarisuvudē</l>
       </lg>
       <p><label type="metrical">va.</label>embudumarasanintendaṁ</p>
-      <lg n="91">
+      <lg n="91" met="campakamāle">
 	<l>kavacaharaṅge nītimakarandamukhāmburuhaṅge madhvaca</l>
 	<l>śravaṇavataṁsakaṅge ninagaṁ dhare tiṇṇame kanda cāpasaṁ</l>
 	<l>bhavakiṇakaṇṭakāḷimabhujābhujagaṁ maṇimāḍa tāne tā</l>
@@ -2104,19 +2099,19 @@
       <p><label type="metrical">va.</label>antu binnavisida purōdhasapurasparaṁ pratipradhānatāṁ<lb/>
       būlapurassaraṁ rājyābhiṣavaṇamaṇḍapadoḷ maṅgaḷavidhānamanavyavadhā<lb/>
       naṁmāḍivendu kaḷupidāgaḷ</p>
-      <lg n="93">
+      <lg n="93" met="kanda">
 	<l>paramana pariniṣkramaṇāṁ</l>
 	<l>taradoḷ binnavisi pōpa lōkāntikadē</l>
 	<l>varavol pokkar vasudhā</l>
 	<l>parakalpavimānavenipa nr̥pamaṇḍalamaṁ</l>
       </lg>
-      <lg n="94">
+      <lg n="94" met="kanda">
 	<l>kanakamaṇiracitamaṇṭapa</l>
 	<l>vinihita kalyāṇavastu vistāramagu</l>
 	<l>rvenisidudu gr̥hamahattara</l>
 	<l>janakr̥tyavyantarātiśayamembinegaṁ</l>
       </lg>
-      <lg n="95">
+      <lg n="95" met="kanda">
 	<l>guḍi supratiṣṭakaṁ ka</l>
 	<l>nnaḍi kaḷaśaṁ cāmarāḷi śr̥ṅgāraṁ be</l>
 	<l>ḷoḍe tāḷavr̥ntavoppaṁ</l>
@@ -2125,8 +2120,7 @@
       <p><label type="metrical">va.</label>anantaraṁ padmarathapr̥thīnāthaṁ āsthānamaṇḍapadinēḻiloḍa<lb/>
       nēḻci makuṭabaddhapracaṇḍamaṇḍaḷikara valayada karṇābharaṇada kēyū<lb/>
       rada ratnahārada jhaḷavaṭṭigeya toḍara kaḍagada beḍaṅguvesadinaḍigaḍige<lb/>
-      nelananuggaḍisuvantiruṇmi poṇṇuva jhaṇajhaṇatkāradoḷamājhaṇajhaṇa<pb n="64"
-      />
+      nelananuggaḍisuvantiruṇmi poṇṇuva jhaṇajhaṇatkāradoḷamājhaṇajhaṇa<pb n="64"/>
       tkāradoḍane gaḍaṇisi nuḍivante karṇasubhagavāda puṇyagaṇyapuṇyā<lb/>
       kāradhāriṇīvarakāntākadambatanulatāparimaḷadoḷ parimaḻiyāḍuva<lb/>
       maḻidumbigaḷa pañcamada nuṇsarakke biṭyāṭikevaḍeda nūpurakalāpatu<lb/>
@@ -2160,13 +2154,13 @@
       </lg>
       <pb n="65"/>
       <p><label type="metrical">va.</label>ā samayadalli</p>
-      <lg n="99">
+      <lg n="99" met="kanda">
 	<l>maṟe kambaniyiṁ daniyiṁ</l>
 	<l>moṟegēṟida makuṭadinde miñcogeye poda</l>
 	<l>lduṟubilindaṁ munnaḍiyoḷ</l>
 	<l>maṟegālamanandu sūnu tandege tandaṁ</l>
       </lg>
-      <lg n="100">
+      <lg n="100" met="campakamāle">
 	<l>manadoḷagandhakārada kaḍal kavitarpudu ninna vaktracaṁ</l>
 	<l>drana beḷagomme tōṟidoḍe vallabha nīṁ bisuṭintu pōge jī</l>
 	<l>vanamemagentu nātha baravēdanalāgade <note>ga. nātha.</note> dēva satta pō</l>
@@ -2178,14 +2172,14 @@
 	<l>daramanegindu pēṟare mahattararaṁ nr̥pasiṁha nīṁ tapa</l>
 	<l>staruṇige kūrtudaṁ nuḍivoḍīyare hēyigargaṅgacittamaṁ</l>
       </lg>
-      <lg n="102">
+      <lg n="102" met="campakamāle">
 	<l>laḷitavilāsalāsyarasaminne magēkeṟe dēva vallakī</l>
 	<l>kaḷaravadimpanārpesariḍalbalavar nr̥panīṟe gītamaṁ</l>
 	<l>juḷaninadakke meccadudu mecci parāradhinātha nīṁ tapa</l>
 	<l>kkeḷasi baṭikke pōda baṭikāvemagēke nr̥pālamanmathā</l>
       </lg>
       <p><label type="metrical">va.</label>endu palumbi pambalisuva peṇḍavāsada taṇḍamaṁ kaṇḍu</p>
-      <lg n="103">
+      <lg n="103" met="mattēbhavikrīḍitaṁ">
 	<l>vasudhādhīśana tējavallave kumāraṁ nimmanāraydu ra</l>
 	<l>kṣisalīmaṅgalayātreyoḷ drutaviḍal bāydiṭṭabilrāga sai</l>
 	<l>risimiṁ svāmiya cittamaṁ kadaḍadattalsārimendotti ba</l>
@@ -2256,7 +2250,7 @@
       </lg>
       <p><label type="metrical">va.</label>āgaḷ santarjitōbhayapāṇi pallavaṁ bhūvallabhaṁ vidūṣakana<lb/>
       nintendaṁ :—</p>
-      <lg n="6">
+      <lg n="6" met="kanda">
         <l>pulliṁ kaṣṭaṁ rājyaṁ</l>
         <l>vallabheyennadoḍe nōnta baḍavannoḍalaṁ</l>
         <l>sallēkhanadindiḍipidu</l>
@@ -2269,7 +2263,7 @@
       santamiṭṭirisi pādamārgadiṁ svayamprabhaprabhuvina āśramāraṇyapuṇyā<lb/>
       raṇyamaṁ pugutandu tannu nīndravr̥ndārakana samudāyasahasramaṁ<lb/>
       śrī pradakṣiṇaṅgeyu</p>
-      <lg n="7">
+      <lg n="7" met="kanda">
         <l>gurupada sarasiruhadoḷā<note place="bottom" n="4">ka sarasīja,</note></l>
         <l>naranāthana vinatamakuṭamaṇi phaiṇigaḷino</l>
         <pb n="69"/>
@@ -2278,13 +2272,13 @@
       </lg>
       <p><label type="metrical">va.</label>anantaraṁ sādhusabhāsadapariṣadvalayadoḷ munināyaka<lb/>
       prasādāsāditātmanāgi</p>
-      <lg n="8">
+      <lg n="8" met="kanda">
         <l>odavire śāntarasaṁ ci</l>
         <l>ttadaruci javanikevoleseye naṭaneya nēpa</l>
         <l>thyada dēvanr̥pati bahurū</l>
         <l>pada jōhamaniṭipidaṁ bhavaprakaraṇadoḷ</l>
       </lg>
-      <lg n="9">
+      <lg n="9" met="campakamāle">
         <l>nile mukhapadmadoḷ paramapañcapadaṁ kamalāsanakke mai</l>
         <l>sale bahirantaraṅgada parigrahaśākheyivendu kuntaḷā</l>
         <l>valiyaniṭimpidaṁ vimalaśuddhatapaḥphalasaukhyayōgadoḷ</l>
@@ -2293,13 +2287,13 @@
       <p><label type="metrical">va.</label>antu paramagurupādapadmōpāntadoḷ sahadīkṣālakṣita<lb/>
       pañcaśataprasiddha makuṭabaddhanuṁ nirvr̥tiniyamitakatipayāvarōdhakāṁ<lb/>
       tākadambanumāgi</p>
-      <lg n="10">
+      <lg n="10" met="campakamāle">
         <l>poreyadu hiṁse pordadanr̥taṁ nasu sōṅkadu ca ryavaṅganā</l>
         <l>suratada vārte geṇṭeraḍumilla parigrahabhāramembinaṁ</l>
         <l>dorekoḷe jātarūpavidhi pañcamahāvratadhāriyādanu</l>
         <l>smarisidanirvateṇṭenipa mūlaguṇaṅgaḷumaṁ munīśvaraṁ</l>
       </lg>
-      <lg n="11">
+      <lg n="11" met="mattēbhavikrīḍitaṁ">
         <l>sudr̥ḍhābhyāsamatiprakāśalaghuvātādhāradiṁ nityasau</l>
         <l>khyadaśālakṣmiya cittamaṁ paḍeda mūlaṁ ratnamaṁ keyde mā</l>
         <l>ḍidanuṁ dāṇṭidanuṁ munīndra vaṇijaṁ nirvighnadiṁ dvādaśāṁ</l>
@@ -2312,7 +2306,7 @@
         <l>rpaḍisidanaṅgadoḷ vacanadoḷ manadoḷ parapīḍe pordado</l>
         <l>ḷpaḍarvinegaṁ triguptigaḷumaṁ jinaśāsanaratna dīpakaṁ</l>
       </lg>
-      <lg n="13">
+      <lg n="13" met="kanda">
         <l>padineṇṭu sāsiraṁ śī</l>
         <l>ladoḷesedembattu nālku lakke guṇaṅgaḷa</l>
         <l>pudidu kaṭidaṁ pramādaṁ</l>
@@ -2322,7 +2316,7 @@
       nōkaṣāyamuṁ mandanandapavanāndōḷita svacchajalaśaivalapaṭaḷadaṁ<lb/>
       tiroyyanōsarisaloḍage śuddhātmabhāvanābaladiṁ samastaguṇasthāna<lb/>
       doḷ nindapramattasaṁyatanādanantuvalladeyuṁ</p>
-      <lg n="14">
+      <lg n="14" met="mattēbhavikrīḍitaṁ">
         <l>kṣameyiṁ mārdavadiṁ r̥juprakr̥tiyiṁ satyōktiyiṁ śaucadiṁ</l>
         <l>yamadindaṁ tapadinda dānaruciyiṁ niṣkriñcanabrahmaca</l>
         <l>ryamahāmārgadisintu<note place="bottom" n="3">ka. rye.</note> kūḍe daśadharmaṅgaḷ bhavāraṇyasaṁ</l>
@@ -2361,7 +2355,7 @@
         <l>biriye siḍil siḍille age kallabaḷāranavol tapōdhanaṁ</l>
         <l>maramodalirdanenna doḍalenna doḍambaḍe mēghakāladoḷ</l>
       </lg>
-      <lg n="20">
+      <lg n="20" met="utpalamālike">
         <l>vīratapasvi nindaniruḷuṁ pagaluṁ himapuñjamaṅgadoḷ</l>
         <l>būramanoṭṭidantaleye taṇṇilagēṟba taraṅgaśīkarā</l>
         <l>sārada mañju suttiṟidu kuttiliyuttire māgeyoḷ nadī</l>
@@ -2370,7 +2364,7 @@
       <p><label type="metrical">va.</label>antu paḍḍidhamāda bāhyatapastāpadiṁ hr̥dayapaṭṭaṁ puṭa<lb/>
       viṭṭante karmāvalōhakāḷikeyiṁ piṅguvinaṁ pramatā pramatta guṇasthā<lb/>
       navartiyāgaloḍaṁ</p>
-      <lg n="21">
+      <lg n="21" met="kanda">
 	<l>ī vidhadiṁ panneraḍu ta<note place="bottom" n="2">ga. tamaṁ.</note></l>
 	<l>pōvidhiyaṁ dhairyadinda nerapi samatvē</l>
 	<pb n="72"/>
@@ -2385,7 +2379,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu viśōdhipariṇāmasāmarthyadinanivr̥tti pariṇāmō<lb/>
       pēkṣeyanappu keydu</p>
-      <lg n="23">
+      <lg n="23" met="kanda">
         <l>uḍuge madaṁ piḍige malaṁ</l>
         <l>keḍe jaṅghāśaktiyūthapati kaḍupina saṁ</l>
         <l>gaḍamanuṭivante tapadiṁ</l>
@@ -2405,13 +2399,13 @@
         <l>paige guṟiyappavol pratimeyapratimaṁ<note place="bottom" n="2">ga. pratiyanapratimaṁ.</note> pratimāṅgayōgadoḷ</l>
       </lg>
       <pb n="73"/>
-      <lg n="26">
+      <lg n="26" met="kanda">
         <l>nandada bisilaṁ bemaroge</l>
         <l>tandu tanūmaḷada kadaḍuverasiṭiye tapō</l>
         <l>vr̥ndārakanodavida kā</l>
         <l>ḷindiya barivonalanānta giriyantirda0</l>
       </lg>
-      <lg n="27">
+      <lg n="27" met="kanda">
         <l>gījagana gūḍu kuntala</l>
         <l>rājiya baḷaviḍidu kenne yindiḍiye tapō</l>
         <l>rājanapavargalakṣmisa</l>
@@ -2452,14 +2446,14 @@
         <l>trimacaityālayavandanōtkaḷitacittaṁ brahmacaryakke bhaṁ</l>
         <l>gamiḷāsparśanavembavolnaḍevanambhōdhādhradoḷtāpasaṁ</l>
       </lg>
-      <lg n="33">
+      <lg n="33" met="kanda">
         <l>onduṭidare pakṣaṁ maka</l>
         <l>randamahīdharada kandarōpaladoḷtāṁ</l>
         <l>nindaṁ suṭiyade pakṣaṁ</l>
         <l>kundida kaḷahaṁsanante munikaḷahaṁsaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu paramōpēkṣāparipāḷanada sēdeyoḷ</p>
-      <lg n="34">
+      <lg n="34" met="kanda">
         <l>praśamisida mōhanīya</l>
         <l>praśāntiyiṁ sūkṣmasāmparāyakṣapakō</l>
         <l>paśamakasaṁyutanādaṁ</l>
@@ -2480,7 +2474,7 @@
         <l>tanuvā ytā tīrthakr̥tanāmakarmavanīvaṣōḍaśabhāva neyebhāvadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antu nōntu</p>
-      <lg n="37">
+      <lg n="37" met="kanda">
         <l>prāyōpagamanavidhiyiṁ</l>
         <l>kāyamanaḷavaḍisi vimaḷaśuddha dhyānaṁ</l>
         <l>dhaiyadoḷamare mumukṣu</l>
@@ -2492,7 +2486,7 @@
         <l>taḷḷadirdu jīvaśaramaṁ biḍe dhārmikacakravarti tāṁ</l>
         <l>piḷḷu baḷillu mēgogedu tāgidudacyutakalpalakṣmyamaṁ</l>
       </lg>
-      <lg n="39">
+      <lg n="39" met="kanda">
         <l>aṇimādimaṇigaṇaṅgaḷa</l>
         <l>kaṇi sāgarasaṁmitāyuviṅgāgaravoṁ</l>
         <l>daṇakada rāgada bhōgada</l>
@@ -2543,7 +2537,7 @@
         <l>bēṭada goñcalante manavemba toḍambeyoḷommodal sukhā<note place="bottom" n="1">ka. bōṭada.</note></l>
         <l>sōṭamanīyavennavu manaḥpravicārada kāmakēḷigaḷa</l>
       </lg>
-      <lg n="47">
+      <lg n="47" met="campakamāle">
         <l>tarulateyaṁ vasantasamayaṁ kalitōdyamasaurabhaṅgaḷoḷ</l>
         <l>poredavolaṅganāsahitavādivijādhipanaṁ manaḥpravī</l>
         <l>caraṇasubōdayaṁ samasamudbhavasaṅgatiyindalampina</l>
@@ -2621,20 +2615,20 @@
         <l>drū taḷamāytu pāvanapadaṁ pulakōdyamasasya sampadaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>anantaraṁ viśiṣṭa śarmanavanīvallabhaṅgintendaṁ :—</p>
-      <lg n="59">
+      <lg n="59" met="gīti">
         <l>kr̥takr̥tyarādevāṁ muṁ</l>
         <l>sutanaṁ trailōkyanāthanaṁ paḍedaṁ</l>
         <l>patiyaṁ nimmaṁ nōḍida</l>
         <l>katadindinne mage dēva bīḷkoḍavēṁ</l>
       </lg>
       <p>va । embudumādharāmarabinnapavanavadhārisi</p>
-      <lg n="60">
+      <lg n="60" met="kanda">
         <l>samanisida kalpa kujadā</l>
         <l>rame paṇi āgidavolittu, naranāthana tōḷ 1</l>
         <l>sumanōhakamambudanā</l>
         <l>mamumaṁ dviguṇisidudiṣṭa śarmaṅgāgaḷa</l>
       </lg>
-      <lg n="61">
+      <lg n="61" met="kanda">
         <l>oḍeyaḷa manakke vallabhe</l>
         <l>yoḍeyaḷ‌ rājyakke madanamañjariyene me</l>
         <l>luḍigegaḷiṁ māsalgaḷe</l>
@@ -2655,7 +2649,7 @@
         <l>ppuvu tāvēṁ bandu jr̥mbhāvaḷi mukharasadoḷ ninduvaṅgāṁśugaḷḷuṁ</l>
         <l>duva bhūṣāragaḷanduva muḍidalargaḷ kanduvantalli kaṇḍaṁ</l>
       </lg>
-      <lg n="64">
+      <lg n="64" met="mattēbhavikrīḍitaṁ">
         <l>khaḷakāḷāntakavajrapātamanamartyāgrēsaraṁ kaṇḍu saṁ</l>
         <l>caḷanādaṁ gaḍa koṅkidaṁ gaḍeḍeyoḷ taḷḷaṅkagoṇḍaṁ gaḍā !</l>
         <l>kuḷanādaṁ gaḍadonduvilla manamaṁ mōraisi kaṭṭāyadiṁ</l>
@@ -2669,7 +2663,7 @@
         <l>parilateyene kaigaḷa śuddha caitanyarūpaṁ</l>
         <l>giraleḍeyene cittaṁ dēvatāniṣṭhanādaṁ</l>
       </lg>
-      <lg n="66">
+      <lg n="66" met="kanda">
         <l>ittal sākētadoḷama</l>
         <l>rotta manavadhiyinanantanāthōdayamaṁ</l>
         <l>cittadoḷayidaladiṅgaḷa</l>
@@ -2688,7 +2682,7 @@
         <l>kārilladeyuṁ kaduvu</l>
         <l>nērāṇiya honna maṇe kubērana besadiṁ</l>
       </lg>
-      <lg n="69">
+      <lg n="69" met="kanda">
         <l>ālivaralindragōpaṁ</l>
         <l>sāliṭṭu dabinduvendu gr̥hakēkigaḷuṁ</l>
         <l>pīligaḷanetti kuṇiduvu</l>
@@ -2734,7 +2728,7 @@
       </lg>
       <p><label type="metrical">va.</label>ānitambinīkadambamaṁ tembelaremba ḍavavaḷanaṅgajarājaṅgā<note place="bottom" n="1">ga. paḍevaḷaṁ.</note>
       tōruvante bēvēṭe nilipante rājāṅgaṇadoḷe tirdi nilisi</p>
-      <lg n="74">
+      <lg n="74" met="kanda">
         <l>desedeseyenitakkaṁ dara</l>
         <l>hasitānanavaḷayadante sogayipa padmā !</l>
         <l>disarōvaraṅgaḷoḷ paḷa</l>
@@ -2743,7 +2737,7 @@
       <p><label type="metrical">va.</label>śrī, hrī, dhr̥ti, kīrti, buddhi, lakṣmi embuvarumaṁ<lb/>
       pūrvadiśānāthaṁ sarvadiśārakṣaṇārthaṁ kaḷisidanendu tōyi piṅgisi<lb/>
       mattanintendaṁ —</p>
-      <lg n="75">
+      <lg n="75" met="kanda">
         <l>vicakilakuruvakavakuḷa</l>
         <l>pracayade maṇḍavige campeyaṁ nelemāḍaṁ</l>
         <pb n="83"/>
@@ -2771,13 +2765,13 @@
         <l>dhāgāramāge nelasida</l>
         <l>rāgiṇiyaranāḍi pāḍi sale bagegoḷisal</l>
       </lg>
-      <lg n="78">
+      <lg n="78" met="kanda">
         <l>manadolaviṁ besasidanī</l>
         <l>janavaniḷādēvi pr̥thvi padmāvati kāṁ</l>
         <l>cane navamike sīte surāṁ</l>
         <l>gane candrādēviyembareṇṇaranindraṁ</l>
       </lg>
-      <lg n="79">
+      <lg n="79" met="kanda">
         <l>rārājipa rucakadudī</l>
         <l>cīruciratarāṣṭra śikharadoḷ nelasidarī !</l>
         <pb n="84"/>
@@ -2805,7 +2799,7 @@
         <l>ṇṇuḍiyanavargiḍu va seḷeyane<note place="bottom" n="1">ga. yendene.</note></l>
         <l>paḍiyukege suravadhūṭi kaṭṭigeviḍidaḷ</l>
       </lg>
-      <lg n="82">
+      <lg n="82" met="kanda">
         <l>attaliru candrarāja ku</l>
         <l>lōttameyōlagake samayavendettidaḷoṁ</l>
         <l>dettida kaṭṭigeyendene</l>
@@ -2830,13 +2824,13 @@
         <l>pariyaṇamaṁ nr̥pēśvariyanārōgisal kare mañjughōṣeyeṁ</l>
         <l>darasige bōnamettalulida marēndramahattarījanaṁ</l>
       </lg>
-      <lg n="86">
+      <lg n="86" met="campakamāle">
         <l>kariripupīṭhamaṁ toḍedu pāsuva katturinīradhāreyaṁ</l>
         <l>parasuva muttinekka saradiṁ kaḍeyikkuva pārijātado</l>
         <l>ḷḷaralanudircuvirtarada gaddigeyikkuva sambhramaṅgaḷiṁ</l>
         <l>parimaliyāḍidar sudatiyōlagasāleyoḷindrakānteyar</l>
       </lg>
-      <lg n="87">
+      <lg n="87" met="kanda">
         <l>esagidudu napiya sōneya</l>
         <l>nasadaḷavenisidudu meccinaccariyaṁ bā</l>
         <l>jisuvamararamaṇiyarkaḷa</l>
@@ -2961,7 +2955,7 @@
         <l>vr̥ndāraki dēvige hari</l>
         <l>candanamaṁ tandu nīḍalade nindaḷ</l>
       </lg>
-      <lg n="105">
+      <lg n="105" met="kanda">
         <l>poḍaviyanurāgamide kā</l>
         <l>lpiḍidappudu vītarāganaṁ paḍedoḍaliṁ !</l>
         <l>biḍadirele dēviyembavo</l>
@@ -2974,7 +2968,7 @@
         <l>kharanavamālikāvisaradiṁ śaśibimbakaḷaṅkalēkheyaṁ</l>
         <l>pariharipante beḷasadanaṁ mēdamr̥tāṁśuvakkeyā</l>
       </lg>
-      <lg n="107">
+      <lg n="107" met="kanda">
         <l>alasamr̥dugamane bhūṣaṇa</l>
         <l>vilāsamaṇḍapadineṭṭu sajjegevandaḷ :</l>
         <l>pulinataḷadinda mellane</l>
@@ -3003,7 +2997,7 @@
         <l>pepeyembavol balada kombinoḷoyyane pēyi kaiyanu</l>
         <l>nmattagajēndravirdoḍe gajēndramadālasayāne nōḍidaḷ</l>
       </lg>
-      <lg n="111">
+      <lg n="111" met="kanda">
         <l>iṇigiḍidiṇiyaṁ koḷḷaṇi<note place="bottom" n="1">ka, iniḍi</note></l>
         <l>naṇidu nelaṁ biriye keledu maledōledidiroḷ</l>
         <l>maṇikada nasegasavasadiṁ</l>
@@ -3021,7 +3015,7 @@
         <l>biḷiyāne misise mogamu</l>
         <l>jjaḷisuva mole maleva lakṣmiyaṁ sati kaṇḍaḷ</l>
       </lg>
-      <lg n="114">
+      <lg n="114" met="utpalamālike">
         <l>saurabhamaṁ daḷaṅgoḷise baṇṇade nuṇṇise rātri māḷikā</l>
         <l>kāre toḍarci nārugida tiṅgaḷa taṇṇadiraṁ namērumaṁ</l>
         <l>dāradaralgaḷaṁ tanage nīḍidarendolavinde nōḍidaḷ<note place="bottom" n="2">ka. nīḍidaḷeṁ.</note></l>
@@ -3040,7 +3034,7 @@
         <l>bhavadadhināthatējamumanennu maniṁ keḷemāṭṭudendu po</l>
         <l>rduva teṟadinde mūḍuveḷanēsanambujanētre nōḍidaḷ</l>
       </lg>
-      <lg n="117">
+      <lg n="117" met="kanda">
         <l>iniyana kaḍugāḍi manō</l>
         <l>jana bennaṭṭidoḍe bisuṭa paḍiyigeyene tō</l>
         <l>lonaloḷage poḷeva māmboṇa</l>
@@ -3052,20 +3046,20 @@
         <l>gaḷo diṭavendu kai taḍave kaṇ naḍeyāḍe latāṅgi kaṇḍaḷu</l>
         <l>jvaḷakaḷaśaṅgaḷaṁ ghanarasākaḷitaṅgaḷanunna taṅgaḷaṁ</l>
       </lg>
-      <lg n="119">
+      <lg n="119" met="kanda">
         <l>parimaḷamiḷadadhimālā</l>
         <l>caraṇāhataśithilaśithiladaradaḷasandhi</l>
         <l>sṭuritamakarandasundara</l>
         <l>daritasarōvarajavanamanaṅgane kaṇḍaḷ</l>
       </lg>
-      <lg n="120">
+      <lg n="120" met="campakamāle">
         <l>moreva ravaṅgaḷiṁ parasuvante payaḥkaṇakāntiyiṁ niraṁ</l>
         <l>tarameḷamuttinakṣategaḷiṁ taḷivante taraṅgabāhuva</l>
         <l>llarigaḷanappuvanteseva pālgaḍalaṁ naḍenōḍidaḷ taḷō</l>
         <l>dari vadanēndumaṇḍalada kaumudiyaṁ karegaṇvadantuṭaṁ</l>
       </lg>
       <pb n="92"/>
-      <lg n="121">
+      <lg n="121" met="kanda">
         <l>tanumadhye kēsaracchavi</l>
         <l>vanajānane pr̥thunitambe kaṇḍaḷ nr̥pasiṁ</l>
         <l>hana siṁhasiṁhasēnā</l>
@@ -3077,7 +3071,7 @@
         <l>pānamanātta citrarasalāsyavitānamanāvr̥ tāca</l>
         <l>dyānamanāsitatridaśadampatibhūṣaṇabhāsamānasaṁ</l>
       </lg>
-      <lg n="123">
+      <lg n="123" met="kanda">
         <l>bhavanāmaradampatigaḷa</l>
         <l>navaratnābharaṇa kiraṇadiṁ suracāpa :</l>
         <l>cchaviyanagevoyda paḍalige</l>
@@ -3096,7 +3090,7 @@
         <l>sogayisuvurimāleyaṁ talōdari kaṇḍaḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
-      <lg n="126">
+      <lg n="126" met="kanda">
         <l>daradaḷitakētakīkusu</l>
         <l>marajaṅgaḷoḷākhe kūḍi poredasitēndī</l>
         <l>varamambujadoḷ puguvaṁ</l>
@@ -3130,7 +3124,7 @@
         <l>yuvatīprōlagarbhadoḷ nelasidaṁ banda yindē vā</l>
         <l>ḍivadoḷ kārtikadoḷ praśāntimadoḷantārēvatītāreyoḷ</l>
       </lg>
-      <lg n="130">
+      <lg n="130" met="campakamāle">
         <l>paḷukina sālabhañjikeya madhyadoḷindukalā0kuraṁ teliṁ</l>
         <l>boḷedavolāva bēvasamumāva vikāramumāva cihna muṁ</l>
         <pb n="94"/>
@@ -3164,7 +3158,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu paripūrṇavāsaravasantōtsavaprasavānurāgavāga<lb/>
       loḍaṁ</p>
-      <lg n="135">
+      <lg n="135" met="kanda">
         <l>ombhattu sāgarōpama</l>
         <l>diṁ baṭike tr̥tīyapādapalyōpamumā</l>
         <pb n="95"/>
@@ -3172,7 +3166,7 @@
         <l>bembaḷedappidudu vimalatīrthādhipanā</l>
       </lg>
       <p><label type="metrical">va.</label>antu dharmavyadhavāda kāladoḷ</p>
-      <lg n="136">
+      <lg n="136" met="mattēbhavikrīḍitaṁ">
         <l>śaśisūryādinavagrahaṅgaḷire tantammuccadoḷ śuddhala</l>
         <l>gna śubhaśrīgaganāntarālatalamaṁ niṣkalmaṣaṁ māḍe kū 1</l>
         <l>ḍe śivākhyānaviśiṣṭa yōgamesedirdāṣāḍhakr̥ṣṇa trayō</l>
@@ -3193,7 +3187,7 @@
     <div type="āśvāsaṁ" n="5">
       <pb n="96"/>
       <head>pañcamāśvāsaṁ</head>
-      <lg n="1">
+      <lg n="1" met="kanda">
 	<l>śrīvanitege sompu vaca</l>
 	<l>śrīvanitege pempu kīrtivanitege sobagu</l>
 	<l>ddhāvisuvinamogedaniḷā</l>
@@ -3211,13 +3205,13 @@
 	<l>nnaramukhadavante bhāktikanavol balavandudu vahni saggadiṁ</l>
 	<l>surivalargampanāntu jaḍadantaḍiyiṭṭudu mandamārutaṁ</l>
       </lg>
-      <lg n="4">
+      <lg n="4" met="campakamāle">
 	<l>aviraḷamāduvāpurado <note>1. ga. ḷītana.</note> ḷīśana janmamahōtsavakke tī</l>
 	<l>vuva kalaśaṅgaḷarcisuva kannaḍi barcisikoḷḷa peṇḍirā</l>
 	<l>ḍuva rasalāsyamōduva śubhadhvani pāḍuva pañcamāḍi ka</l>
 	<l>ṭṭu naguḍi poyya baddavaṇamettuva muttina māledōraṇaṁ</l>
       </lg>
-      <lg n="5">
+      <lg n="5" met="kanda">
 	<l>kēsarada <note>2. ka. rasade.</note> sarade bīsuva</l>
 	<l>sausavamaṁ kērikēriyoḷ manemaneyoḷ</l>
 	<l>sūsuva suṭṭure rāgadi</l>
@@ -3253,20 +3247,20 @@
 	<l>bēḍiyiṭṭu mūme poḍevaṭṭu śatakratu sānurāgadiṁ</l>
       </lg>
       <pb n="98"/>
-      <lg n="8">
+      <lg n="8" met="kanda">
 	<l>janmamr̥tivirahitaṅge ja</l>
 	<l>gannandanamaṇige bhaktibharacaritamanaṁ</l>
 	<l>janmābhiṣēkavembu</l>
 	<l>dyanmahamaṁ māḍalāgaludyatanādaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>annegamattal</p>
-      <lg n="9">
+      <lg n="9" met="mattēbhavikrīḍitaṁ">
 	<l>abhavaṁ śrīmadanantanāthanudayaṅgeydirdudaṁ śaṅkhaduṁ</l>
 	<l>dubhi kaṇṭhīravaghaṇṭikāprakaranādaṁ sāluvantāge bha</l>
 	<l>ktibharānamrakirīṭarābhavanavānavyantarājyōtiṣa</l>
 	<l>prabhukalpēndracaturnikāyadivijar kaikoṇḍarutsāhamaṁ</l>
       </lg>
-      <lg n="10">
+      <lg n="10" met="mahāsragdhare">
 	<l>madapūrāplāvitānēkapaghaṭi ghanaraṅgattu raṅgavrajaṁ kē</l>
 	<l>tudaḷavyōmādarasyandanatati ghaṭitāstra spu radvispu liṅgaṁ</l>
 	<l>padagaṁ nirghōṣitābhraṅkaṣavr̥ṣabhacayaṁ lāsyagāndharvalīlā</l>
@@ -3285,7 +3279,7 @@
 	<l>kaguruśrīpadapūjanātiśaya navyadravyadivyāṅganā</l>
 	<l>praguṇaprastutagītavādyanaṭanāddyākinīsaṁyutar</l>
       </lg>
-      <lg n="13">
+      <lg n="13" met="mahāsragdhare">
 	<l>deseyellaṁ nūtna ratnābharaṇakaraṇajālaṅgaḷiṁ tēṅke taḷtā</l>
 	<l>gasamellaṁ chatracitradhvajacamaraja nānāvimānaṅgaḷiṁ ci</l>
       </lg>
@@ -3308,7 +3302,7 @@
       paṭahalaṭahagambhīrabhambhāraśaṅkhaśr̥ṅgadundubhimr̥daṅgajayaghaṇṭāmura<lb/>
       jakahaḷōttāḷakōḷāhalaṁ meṟeye dēvēndravr̥ndamonde pantiyiṁ<lb/>
       tintiṇivaḍedu ayōdhyāmukhavāgi taḷardu barpāgaḷa</p>
-      <lg n="15">
+      <lg n="15" met="campakamāle">
 	<l>uliva varūthinīravada balluli baggisa dēvacāraṇā</l>
 	<l>valigaḷa keyya kōl nilisalāgida kalpajavāhinīmahā</l>
 	<l>jaladhiya nicce yaccugaḷa meccugaḷaccarivalligalligēṁ</l>
@@ -3354,11 +3348,11 @@
 	<l>gyāleyanaḷḷaliṁ baḷasuvantosedaḷa balagoṇḍanantaji</l>
       </lg>
       <pb n="101"/>
-      <lg n="20">
+      <lg n="20" met="utpalamālike">
 	<l>dvālananālatāṅgi jananībhujadhāmasudhāvilōla ka</l>
 	<l>llōlalatāvilambitanamērunavāṅkurakōmalāṅganaṁ</l>
       </lg>
-      <lg n="21">
+      <lg n="21" met="kanda">
 	<l>idu cittada cintāmaṇi</l>
 	<l>idu kaṇṇaḷa kāmadhēnuvidu saukhyada saṁ</l>
 	<l>padamidu mūlōkada bhā</l>
@@ -3416,7 +3410,7 @@
 	<l>paribhavisalkeṟenārtaḷo</l>
 	<l>śaradada beḷḷugilanaḍarva vidyullateyaṁ</l>
       </lg>
-      <lg n="30">
+      <lg n="30" met="mahāsragdhare">
 	<l>maṇimudrājyōtsne pūvaṁ kedaṟe taḷiye hārāṁśugaḷ sēseyaṁ kaṁ</l>
 	<l>kaṇajhaṅkāraṁ karaṁ maṅgalamanesage śītāṁśuvaṁ sāndyalakṣmi</l>
 	<l>praṇayaṁ kaikoḷḷavolpandise karatalarāgaṁ trilōkaikacūḍā</l>
@@ -3444,7 +3438,7 @@
 	<l>maṇḍanamūrtige māṇika</l>
 	<l>daṇḍada koḍeviḍidanāgaḷīśānēndraṁ</l>
       </lg>
-      <lg n="34">
+      <lg n="34" met="kanda">
 	<l>paramēśvaranaḍidaḷiroḷ</l>
 	<l>kirīṭaruci kedaṟe pūgaḷaṁ tammeraḍuṁ</l>
 	<l>kariyagajaṁ <note>1. ka. baḷi.</note> biḷiyānege</l>
@@ -3531,7 +3525,7 @@
 	<l>ccane samedarcanāgaruva dhūpada dhūmade dēvakalpanaṁ</l>
       </lg>
       <pb n="106"/>
-      <lg n="46">
+      <lg n="46" met="campakamāle">
 	<l>danamanituṁ tamālavanamālevolāytudu bhadradoḷ sunaṁ</l>
 	<l>danada beḍaṅgu saumanasadākr̥ti pāṇḍukadondu kautukaṁ</l>
       </lg>
@@ -3556,7 +3550,7 @@
 	<l>rdhadoḷardinduviyatta bhramaradoḷ bēsattu mandāraṣaṁ</l>
 	<l>ḍada succhāyegaḷoḷ baliṟe āgidantēṁ celluvettirdudō</l>
       </lg>
-      <lg n="50">
+      <lg n="50" met="campakamāle">
 	<l>anitu negaptavetta paramōtsavadoḷ lavalī tamālanaṁ</l>
 	<l>danakabarībharaṁ meṟeye mērumahīdharanacca mallikā</l>
 	<l>ghanakusumaṅgaḷaṁ naḍuve sampagedēvi tuṟumbi nindaḷeṁ</l>
@@ -3573,7 +3567,7 @@
 	<l>ttaradiṁ nindāḍaluṁ maṅgaḷaparikaramaṁ nīḍaluṁ majjanāmbhō</l>
 	<l>bharamaṁ kaimāḍaluṁ bandapudoḍanoḍanindrāṇi kaikoḷḷa sūḍoḷ</l>
       </lg>
-      <lg n="52">
+      <lg n="52" met="kanda">
 	<l>sutti naḍenōlpu dēvara</l>
 	<l>mottaṁ taṇmaleye ghussaṇamalayajarasamaṁ</l>
 	<l>bittaradiṁ kaṟedapuvide</l>
@@ -3590,7 +3584,7 @@
       ṇidbharita māṅgalya <note>1. ka. paṭalana.</note> paṭanalaṭahapaṭahapradhānameseye ratna maṇḍapa<lb/>
       pāṇḍukaśilāmadhyādhyāsitahe masāmajāriviṣṭaradoḷ dēvādidē<lb/>
       vanaṁ dēvarājaṁ pūrvābhimukhanāgi bijayaṅgeysi balekke</p>
-      <lg n="54">
+      <lg n="54" met="kanda">
 	<l>hariyaṁ śikhayaṁ yamanaṁ</l>
 	<l>nirutiyanaḥpatiyananilanaṁ vittādhī</l>
 	<l>śvarananavaravara deseyoḷ</l>
@@ -3603,7 +3597,7 @@
 	<l>daranamr̥tāṁśukāntanavaratna suvarṇaghaṭaṅgaḷindama</l>
 	<l>rtyaraniravēṟe nittaradinabbavaraṁ taralendu dugdhamaṁ</l>
       </lg>
-      <lg n="56">
+      <lg n="56" met="kanda">
 	<l>hārivaḍedesedudamarara</l>
 	<l>nērāṇiya poṅgoḍaṅgaḷeraḍuntaradiṁ</l>
 	<l>vāridhiyaneyde mogeyal</l>
@@ -3616,7 +3610,7 @@
 	<l>dadineṇṭuṁ desegaḷḷivuḷḷaḍe jinēndraṅgindrareṟedarthyame</l>
 	<l>ttida darbhākṣatapuṣpa candanadaḷaṁ bhadraṁ śubhaṁ maṅgaḷaṁ</l>
       </lg>
-      <lg n="58">
+      <lg n="58" met="kanda">
 	<l>modaloḷ saudharmēśā</l>
 	<l>nadivaspatigaḷ poṇarcidarcaneyoḷ pe</l>
 	<l>rcida dhūpadhūmadiṁ nī</l>
@@ -3628,12 +3622,12 @@
       santānalatāntakāntamumappa candrakāntakalaśaṅgaḷanuttaradakṣiṇābhi<lb/>
       mukharāgi niṭilataṭaghaṭitakarapuṭapaṭalasu rapariṣadbaḷayajayajayajayā<lb/>
       praśōbhamantarikṣamaṁ pottettu vinegamettikoṇḍu</p>
-      <lg n="59">
+      <lg n="59" met="utpalamālike">
 	<l>ādivijādhipar suriva pañcamavārdhiya pāl vilōcanā</l>
 	<l>hlādi musuṅke candrike musuṅkida māṇikajōtivol sitāṁ</l>
       </lg>
       <pb n="109"/>
-      <lg n="59">
+      <lg n="59" met="utpalamālike">
 	<l>bhōdamelilla mēruvina gairikaśr̥ṅgadavol sudhāṁśuvaṁ</l>
 	<l>bhēdisi ninda maṅgaḷanavol meyidaṁ bhuvanaikamaṅgaḷaṁ</l>
       </lg>
@@ -3649,14 +3643,14 @@
 	<l>jarisiudadappikoṇḍudamr̥tāṅganeyakka aḷurkeyembinaṁ</l>
 	<l>suriva payaḥplavaṁ meṟedudājinapuṅgavanaṅgavaṭṭadoḷ</l>
       </lg>
-      <lg n="62">
+      <lg n="62" met="mattēbhavikrīḍitaṁ">
 	<l>śiradoḷ sūsida sēseyante koraloḷ muktāphalaśrēṇiyaṁ</l>
 	<l>turadoḷ candanacarceyante kaṭiyoḷ taḷḷuṭṭa beḷḷaṭṭeyaṁ</l>
 	<l>teraḍuṁ tōḷeḍeyoḷ mr̥ṇāḷavaḷayaśrīyante celvāytu maṁ</l>
 	<l>daradhārāgatiyiṁ jinēndranabhiṣēkasnigdhaduggaplavaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
-      <lg n="63">
+      <lg n="63" met="campakamāle">
 	<l>suriva ghaṭāḷi tīvuva ghaṭāḷi maraḷva ghaṭāḷi hāriyo</l>
 	<l>ḷbariva ghaṭāḷi sāgarada mēruvinantaradoḷ nirantaraṁ</l>
 	<l>tiruge jinēndramajjanamr̥ṣāmr̥tadiṁ navaratna māleyaṁ</l>
@@ -3669,17 +3663,17 @@
 	<l>kisuvamararkaḷēṟida vimānave gāḷiya tūḷadantirā</l>
 	<l>gusirvusirinde nambidaramartyaranantanantavīryamaṁ॥ 64</l>
       </lg>
-      <lg n="65">
+      <lg n="65" met="mattēbhavikrīḍitaṁ">
 	<l>padapadmānatanāgi bāḍkoḍenagenduṁ kandukundembudā</l>
 	<l>gadu tānendolaviṁ nakhaprakaramaṁ sārdinduvaṁ pordi niṁ</l>
       </lg>
       <pb n="110"/>
-      <lg n="65">
+      <lg n="65" met="mattēbhavikrīḍitaṁ">
 	<l>dudu beṭṭiṅgaḷa pūravemba tegidiṁ śrīpādapīṭhōpakaṁ</l>
 	<l>ṭhadoḷoppirdudanantanāthanabhiṣēkasnigdhadugdhaplavaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
-      <lg n="66">
+      <lg n="66" met="kanda">
 	<l>bhōrendu suriva savana</l>
 	<l>kṣīraṁ nālleseyiniṭidu paridudu divijar</l>
 	<l>mērumahīdharavalladu</l>
@@ -3691,13 +3685,13 @@
 	<l>maranenitōḷavanituṁ pā</l>
 	<l>lmaranāduvu dhareyoḷunte pālmaranoḷavē</l>
       </lg>
-      <lg n="68">
+      <lg n="68" met="kanda">
 	<l>mēge negevamr̥tapūradi</l>
 	<l>nīgaḷ biḷiyāneyādudenisidudu baṭi</l>
 	<l>kkēgēḷape karmakṣaya</l>
 	<l>bhāgiya surakariya piriya siriyutsavamaṁ</l>
       </lg>
-      <lg n="69">
+      <lg n="69" met="utpalamālike">
 	<l>muttina lambaṇaṁ poḷeva kumbhatalakkene bindumāleyaṁ</l>
 	<l>pottudu pāladhāregaḷinoṭṭida bālamr̥ṇāḷavendu kai</l>
 	<l>guttidudelli mandarada kandharadujjalaphēnapiṇḍamaṁ</l>
@@ -3727,7 +3721,7 @@
       tiyiṁ malayaruhajalamiḷitamma gamadābhyaṅganamanaṅgīkarisuvante<lb/>
       yuṁ, nirvāṇapadavīsārvabhaumaṅge gīrvāṇanātharirvarumabhiṣē<lb/>
       kavibhavamanabhinayisutta mirdu</p>
-      <lg n="72">
+      <lg n="72" met="kanda">
 	<l>taḷasārdudu pālgaḍalī</l>
 	<l>maḷarahitana majjanakke salilaṁ kalilaṁ</l>
 	<l>gaḷivāgavendu dēva</l>
@@ -3741,7 +3735,7 @@
 	<l>gaṭṭaṭisade minakutirpa tārāḷiyavol</l>
       </lg>
       <pb n="112"/>
-      <lg n="74">
+      <lg n="74" met="kanda">
 	<l>kerekeredu mogeye māṇika</l>
 	<l>varalellaṁ bedaṟu kāya basiraṁ puguvaṁ</l>
 	<l>tire pokkuvu ratna ghaṭō</l>
@@ -3761,20 +3755,20 @@
 	<l>bhegaḷiṁ nākajanātharirvarumamūrtadhyānasārasyamaṁ</l>
 	<l>jagadātmaṅge nivēdipantesagidar gandhōdakasnānamaṁ</l>
       </lg>
-      <lg n="77">
+      <lg n="77" met="mattēbhavikrīḍitaṁ">
 	<l>paramaudārikadivyadēha sahajāmōdaṅgaḷindaṁ sarō</l>
 	<l>varagaṅgādinadījalakke meṟeduṁ gandhōdakākhyānamā</l>
 	<l>sirigampāghanasāramāsurabhinavyadravya mē kījaga</l>
 	<l>ddu rugandhōdakavonde muktirameyudvāhakke hattōdakaṁ</l>
       </lg>
-      <lg n="78">
+      <lg n="78" met="campakamāle">
 	<l>ugibagiyāgi bāgi koḷalendu kaḍaṅguvaśēṣadēvakō</l>
 	<l>ṭegaḷavagāhamirpinamanutta rasārabhalubdhabhaṅgamā</l>
 	<l>legaḷoḍavāyi gandhajalavāhini kāṭṭu ramāda gaṅgeyuṁ</l>
 	<l>jaguṇiyumembinaṁ meḷedudānagamāvanamāge pāvanaṁ</l>
       </lg>
       <pb n="113"/>
-      <lg n="79">
+      <lg n="79" met="kanda">
 	<l>nādēyavāgi divyā</l>
 	<l>mōdaṁ taḷkoydu poṅge kampāytambaṁ</l>
 	<l>tādudu suvarṇagiri gaṁ</l>
@@ -3789,7 +3783,7 @@
       </lg>
       <p><label type="metrical">va.</label>anantaramabhiṣavaṇamaṇisiṁhāsanadindalaṅkaraṇaviṣṭa ramaṁ<lb/>
       viṣṭa patrayālaṅkāranindamalaṅkarisi</p>
-      <lg n="81">
+      <lg n="81" met="kanda">
 	<l>toḍaviṅge toḍavu ratnada</l>
 	<l>biḍuviṅgesevoppasalage kāntige kaiga</l>
 	<l>nnaḍi tīrthakarakumārana</l>
@@ -3798,7 +3792,7 @@
       <p><label type="metrical">va.</label>endaccarivaṭṭu mecci pogaṭṭu paramaudārikadivyaśarīra<lb/>
       saundaryamanoḍane biḍaujanaṅgane maṅgaḷaprasādhanamaṁ jagannātha<lb/>
       niṁ sanāthaṁmāḍidāgaḷa</p>
-      <lg n="82">
+      <lg n="82" met="kanda">
 	<l>araḷele māṅgāy kiviyoḷa</l>
 	<l>koraloḷ taḷataḷise pārijātakujātaṁ</l>
 	<l>karadoḷe kaivandantire</l>
@@ -3813,13 +3807,13 @@
 	<l>kuramesedudu kuliśadaḷa</l>
 	<l>spuritaṁ koraloḷ kumārakaṇṭhīravanā</l>
       </lg>
-      <lg n="84">
+      <lg n="84" met="kanda">
 	<l>kaḍagada gejjeya kaṅkaṇa</l>
 	<l>duḍevaṇiya beḍaṅgu sakalamaṅgaḷavadhu kā</l>
 	<l>lbiḍidappi koṇḍu keyyaṁ</l>
 	<l>piḍidavolesedudu jinaṅge mauktikakhacitaṁ</l>
       </lg>
-      <lg n="85">
+      <lg n="85" met="kanda">
 	<l>atiśayavendūrvaśi raṁ</l>
 	<l>bhe tilōttame mañjughōṣe mēnakaverasā</l>
 	<l>ratiyettidaḷabhavana di</l>
@@ -3845,7 +3839,7 @@
 	<l>ḷḷārameyāytu munde paramōtsavakāraṇamuddhatōraṇaṁ</l>
       </lg>
       <pb n="115"/>
-      <lg n="89">
+      <lg n="89" met="mattēbhavikrīḍitaṁ">
 	<l>paramārādhyana kāyakāñcanarucivyāsaktiyiṁ kaṇṇa me</l>
 	<l>ydiri pondāvare pūtavol meṟavinaṁ dēvāṅganācārucā</l>
 	<l>maravr̥ndō <note>1. ga. dgata.</note> ddha tamandamārutacaladgandhōdabhārāḷakāṁ</l>
@@ -3872,17 +3866,17 @@
 	<l>paḍedir nimma mahatva matribhuvanaprōttaṁsikābhūṣaṇaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>endindranabhivandisaloḍaṁ</p>
-      <lg n="91">
+      <lg n="91" met="campakamāle">
 	<l>paramasukhāmr̥taṁ nayananimmageyaṁ karegaṇmuvantiru</l>
 	<l>bbarise mudaśrupūramamarēndra vacōmalayānilaṁ navāṁ</l>
       </lg>
       <pb n="116"/>
-      <lg n="91">
+      <lg n="91" met="campakamāle">
 	<l>ku ramanoḍarcidante pulakāṅkuramaṁ tanuvalli tāḷe mā</l>
 	<l>tarapitarar kumāramukhadarśanadiṁ paḍedar pramōdamaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>āgaḷ</p>
-      <lg n="92">
+      <lg n="92" met="kanda">
 	<l>tāḷada vādyada nr̥tyada</l>
 	<l>cāḷipa pañcamada maṅgaḷācārada saṁ</l>
 	<l>mēḷadinamr̥tapayaḥka</l>
@@ -3906,7 +3900,7 @@
 	<l>vina maṇegaḷa jinārbhakana pādanakhacchaladinde nindu caṁ</l>
 	<l>drana baṭisanda tārageyōlōrageyāduvu nr̥tyaraṅgadoḷ</l>
       </lg>
-      <lg n="96">
+      <lg n="96" met="mattēbhavikrīḍitaṁ">
 	<l>praṇayālamba <note>2. ka. pratima.</note> vidhāna nartanavidhaṁ karṇāmr̥taṁ ghargharī</l>
 	<l>kṣaṇitaṁ kautukahētu citranaṭanaṁ kaivāravārandama</l>
 	<pb n="117"/>
@@ -3965,13 +3959,13 @@
 	<l>radoḷalare ponna nīr tī</l>
 	<l>vida pūgoḷanante <note place="bottom" n="2">meḷedanuttānaśayaṁ ॥ 2</note></l>
       </lg>
-      <lg n="3">
+      <lg n="3" met="campakamāle">
 	<l>paramapavitranaṁ paruṣavēdhiya toṭṭiloḷiṭṭu naccina</l>
 	<l>ccariyaranaṅga jō anagha jō madanadvipasiṁha jō carā</l>
 	<l>caraparamēṣṭhi jō bhuvanabhūṣaṇa jō jagadātma jō jarā</l>
 	<l>maraṇavidūra jō enute jōguḷuvaṁ śrutigūḍi pāḍidar</l>
       </lg>
-      <lg n="4">
+      <lg n="4" met="kanda">
 	<l>māṇikyada tiṅgaṇiyaṁ</l>
 	<l>māṇade kaṇṇiḷagu beḷage muttina <note place="bottom" n="3">ga. sattuṁ.</note> suttaṁ</l>
 	<l>māṇikada mēle makkaḷa</l>
@@ -4002,7 +3996,7 @@
 	<l>llada muddāṭaṁ muḷisi</l>
 	<l>llada kāṭaṁ bālabhāvamaccari jinanā</l>
       </lg>
-      <lg n="9">
+      <lg n="9" met="kanda">
 	<l>oḷagaliyade tanu tāneṁ</l>
 	<l>baḷikare bahirātmarendu naguvantirdaṁ</l>
 	<l>paḷikina bhittigaḷoḷ mā</l>
@@ -4079,7 +4073,7 @@
 	<l>tidoḍaṁ bēyada kaṇṭakāmayasamūhaṁ tōṟadombhattu bhē</l>
 	<l>dada nañjūṟada muppu bārada yuvatvaṁ tīradutkarṣaṇaṁ</l>
       </lg>
-      <lg n="18">
+      <lg n="18" met="campakamāle">
 	<l>vidalitapuṣpa saurabhadinacyutakalpada śuklalēsye le</l>
 	<l>ppada karu vajradaṇḍada balaṁ poḷepudgata tismarōci ba</l>
       </lg>
@@ -4094,7 +4088,7 @@
 	<l>sṭuḍiyane koṇḍu kaṇḍaraṇigeydaro pēdene kaṇṇuḷḷikai</l>
 	<l>viḍivudu cittamaṁ nutaśatārdhadhanustanu śāntikāntanā</l>
       </lg>
-      <lg n="20">
+      <lg n="20" met="mahāsragdhare">
 	<l>taruṇīlōkāvalōkabhramitamadhukaraṁ bandhugōtrānurāgā</l>
 	<l>karalīlāpallavaṁ mātarapitarahr̥dānandamandasmitapra</l>
 	<l>spuritapratyuddhamaṁ javvanada jasegadēṁ bandanō pārijātāṁ</l>
@@ -4106,7 +4100,7 @@
 	<l>ḷḷanituṁ pāsaṅgaḷinda taṇṇa salegāḷījālamoydikke kā</l>
 	<l>miniyar kūḍe <note place="bottom" n="2">ka. pogaḷrī.</note> poraḷva rīkṣisaloḍaṁ sāhitya sarvajñanaṁ</l>
       </lg>
-      <lg n="22">
+      <lg n="22" met="mahāsragdhare">
 	<l>vanitāvaśyāñjanaṁ hr̥tkumudanayananīrējanīmōhanaṁ kō</l>
 	<l>rana rūpīrūpa sālkuṁ jagamaneṟugisal vyarthamākaiduvendā</l>
 	<l>tanaginnentendo mēṇānaṟiyenabhavanākāramaṁ kāṇpuduṁ ka</l>
@@ -4135,7 +4129,7 @@
       </lg>
       <p><label type="metrical">va.</label>siṁhāsana tuḷātu <note place="bottom" n="1">ka. ga. tuḷo.</note> ḷitamāda bhadrāsanadoḷirda bhadrabaḷaneṁ<lb/>
       baṁsaṅghaṭitakarapallavanāgaḷintendaṁ :--</p>
-      <lg n="25">
+      <lg n="25" met="kanda">
 	<l>dēvana jātōtsavadoḷ</l>
 	<l>tāvellaṁ bandarandu kirugūsu bhava</l>
 	<l>dvēvarana kīrtiśēkhara</l>
@@ -4156,13 +4150,13 @@
 	<l>kāṇi ma kaṇḍa baṭikke pe</l>
 	<l>aṇṇguvude ratna mālevesarennadiraṁ</l>
       </lg>
-      <lg n="28">
+      <lg n="28" met="kanda">
 	<l>suranarakhacarōragasuṁ</l>
 	<l>dariyargātaruṇiyaṅgalatikeya lāva</l>
 	<l>ṇyarasapravāhalavamuṁ</l>
 	<l>dorekoḷkoḍe ninna pādadāṇiḍalammaṁ</l>
       </lg>
-      <lg n="29">
+      <lg n="29" met="kanda">
 	<l>tīvida yauvanabharamuṁ</l>
 	<l>lāvaṇyarasaṁ tuḷuṅke nayamaḷibaḷivoṁ</l>
 	<l>dāvuduveḷavelliṅgaḷa</l>
@@ -4178,7 +4172,7 @@
       nnegīvarṇanamanippanna vāstavamāpadārthamuṁ tāvakīnaminnuttara<lb/>
       milluttarōttaraṁmāṭṭudenaloḍaṁ bhūvallabhaṁ niratiśayānurāganirbha<lb/>
       racittaṁ niścitālōcananāgi</p>
-      <lg n="31">
+      <lg n="31" met="kanda">
 	<l>dēviyara vaṁśavembudu</l>
 	<l>yauvanaratnakke rōhaṇācalavidu saṁ</l>
 	<l>bhāvitamēnuṅguradoḷ</l>
@@ -4204,14 +4198,14 @@
 	<l>śamumādi prabhuvindaminduvaregaṁ sandirdudī kātrada</l>
 	<l>rmamumaṁ dharmamumaṁ samuddharisu nīṁ trailōkyacūḍāmaṇī</l>
       </lg>
-      <lg n="34">
+      <lg n="34" met="kanda">
 	<l>adukāraṇadiṁ māḍuva</l>
 	<l>maduvegoḍambaḍuvudemma nōḍuva kaṇṇaṁ</l>
 	<l>padeva manakkaṁ māṭṭudu</l>
 	<l>mudamaṁ dharegubhayabhavahitaṁ prabhucaritā</l>
       </lg>
       <p><label type="metrical">va.</label>antu binna visaloḍamanantanāthanantargatadoḷintendaṁ :--</p>
-      <lg n="35">
+      <lg n="35" met="kanda">
 	<l>śavisalvēlvudu janma</l>
 	<l>kyavaśiṣṭā niṣṭa yōgamaṁ bhavitavyaṁ</l>
 	<l>bhavati enippudu diṭamiṁ</l>
@@ -4234,7 +4228,7 @@
 	<l>rimanaḥkautukamappinaṁ jagatijātōdyāhamaṁ dēhamaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>adalladeyumittal</p>
-      <lg n="38">
+      <lg n="38" met="kanda">
 	<l>antaṭṭi rāyabhāri di</l>
 	<l>nāntarameḍageyyadeyē padma purakkā</l>
 	<l>santasada paramasīmō</l>
@@ -4252,7 +4246,7 @@
 	<l>vana mādēviyenippa pempu kirayidavaibhakke naṁ</l>
 	<l>dane nōntaḷ naḍenōṟpa bhāgyamenagāytāpāvanōtsāhamaṁ</l>
       </lg>
-      <lg n="41">
+      <lg n="41" met="kanda">
 	<l>endu taṟusandu tannaya</l>
 	<l>nandaneyoḍavare samastarājanya kamē</l>
 	<l>andaṁ siriyoḍavarpara</l>
@@ -4276,7 +4270,7 @@
       doḷaṁ । namērumandārapārijātaprasūnamālājālada kadambagaṁ<lb/>
       pina pompuḷiyoḷamanantanāthana bembiḍidu bandaccutakalpada puṣpō<lb/>
       ttaravimānamanavanitalakkavatarisidantirdudu antumalladeyuṁ</p>
-      <lg n="42">
+      <lg n="42" met="kanda">
 	<l>kaḍucelvina maṇḍapamaṁ</l>
 	<l>naḍenōḍal bandu bāgiloḷ puttaḷiyaṁ</l>
 	<l>patiyaatiyarendarebar</l>
@@ -4331,7 +4325,7 @@
 	<l>tire kēyūrakavāsyadoḷ naliva vāṇīkēkarālōkadaṁ</l>
 	<l>tire karṇābharaṇaṁ beḍaṅgamardudākalpaṁ jagannāthanā</l>
       </lg>
-      <lg n="50">
+      <lg n="50" met="kanda">
 	<l>padadodave vīrasiriya</l>
 	<l>ppida tōḷḷuttenipa ranna vaṭṭeya rukkuṁ</l>
 	<l>jada mañjarivol rañjisi</l>
@@ -4340,7 +4334,7 @@
       <p><label type="metrical">va.</label>mattamuttaṁsāvataṁsagrevēyakālambanāṅgadakēyūra<lb/>
       hārakaṅkaṇakaṭisūtranūtnaratna raśmisaṅkaravemba citrabhitti parabhāgala<lb/>
       baḍeye kaḍeyikkidanenippa dēseya vilāsamāsaramāge</p>
-      <lg n="51">
+      <lg n="51" met="mahāsragdhare">
 	<l>gaganābhāgakke pītāmbaravesevanitānēndrabāṇāsanaṁ su</l>
 	<l>ttogedantāytā jagannāthana piriyuradoḷ sandisirdindirākāṁ</l>
 	<l>taguḍal pombaṭṭeyaṁ bircida ruci mige jambhāri tandikkidājā</l>
@@ -4375,7 +4369,7 @@
 	vagi bandu samabhyarcitāṣṭamaṅgalakalāpamumālambitaśr̥ṅgāra<lb/>
 	kalaśadarpaṇasvasti kavistāramuṁ caturbhadrābhimukha nīlamaṇisōpāna<lb/>
       pa kāntamumāda vēdikāmadhyadoḷ</p>
-      <lg n="55">
+      <lg n="55" met="kanda">
 	<l>pombaṭṭeya <note place="bottom" n="1">ka. bōriya.</note> bōreyadoḷ</l>
 	<l>tumbida biḍumuttinakkiyaṁ meṭṭirda0</l>
 	<l>dēṁ bagevugisidudō hē</l>
@@ -4424,7 +4418,7 @@
       </lg>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
       <pb n="133"/>
-      <lg n="61">
+      <lg n="61" met="mattēbhavikrīḍitaṁ">
 	<l>paramārādhyana sambhavābhiṣavadoḷ nāvirvaruṁ bhūribhū</l>
 	<l>dharamaṁ <note place="bottom" n="1">ka. mumbari.</note> muṁ balagoṇḍa pāṅgasiṭisal sāldappudintīvadhi</l>
 	<l>vararindīmukhavagniyaṁ baladegoḷḷe ścaryamendorvarō</l>
@@ -4436,19 +4430,19 @@
 	<l>surakāntāvaligīva bāyinade kaivāgindamindrāṇiyaṁ</l>
 	<l>naranārītatigīva bāyinade <note place="bottom" n="2">ka. kaivāriṁ</note> kaivāgiṁ jayaśyāmeyaṁ</l>
       </lg>
-      <lg n="63">
+      <lg n="63" met="mattēbhavikrīḍitaṁ">
 	<l>savilāsaṁ meṟedattu bājisuva māṅgalyānakaṁ māṇade</l>
 	<l>tuva nīrājanamōduvakṣarikavr̥ndakkaṁ mogaṁnōḍadi</l>
 	<l>kuva cāgaṁ karedīva bāyinamalampiṁ mālpa dānaṁ tera</l>
 	<l>ḷḷuva dēvēndranarēndra hēmamaṇibhūṣācchādapādārcanaṁ</l>
       </lg>
-      <lg n="64">
+      <lg n="64" met="kanda">
 	<l>antu paripūrṇavaibhava</l>
 	<l>santasadiṁ ratnamāle pēruradoḷ ce</l>
 	<l>lpaṁ taḷeye sōlu pordida</l>
 	<l>nantēśvaranāthanuṁ svayaṁvara <note place="bottom" n="3">ka. nāthaṁ.</note> nādaṁ</l>
       </lg>
-      <lg n="65">
+      <lg n="65" met="mattēbhavikrīḍitaṁ">
 	<l>arasaṁ mannise ratnamāle mahiṣīsampatsa bhāśāle rā</l>
 	<l>garasāmbhōditaraṅgamāle hr̥dayālōkaddayālīle pē</l>
 	<l>ruradoḷ lakṣmige tōḷoḷagyada jayaśrīgāsyadoḷ vāṇigu</l>
@@ -4471,7 +4465,7 @@
 	<l>daribhūpar madamaṁ bisuṭṭu paramārādhyaṁ jagadbandhuveṁ</l>
 	<l>dire bhūkānteyanataraṅgabahiraṅgārakeyaṁ māḍidaṁ</l>
       </lg>
-      <lg n="68">
+      <lg n="68" met="mattēbhavikrīḍitaṁ">
 	<l>avinītarguṟu kāyka nigrahamalampindaṁ vinītarge mā</l>
 	<l>ḍuva tātparyadanugrahaṁ nr̥panoḷellantādoḍaṁ bhūtaḷō</l>
 	<l>tsavamātaṅgatiśītamāva nevadiṁ kūrtappudarkaṅge pa</l>
@@ -4520,7 +4514,7 @@
       ṭhakke endu tamma viracisida kaivanda mākandadantiśukavinūta mukta<lb/>
       kaṅgaḷoḷage</p>
       <pb n="136"/>
-      <lg n="71">
+      <lg n="71" met="mattēbhavikrīḍitaṁ">
 	<l>padadoḷ ṭhāyegaḷōraṇambaḍeye vākyārthakke pakkāge rā</l>
 	<l>gada mādhuryamanukriyāṅguḷivilāsaṁ bhāvamaṁ tāḷme ka</l>
 	<l>br̥da nirvāhada mēle baisike beḍaṅgaṁ bīṟi nindorvaḷō</l>
@@ -4556,7 +4550,7 @@
 	<l>śvaradige trōtsavōttañcitamaṇimayadūṣyaṁ mr̥gībhūtakāmā</l>
       </lg>
       <pb n="137"/>
-      <lg n="76">
+      <lg n="76" met="mahāsragdhare">
 	<l>turadāvajñāḷikāmañjari madhumadhupānapramattāṭavīpiṁ</l>
 	<l>jaritāsyāḍambaraṁ pūtesedudasadaḷaṁ prōtpalāśaṁ palāśaṁ</l>
       </lg>
@@ -4586,7 +4580,7 @@
       </lg>
       <p><label type="metrical">va.</label>endōdi kēḷisuttā bhramarike parimaḷege tempuguḍaloḍaṁ<lb/>
       ā kundadaḷadhavaḷadaśanavisare—</p>
-      <lg n="81">
+      <lg n="81" met="kanda">
 	<l>aḷigiḷikōgiḷe karedoḍe</l>
 	<l>eḷaveyayaṅkuśavadagrapallavadeḍeyoḷ</l>
 	<l>koḷisi basantana baraviṁ</l>
@@ -4611,7 +4605,7 @@
 	<l>ṭraḷisi beḷartu mudrisida bāysaḷalarvirivantu kampu kai</l>
 	<l>koḷe biridattu tumbi nerevallige mallige santeyantevōl</l>
       </lg>
-      <lg n="85">
+      <lg n="85" met="campakamāle">
 	<l>malayamarucca mūpatigalargaḷa saurabhadaṅgacittamaṁ</l>
 	<l>kalapikanāyakarge posamāṅgonaraṅgaḍisūyiyaṁ śukā</l>
 	<l>valiya padātigittu tanivaṇṇaḷa poṭṭaṇamaṁ basantana</l>
@@ -4654,7 +4648,7 @@
       dīkuntalakuṭṭaleyar vasantavallabhanuparōdhadiṁ malayānilanoḍane<lb/>
       taytuvandu kaviteya nevadiṁ prarōcaneyaṁ dēvara cittakke bittarisida<lb/>
       pparīkeyaraḷaviṅgiduvaṁnegamittalavadharisivendu tōṟe</p>
-      <lg n="91">
+      <lg n="91" met="mahāsragdhare">
 	<l>taruṇīpādaprahārakkesuge kuravakaṁ vāranārīkucōdya</l>
 	<l>tvarirambhakkaṅganādr̥kṣadavige tilakaṁ kāminīdugdhagaṇḍū</l>
 	<l>parasāsvādakke cāmpēyakameḷasi baral vēṇe nimmaṁ pikārā</l>
@@ -4678,7 +4672,7 @@
 	<l>ṇiyavāsaṁ śibikaughamaṁ piḍiyapiṇḍaṁ peṇḍavāsaṁ nr̥pā</l>
 	<l>nvayacūḍāmaṇi paṭṭagandhagajamaṁ munne ṟedu tāmēṟidaru</l>
       </lg>
-      <lg n="94">
+      <lg n="94" met="kanda">
 	<l>arasi peṟagēṟe madava</l>
 	<l>tkaridhavaḷananēṟi meṟedanavanipadhavaḷaṁ</l>
 	<l>śaradambudamaṁ rōhiṇi</l>
@@ -4728,7 +4722,7 @@
 	<l>sūri poredeseva karamanu</l>
 	<l>dāraṁ timirda0 vinēyajanamukhatilakaṁ</l>
       </lg>
-      <lg n="2">
+      <lg n="2" met="kanda">
 	<l>kaḷikegaḷa miḍiya taniva</l>
 	<l>ṇṇaḷa rasadiṁ<note place="bottom" n="2">ka. soṅki.</note> sorki jaḍidu nuḍiverasi mahī</l>
 	<l>taḷapatigavarōhaṇamāṁ</l>
@@ -4754,13 +4748,13 @@
       </lg>
       <pb n="143"/>
       <p><label type="metrical">va.</label>tadanantaraṁ</p>
-      <lg n="6">
+      <lg n="6" met="kanda">
 	<l>agevoyda candramaṇḍala</l>
 	<l>dagegaḷavol kāra mugila kiḻparigaḷavol</l>
 	<l>sogayisiduvu beḷkoḍegoṁ</l>
 	<l>bugombinoḷ kambakambadoḷ perviḍigaḷ</l>
       </lg>
-      <lg n="7">
+      <lg n="7" met="campakamāle">
 	<l>eḷalategaḷḷe sōgege sarōjakulakke pikakke tamma tō</l>
 	<l>ḷgaḷa kuḍi nīḷga sōrmuḍi mogaṁ guḍi melnuḍi maccaraṅgaḷaṁ</l>
 	<l>baḷeyisi muttuvante banamaṁ naḍedarkaḷanādeyar samu</l>
@@ -4775,7 +4769,7 @@
       dantasadaḷameseva nuṇṇiḻila taṇṇuḻiloḷ madavaṇigatanada dēse<lb/>
       yiṁ vilāsambaḍeda bālasahakāranandanaṁ vanapālaṁ nr̥pālapārijātana<lb/>
       nittalavadharisivendu tōṟi :—</p>
-      <lg n="8">
+      <lg n="8" met="kanda">
 	<l>pombāṣe cāmaraṁ caṁ</l>
 	<l>draṁ beḷkoḍe kēḷiśikhari siṁhāsanamā</l>
 	<l>yembinegamaṅgajaṁ mā</l>
@@ -4903,7 +4897,7 @@
       </lg>
       <pb n="148"/>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
-      <lg n="20">
+      <lg n="20" met="kanda">
 	<l>surahonneya mugaḷaṁ ko</l>
 	<l>ydaravindada nūloḷoppe kaṭṭidaḷorvaḷ</l>
 	<l>parimaḷamuḷḷeḷamuttina</l>
@@ -4927,7 +4921,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu puṣpāpaca<note place="bottom" n="2">ka. yamaṁ.</note> yavinōdamuṁ kusumābharaṇakke vibhū<lb/>
       ṣaṇavilāsamumoḍanoḍane meṟeye</p>
-      <lg n="23">
+      <lg n="23" met="utpalamālike">
 	<l>bāḷamr̥ṇāḷahāralate bāleya sūḷiya tālavr̥ntamu</l>
 	<l>mmāḷeya nīḷapoṭṭaṇamanakṣaramattise dēvanaṁ payaḥ</l>
 	<l>kēḷige vandarabbadaḷalōcaneyar kuḍe gharmabinduma</l>
@@ -4949,7 +4943,7 @@
       vanteyuṁ pr̥thulanitambinīkadambasukhāvarōhaṇasōpānapajjigaḷa<lb/>
       taleduḍugeyenisi nikhisida hēmarajataratnadrōṇīkaṭāhaparivēṣṭanadi<lb/>
       nudāraphalamaṁ kedaruvanteyuṁ munte meṟedirdudantumallade</p>
-      <lg n="25">
+      <lg n="25" met="kanda">
 	<l>aḷigaḷa ratnakadambada</l>
 	<l>beḷagiṁ bahuvarṇajalamanānta kaṭāhaṁ</l>
 	<l>gaḷa naḍuve petta maḻiyaṁ</l>
@@ -4961,7 +4955,7 @@
 	<l>gr̥lise kalahaṁsayāneya</l>
 	<l>ralargoḷanalargoḷake birduvandantirdar</l>
       </lg>
-      <lg n="27">
+      <lg n="27" met="campakamāle">
 	<l>banadoḷaguḷḷa haṁse giḷi kōgileyembivu macci banduvaṁ</l>
 	<l>ganeyara bhaṅgivetta naḷitōḷgaḷanembinamēṁ sarōjalō</l>
 	<l>caneyara keyyoḷoppiduvu muttina suttina paccesārada</l>
@@ -4984,20 +4978,20 @@
 	<l>ṇisi tannaṁ biḍe poydu pōpavaḷanoḍkoḍḍenuttōrvaḷo</l>
 	<l>ṭṭisi poyyal nimirdondu bhāvadoḷe bhāvōdyōtanādaṁ smaraṁ</l>
       </lg>
-      <lg n="30">
+      <lg n="30" met="utpalamālike">
 	<l>maṇḍaḷigoṇḍu simpisuva kuṅkumavāriya ceñcageñcu kai</l>
 	<l>koṇḍu dukūlacēlada vilāsiniyarkaḷa dēse tandudiṁ</l>
 	<l>duṇḍigesādhyamāykenage mūjagamājalakēḷiyindaleṁ</l>
 	<l>duṇḍigeyotti tōṟidanivalli ranaṅgajanemba bhaṅgiyiṁ</l>
       </lg>
-      <lg n="31">
+      <lg n="31" met="kanda">
 	<l>iṭipida kaṭāhaśatadoḷ</l>
 	<l>suṭisuṭidōrorme mogeyaleyvave nīr jī</l>
 	<l>rkoṭaveya kombina jantrada</l>
 	<l>ghaṭiyikkinivirido nr̥pana vanitānivahaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>tadanantaraṁ</p>
-      <lg n="32">
+      <lg n="32" met="mattēbhavikrīḍitaṁ">
 	<l>harinīlōpalapaṭṭi kāghaṭitasōpānaṅgaḷoḷ tīramaṁ</l>
 	<l>darakallōlavilōlamālikegaḷoḷ kāntāpraticchāye ta</l>
 	<pb n="151"/>
@@ -5011,7 +5005,7 @@
 	<l>kaḷaśakucaṅgaḷaṁ taḷedu pokkivalli taraṅgahastadiṁ</l>
 	<l>maḷayasakhāraṇaṁ sarasavāḍidanaggada peṇḍavāsamaṁ</l>
       </lg>
-      <lg n="34">
+      <lg n="34" met="kanda">
 	<l>iṭedoḍe kūrada peṇḍira</l>
 	<l>keḷagādapavendu ratnasōpānakadoḷ</l>
 	<l>gajagaviniṭiyade bāṇati</l>
@@ -5041,20 +5035,20 @@
 	<l>cuḷikeyoṟage rāgisidaḷottida kuṅkumapaṅkadhāregaḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
-      <lg n="38">
+      <lg n="38" met="kanda">
 	<l>tuḷukuva<note place="bottom" n="1">ka. nallaḷa muḷukideḍe. kāḍidudaḷḷimūḍidaṁ nikaraṁ.</note> nallana nīrvoy</l>
 	<l>teḷakidavol muduke munne kaṇṇīṭadavaḷ</l>
 	<l>tuḷukideḍegeydu cumbisi</l>
 	<l>cuḷukāḍe maraḷḷi mūḍidaṁ smara norvaṁ</l>
       </lg>
-      <lg n="39">
+      <lg n="39" met="kanda">
 	<l>vaḷirēkhevaḍeda baḍanaḍu</l>
 	<l><note place="bottom" n="2">ka. vola.</note>toleyene kucajaghanabhāramaṁ karataladoḷ</l>
 	<l>nilisi latāṅgige nīsal</l>
 	<l>kalipa viṭaṁ tūguvaṅgajaṅgeṇiyādaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antalampuvaḍeda<note place="bottom" n="3">ka. eṁ.</note> simpiṇiya pompuḷiyoḷ</p>
-      <lg n="40">
+      <lg n="40" met="utpalamālike">
 	<l>āyatalōlalōcanacalaprabheyiṁ haricandanadrava</l>
 	<l>śrīyanoḍarce katturiyanīrtaḷidaḷ sati ratnamāle pr̥</l>
 	<l>thvīyuvatīprasādanana pēruradoḷ jaḷabēḷanaprati</l>
@@ -5075,19 +5069,19 @@
 	<l>yuvati kaḍaṅgi kōparasadōkuḷiyāḍidaḷikṣucāpanoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>ā mānavatiyalladeyuṁ</p>
-      <lg n="43">
+      <lg n="43" met="kanda">
 	<l>sarasijadelegoḍeyampiḍi</l>
 	<l>darasana nīrvoyise nindu kunidāntorvaḷ</l>
 	<l>marakatada harigeyōjeya</l>
 	<l>naralambana munde meṟeva ratiyavolesedaḷ</l>
       </lg>
-      <lg n="44">
+      <lg n="44" met="kanda">
 	<l>murideḍagai niḻugaḷanō</l>
 	<l>sarisire balagaiyanoḍḍi dhāregadorvaḷ</l>
 	<l>taralārtaḷubhayakaradiṁ</l>
 	<l>parivr̥tadoḷḷinda nartakīvibhramamaṁ</l>
       </lg>
-      <lg n="45">
+      <lg n="45" met="kanda">
 	<l>kōkanadavadane jaḷadhā</l>
 	<l>rākaḷanakkānalāgidorvaḷ mēlpā</l>
 	<l>ydōkuḷiya nevadinappi ma</l>
@@ -5103,7 +5097,7 @@
       <p><label type="metrical">va.</label>mattamorvaḷurvarādhipatiyottuva jīrkoṭaviyaḷavige<lb/>
       silki</p>
       <pb n="154"/>
-      <lg n="47">
+      <lg n="47" met="kanda">
 	<l>nīrvagasi poyya bircida</l>
 	<l>sōrmuḍiyoḷe musuke nijamukhārdhamaninisaṁ</l>
 	<l>kārmugileḷasida himarō</l>
@@ -5111,14 +5105,14 @@
       </lg>
       <p><label type="metrical">va.</label>antu negaṭṭi bhāva<note place="bottom" n="1">ka. vyantaraṅgaḷ.</note> vyatikaraṅgaḷ dommaḷise tammanibaruṁ<lb/>
       ghaṭṭisi nindu taṭṭuttu tāgi pōgade</p>
-      <lg n="48">
+      <lg n="48" met="campakamāle">
 	<l>arasana mēle bhōrgaredu rāṇiya vāsada peṇḍavāsadā</l>
 	<l>darada beḍaṅgeyar maḷayajāmbumiḷadghanasāravāriyaṁ</l>
 	<l>suriye manōjapuṣpitalatāprakaraṁ makarandavarṣanuṁ</l>
 	<l>surida namērubhūruhadavol meṟedaṁ naralōkacandramaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>āvilāsakrīḍeyoḷ</p>
-      <lg n="49">
+      <lg n="49" met="kanda">
 	<l>karaśākhegaḷavacartaṁ</l>
 	<l>tire jaḷayantrakke mellanāduvu padmā</l>
 	<l>karakēḷi sālvudembaṁ</l>
@@ -5153,13 +5147,13 @@
 	<l>bivaṁ tēṅge taraṅgamāle rati kandarpaṅge tīviṭṭa ba</l>
 	<l>ṇṇavuraṁ tānene kaṇṇi māḍidudu kāsāraṁ sukhāsāramaṁ</l>
       </lg>
-      <lg n="53">
+      <lg n="53" met="mattēbhavikrīḍitaṁ">
 	<l>stanakumbhadvitayaṅgaḷoḷ meṟeye hastasvastikaṁ kuntaḷā</l>
 	<l>granamippallavamāsyadarpaṇada mēgimbāge nāndambaraṁ</l>
 	<l>tanuvaṁ patti digambarīmahimeyaṁ tandīye nindirda kā</l>
 	<l>miniyar maṅgaḷamantradēviyaravol kaṇgēṁ beḍaṅgādarō</l>
       </lg>
-      <lg n="54">
+      <lg n="54" met="kanda">
 	<l>bhūvaranittaṁ varabhū</l>
 	<l>pāvaliyaṁ toḷeda tōramuttina mottaṁ</l>
 	<l>pōvaṇikevaḍedudembina</l>
@@ -5206,7 +5200,7 @@
 	<l>ganeyar kaṇnōlamaṁ sāliḍe nivaḷipa dīpāvaḷicārunīrā</l>
 	<l>janamāṅgalyakke māṅgalyamanesagugelē dēva rājādhirājā</l>
       </lg>
-      <lg n="59">
+      <lg n="59" met="mattēbhavikrīḍitaṁ">
 	<l>ibhacarmāmbarabhāsamānatimiraṁ nirmuktatadraktasa</l>
 	<l>nnibhasandhyāruṇimaṁ nimagnadinakr̥dbimbōnmukhānēkara</l>
 	<l>śmibhujaṁ paścimaśailaśambhunaṭanārambhaṁ jagatprāṇanā</l>
@@ -5248,7 +5242,7 @@
 	<l>galaguva dūḷisañjeyane pordire pimbagalemba lagnigaṁ</l>
 	<l>ghaṭigeya baṭṭalante marugitta parābhiyoḷarkamaṇḍalaṁ</l>
       </lg>
-      <lg n="65">
+      <lg n="65" met="mahāsragdhare">
 	<l>rasagītātōdyanr̥tyānugadoḷe kahaḷāśaṅkhabhērīmr̥daṅga</l>
 	<l>prasaraṁ mēḷāpakaṁ rghōṇise maṇiśikharāgārapārāvataṅga</l>
 	<l>ḷgasitōdyaddūpadhūmacchavi gaḷaravamaṁ vallabhārōcadiṁ pu</l>
@@ -5269,7 +5263,7 @@
       sthānabhavanabhadravēdikōpāntadoḷ vāranārīnīrājitadīpakaḷi<lb/>
       kāḷāpanuṁ tadavasarōcitacaturaprasāditakavijanāḷāpanuvāgirdanā<lb/>
       gaḷ</p>
-      <lg n="67">
+      <lg n="67" met="campakamāle">
 	<l>kareduvu tāmarallagiva tāmare kūḍe kukilpa pakkigaḷ</l>
 	<l>pareduvu māṇadaṇḍaleva haṁsegaḷuṁ taḍisārduvinnu mai</l>
 	<l>siri baraluṇṭu candrabalamuṇṭu niśābalamendu rāgadiṁ</l>
@@ -5281,7 +5275,7 @@
 	<l>ḍanadēvōdapeyendu saṅkucitavāsakta<note place="bottom" n="3">ka. kula.</note> śr̥ṅgīkala</l>
 	<l>dhvaniyiṁ kūgiḍuvantirāytu dinapaṅgambhōjinīkuṭmalaṁ</l>
       </lg>
-      <lg n="69">
+      <lg n="69" met="campakamāle">
 	<l>mugiva sarōjamālegamaralpasitōtpalamālegaṁ manaṁ</l>
 	<l>tegebageyāgi sairisade paṭṭadasantati rājabādheyiṁ</l>
 	<l>sugiva<note place="bottom" n="4">ka. vana.</note> navaprasādaphaladindagidāptagr̥hakke kūrpa baṁ</l>
@@ -5326,7 +5320,7 @@
 	<l>sudatīpiṣṭātakākīraṇakapiśarajaḥpuñjavembatadēṁ pa</l>
 	<l>rvidudō kandarpayātrābaḷacaḷanaparāgaṁ tadudyōtarāgaṁ</l>
       </lg>
-      <lg n="76">
+      <lg n="76" met="kanda">
 	<l>nūṅki bare nuṇmalarveḷa</l>
 	<l>giṁ kuttire taḍisaḍildu tamamabhrataṭā</l>
 	<l>kaṁ kaṇṇi baḷasalāytu mr̥</l>
@@ -5337,7 +5331,7 @@
       drōdayaprāsthāvakkamānantaryamayūkhalēkhōnmukhategaṁ viraci<lb/>
       sida padyadvitayamatikautukamāduvavaṁ kēḷimendārabhaṭiganugatavāda<lb/>
       gamakadinintendu kēḷisidaṁ</p>
-      <lg n="77">
+      <lg n="77" met="campakamāle">
 	<l>toredudu candrakāntamaṇi kaṇṇiṟiyal miḍikittu nidreyoḷ</l>
 	<l>poreda cakōrikāhr̥dayavarṇavatīrataraṅgavukkalu</l>
 	<l>bbarisiduduḷḷesanmasakadiṁ tanigettuduvutpalakke bhā</l>
@@ -5377,7 +5371,7 @@
       kōḍa gaṟiyinīḍidu muḍiyiṁ maralevāytu tirugadiraṁ maṟuva<lb/>
       kkige nūṅki tanigadiraniniyaṅge nīḍi neregadiraṁ dhārōṣṇaṅguḍidu<lb/>
       manada pasavōḍi tanu taṇidu kōḍiṁ kaṇṇāre nōḍi</p>
-      <lg n="81">
+      <lg n="81" met="campakamāle">
 	<l>madanadavāgni tappeyara suyya nakhampacavāgi barpa ta</l>
 	<l>ṇṇidiranelarci cañcuvinoḷoyyanaralloṟevuṣpalāgrapa</l>
 	<l>trade mogedūḍi pāḍi nalivāyisi tōṟisi sōṅki nūṅki kau</l>
@@ -5402,7 +5396,7 @@
 	<l>dade rātrīpriye nūḷpavandu padapiṁ paryaṅkadoḷ nemmidaṁ</l>
 	<l>dade kaṇṇīnamr̥tāñjanaṁ meṟedudō lakṣmaṁ mr̥gīlakṣmanoḷ</l>
       </lg>
-      <lg n="85">
+      <lg n="85" met="kanda">
 	<l>baḷavairiyemba sādhaka</l>
 	<l>niḷeyaṁ posamūsemāḍi śaśimaṇḍalamaṁ</l>
 	<l>guḷigeyiḍe timirakāḷike</l>
@@ -5424,21 +5418,21 @@
       sarasagōṣṭiyoḷānuvellaraṁ nōḍi dēvā taledūgal paḍeyenādape<lb/>
       yindina kaumudīmahōtsavadoḷ puravilāsamaṁ tāvellar nōḍu<lb/>
       vaktiyiṁ nimmaḍigaḷaṁ</p>
-      <lg n="88">
+      <lg n="88" met="mattēbhavikrīḍitaṁ">
 	<l>kareya<note place="bottom" n="4">ga. lyāṇade.</note> lyaṇmade pīṭhamardakanumennaṁ paccuvaṁ matte nā</l>
 	<l>garikaṁ nūṅkidapaṁ viṭaṁ berala koṅkiṁ sannegaidappane</l>
 	<pb n="164"/>
 	<l>llara mātēṁ bhavadaṅghripallavamanīvātāyanōpātyatī</l>
 	<l>taruciprāṁśukaraṁ karaṁ piḍiduvinnīsalleyaṁ mannisiṁ</l>
       </lg>
-      <lg n="89">
+      <lg n="89" met="kanda">
 	<l>endu vidūṣakanarasana</l>
 	<l>mandasmitalōcanāṁśu manadanumatiyaṁ</l>
 	<l>mundiḍe bhōṅkane kaiguḍu</l>
 	<l>vandadoḷe pasādamenute poḍevaḍuśeṭṭiṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu rātrivihārakkabhimukhaṁ māḍaloḍaṁ</p>
-      <lg n="90">
+      <lg n="90" met="mattēbhavikrīḍitaṁ">
 	<l>dhavaḷāpāṅgamarīci maṇḍaḷisi nindantirpa karpūra ka</l>
 	<l>rṇavataṁsaṁ haricandanaṁ vicakilaṁ muktāphalaṁ kṣaubhameṁ</l>
 	<l>bivaṟiṁ bhūbhujanoppidaṁ meṟeva pauraśrīyanintendu bi</l>
@@ -5451,7 +5445,7 @@
 	<l>diṭavamr̥tāṁśumūrtiyene sāndrasarōjjvalacandraśāleyiṁ</l>
 	<l>diṭidu narēndracandranolaviṁ taḷardaṁ nijarājagēhadiṁ</l>
       </lg>
-      <lg n="92">
+      <lg n="92" met="kanda">
 	<l>paridaidi nagaradoḷ nā</l>
 	<l>garakantarakōvidaṁ viṭaṁ prahasanata</l>
 	<l>tparanenisuvavaṁ vidūṣaka</l>
@@ -5493,7 +5487,7 @@
       sigadōgaradana saurabhasaṅgamadoḷīsuvante vilāsadiṁ nusuḷu<lb/>
       barpāgaḷa kaṅgaḷaṅgaḷakke vanda kuḍumiñcina kuḍiyannaḷappa canne yo<lb/>
       rvaḷ</p>
-      <lg n="2">
+      <lg n="2" met="campakamāle">
 	<l>garagaranāda beḷḷasadanaṁ posajavvanadēse dēseyoḷ</l>
 	<l>poreda vilāsamoppe naḍetarpaḷanānr̥ pakantu kaṇḍu ka !</l>
 	<l>ppurada purandri malligeya mānini muttina mugdha cittajaṁ</l>
@@ -5583,7 +5577,7 @@
       kāṇinendu meccuttuṁ pōge mattondeḍeyoḷ vidagdhaviṭanorvaṁ<lb/>
       tanna tōḷoḷe baḷedu muḷiva tiḷiva sūḷetanada tōḷupallaṭamanaṟiyada<lb/>
       kādalaḷe tanna māḍida tappu tannaṁ nōyise tāne tiḷipalendu</p>
-      <lg n="9">
+      <lg n="9" met="mattēbhavikrīḍitaṁ">
 	<l>nuḍidaṁ dainyada mātanātanidireṭgaḷ mōnadiṁ mugdha kā</l>
 	<l>lpiḍidaṁ vallabhanōpaḷellodedu pōgalbīṟidaḷ mattavaṁ</l>
 	<l>piḍidātēśvaranikkidaṁ kucadoḷondaṁ hāramaṁ kādalaḷ</l>
@@ -5593,12 +5587,12 @@
       kumbhayugaḷadantirda nelemoleyaṁ kaṇḍu bharada javvanada sukhapāṭavada<lb/>
       kurupanīkeyoḷ kāṇalādudenutumarasaṁ keḷageḷa duṣṭanāyakaṅge<lb/>
       viṭanintendaṁ</p>
-      <lg n="10">
+      <lg n="10" met="campakamāle">
 	<l>baḍanaḍuvembidaṁ muliyavē bharadiṁ naḷitōḷamūlavaṁ</l>
 	<l>keḍisave tammoḷiṭṭaṇisi maṇmatiyāgave vastra paṅkajaṁ</l>
       </lg>
       <pb n="170"/>
-      <lg n="10">
+      <lg n="10" met="campakamāle">
 	<l>seḍedu maralvanaṁ cibuka kandamanettave madhyaliṅgami</l>
 	<l>rgaḍuvina karppurakke vaṇiyāgadoḍīkeya karkaśastanaṁ</l>
       </lg>
@@ -5631,7 +5625,7 @@
 	<l>doḍadaṁ mārkoḷḷenīsāvina saviyaṟudēṁ sāladē tandu kūḍā</l>
       </lg>
       <pb n="171"/>
-      <lg n="13">
+      <lg n="13" met="mahāsragdhare">
 	<l>tananātaṅgīva muyyaṁ ninage koḍuvenēlakka pōgembuduṁ bhōṁ</l>
 	<l>kane bandaṁ taḷḷidaṁ cumbisidanolidu kēḷuttalirdātmanāthaṁ</l>
       </lg>
@@ -5648,7 +5642,7 @@
       <p>va; adalladeyumolpa bojaganuṭidummaḷadinottege meyyō<lb/>
       ḍalāgide nettada nevadiṁ pottugaḷeva magaḷge kuṇṭaṇiyōrvaḷinteṁ<lb/>
       daḷ</p>
-      <lg n="15">
+      <lg n="15" met="utpalamālike">
 	<l>nettada sāriyante mole mūḍaloḍaṁ guṇavēyi lajje nā</l>
 	<l>ṇmattuvu gāḷugaṇṇaridu vāseyavāsageyante bēḍaḷoṁ</l>
 	<l>dotteyanilla heṇmanake pāvugeyuṅgaḍigeṭṭa rēkhegaḷ</l>
@@ -5659,7 +5653,7 @@
       denutuṁ bare mattōrvaḷaravēṭagārti kalahadoḷirdarabojagananō<lb/>
       lagakkalaṅkarisi kaḷuhi cittaduttavaḷatananaṁ tanna manadannaḷappa keḷadigiṁ<lb/>
       tendaḷ</p>
-      <lg n="16">
+      <lg n="16" met="mahāsragdhare">
 	<l>naneyāgirdāṁ manōnāthana sirimuḍiyoḷ vakṣadoḷ hāravāgi</l>
 	<l>rdu nitambābhāgadoḷ paṇṭisida dugulavāgirdu sarvāṅgadoḷ caṁ</l>
       </lg>
@@ -5672,7 +5666,7 @@
       manīke celvanāge nuḍidaḷendu pogaṭutti rpannegamendumillada tappanaṁ<lb/>
       dē māḍi nonda manada kandaṁ kaḷeyalendu sūruḷu kāḍiva kāda<lb/>
       laṅgullu</p>
-      <lg n="17">
+      <lg n="17" met="mattēbhavikrīḍitaṁ">
 	<l>oḍaluṁ jīvamumondidantiralu kampuṁ pūvarallantirō</l>
 	<l>toḍagūṭaṁ samasanda nammoḷage tappaṁ mālpa ninnondu bā !</l>
 	<l>ybiḍuvīnādavidaidadē kuṭilasūruḷ nalmeyōnalmeyu</l>
@@ -5683,7 +5677,7 @@
       tuppadolaviṅge tappu karasāṇi matte posatappu danaye ninagidu posa<lb/>
       tendusiruttuṁ pōge mattōrvaḷ tanna nolisi maidegedu balidu<lb/>
       kāḍuva viṭana kāṭamāṭaviṭambarise kūṭadoḷirdākeyintendaḷ</p>
-      <lg n="18">
+      <lg n="18" met="utpalamālike">
 	<l>āneraḍilladolpa teṟadindiniyaṁ kaḍugūrpanāda ni</l>
 	<l>nnēnenagembavol negaḻdu kūrisi bārade suṭṭa paṁ manō</l>
 	<l>jānalaninde benda vidhi peṇṇane māḍidanenna nallanaṁ</l>
@@ -5692,17 +5686,17 @@
       <p><label type="metrical">va.</label>āpraṇayamuggeya muggā vilāpanakke meccuttuṁ pōge<lb/>
       mattorvaḷ neremaneya madusūḷeya sobagiṅgabaldu tannante paḍa<lb/>
       paḍugi gaḍaṇakke banda haḍaṇagitti sūḷegintendaḷ</p>
-      <lg n="19">
+      <lg n="19" met="utpalamālike">
 	<l>mārmugilāḍadippudu bojaṅgara sandaṇi paṭṭi taṭṭi kā</l>
 	<l>karmada ratna bhūṣaṇada kānti taḷirtapudintu mūlanī</l>
       </lg>
       <pb n="173"/>
-      <lg n="19">
+      <lg n="19" met="utpalamālike">
 	<l>permege nōntaḷīhareyamaṟpaḍapīsobagīviḷāsamēṁ</l>
 	<l>kārmadeyoḷ basantanivaḷaṅgaḷadoḷ nelegoṇḍudakku mēṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu jakkañjariva kajjamaṁ kēḷu</p>
-      <lg n="20">
+      <lg n="20" met="kanda">
 	<l>āmaneya kēḷva bojagara</l>
 	<l>nīmaneyoḷ kāḷkoḍentu sairisuvaḷivaḷ</l>
 	<l>kōmale muṟukisida mukhaṁ</l>
@@ -5737,7 +5731,7 @@
       </lg>
       <p><label type="metrical">va.</label>adaṁ kaṇḍu mundayiyada mugdhayendudakke naguttuṁ<lb/>
       naḍedu mattondu maneyoḷ</p>
-      <lg n="24">
+      <lg n="24" met="mattēbhavikrīḍitaṁ">
 	<l>manevāltaldudu kāmadhēnu kaṟidantolniccheyiṁ bicca taṁ</l>
 	<l>manevāltaldudu kāmadēvanaḷiyambokkante sanmānadiṁ</l>
 	<l>maneyuṁ makkaḷumoppu tirpuvu basantaṁ bhāvanādante sa</l>
@@ -5747,7 +5741,7 @@
       sompina paḍepāḷitanamane nuḍivuduṁ kēḷu viṭanintendaṁ—pasavō<lb/>
       ḍida hayada hālinidappantiruṇḍuṭṭu koṇḍu taṇida sūḷemaneyoḷallade<lb/>
       khēlanasukhaṁ salladene nāgarikanintendaṁ</p>
-      <lg n="25">
+      <lg n="25" met="kanda">
 	<l>piridittoḍe sukhadindanu</l>
 	<l>saripar dhanamanubhavanti vēśyā na punaḥ</l>
 	<l>puruṣamene puruḷanallade</l>
@@ -5788,7 +5782,7 @@
       <p><label type="metrical">va.</label>endu tandu kūḍidaḷadaṁ dakṣiṇanāyakaṁ sāhitya sārōda<lb/>
       yaṅgīdūdavi jattakamaṁ nuḍidu javakamillade kūḍidaḷendu nuḍiyu<lb/>
       tuṁ pōge mattondu vinōdabhavanāṅgaṇadoḷ</p>
-      <lg n="30">
+      <lg n="30" met="mattēbhavikrīḍitaṁ">
 	<l>iniyar biccade macci bāḷge sobagiṁ sokkēṟidar bīṟde kā</l>
 	<l>mana kūrambina kōḷge suggi posavelliṅgaḷ banaṁ bandamā</l>
       </lg>
@@ -5799,7 +5793,7 @@
       </lg>
       <p><label type="metrical">va.</label>adaṁ kaṇḍu vidūṣakanivaḷarcaneyāḍe pīṭhamardanaṅge<lb/>
       noccanādudendu nagisuttaṁ pōge mattondu sūḷevaneyoḷ</p>
-      <lg n="31">
+      <lg n="31" met="campakamāle">
 	<l>muḍuhina mukke sokkadiradēnabhimānada jōḍe bālamaṁ</l>
 	<l>baḍidapeyitta cumbisuḍu gōriyaruṭṭudaṟudde pebberaḷ</l>
 	<l>kaḍiyadaraṇṭasuṇṭisuḍupañcigaḷeñjalahañce yendu ba</l>
@@ -5828,7 +5822,7 @@
       <pb n="177"/>
       <p><label type="metrical">va.</label>eyde vandu bāgiloḷ nindāḍuva vaitāḷikaraṁ nagisuva<lb/>
       rōḍagaraṁ pogaḷḷi nāgāriyaroggaṁ nilisuttu moḷagampokku</p>
-      <lg n="34">
+      <lg n="34" met="kanda">
 	<l>pasarisida kusumadesaḷaḷa</l>
 	<l>masuḷageyaṁ paḷukuvesada rasegasavasadiṁ !</l>
 	<l>sasivasiyisidavoleseduda</l>
@@ -5847,7 +5841,7 @@
 	<l>ganeyaniṟudiṟudu suḍuvane</l>
 	<l>ninagakkaṭa karuṇamilla hāḷiyumillaṁ</l>
       </lg>
-      <lg n="37">
+      <lg n="37" met="utpalamālike">
 	<l>nōḍaloḍarci ninna parijaṁ rasacitradoḷaśruvāriyoḷ</l>
 	<l>kūḍi muḻuṅkuvaḷ sakhiyaroḷ sati kūḍire ninnagītamaṁ</l>
 	<l>pāḍaloḍarci gaggarikeyoḷ jarivaḷ manamittu ninna mā</l>
@@ -5869,7 +5863,7 @@
 	<l>dasiyaḷ kāṇade ninnanenna koralaṁ jōlpattaḷudvēgadiṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antumalladeyuṁ</p>
-      <lg n="41">
+      <lg n="41" met="mattēbhavikrīḍitaṁ">
 	<l>nanagēkādudu benda rūpaseva rūpiṅgintu hāṟāḍa ja</l>
 	<l>vvanamājavvanadalli kūradana bēṭaṁ bēṭadoḷ kāyda jai</l>
 	<l>trana kāṭaṁ kaḷavandavāvudenaginnentendoḍānendanaṁ</l>
@@ -5883,7 +5877,7 @@
 	<l>valiyoḷ candanadoḷ mr̥ṇālavalayaśrīyoḷ latāgēhadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>endu suydu baṟullu basavaṟdu mai maṟadaḷalladeyuṁ</p>
-      <lg n="43">
+      <lg n="43" met="kanda">
 	<l>tannane maṟadaḷe maṟadaḷ</l>
 	<l>tanna kulōnnatiyaniṣṭa bandhugaḷaṟivaṁ</l>
 	<l>munnave maṟadaḷ garuvike</l>
@@ -5996,7 +5990,7 @@
       <pb n="182"/>
       <p><label type="metrical">va.</label>ene mattōrva0 meccadīyaluṁ pottaduḍiyaluṁ<lb/>
       balla caduraviṭanintendaṁ</p>
-      <lg n="56">
+      <lg n="56" met="campakamāle">
 	<l>kuḍuvudu kūrmeyalli kaleyillade mannipa sūḷegēnanā</l>
 	<l>doḍavaṭinēhamaṁ meṟedu hoḷḷisi biṭṭavanemba ḍāḷeyaṁ</l>
 	<l>suḍuvudu suṭṭu tūruvudu tūṟida būdiya hiṭṭuguṭṭi bo</l>
@@ -6012,7 +6006,7 @@
       </lg>
       <p><label type="metrical">va.</label>ene mattōrvaṁ bēṭamane pāṭisi kūṭadoḷ sanda rasika<lb/>
       nintendaṁ</p>
-      <lg n="58">
+      <lg n="58" met="mattēbhavikrīḍitaṁ">
 	<l>siri celvaṁ siriyalli rūpu mige celvaṁ rūpinoḷ matte muṁ</l>
 	<l>bareyaṁ celvaninittumeyde kaḍucelvaṁ bēṭadiṁ bēṭameṁ !</l>
 	<l>barasaṁ mannisidandanāyakamumēkālakṣmiyārūpumā</l>
@@ -6029,14 +6023,14 @@
 	<l>da vasantaṅgīgaḷuccāṭanamanesagidattātriyāmāvihāraṁ</l>
       </lg>
       <p><label type="metrical">va.</label>āgaḷ nāgarakaṁ dēvaravadharisimittal</p>
-      <lg n="60">
+      <lg n="60" met="kanda">
 	<l>tīrdudu suvarṇamuḍupano</l>
 	<l>ḷirdoḍe paḍepāgadendu raviyaṁ kareyal</l>
 	<l>pēṭṭalara dhārevuṭidavo</l>
 	<l>lidarpa <note place="bottom" n="1">ka. nire kaṇḍepaḍuvakaḍaloḷ,</note>nide kande paḍuvagaḍeyoḷ candraṁ</l>
       </lg>
       <p><label type="metrical">va.</label>embudumarasaṁ yāminīvirāmasamayamanupalakṣisi</p>
-      <lg n="61">
+      <lg n="61" met="mattēbhavikrīḍitaṁ">
 	<l>nagarīnāyaka nāyikāvadanavr̥ndaṁ sutti soppāda mai</l>
 	<l>lageveṭṭiṅgaḷa sompa sairisadavol bhōṅkal maraḷvandu rā</l>
 	<l>jagr̥hadvāraniviṣṭanāgi sakhasandōhakke bīḷkoṭṭu se</l>
@@ -6049,13 +6043,13 @@
 	<l>vida beḷḷantiḷidire sārcida cakōrīcandrikāpānapā</l>
 	<l>tradavol kānti kaḻaldu sārdanaparāśādrīndramaṁ candramaṁ</l>
       </lg>
-      <lg n="63">
+      <lg n="63" met="kanda">
 	<l>paḍuval candrana beḷḷeḷa</l>
 	<l>goḍarisuvaruṇōdayāṁśu mūḍal kaikoṁ</l>
 	<l>ḍeḍeyaṇa tamanoppidudiru</l>
 	<l>ḷudurita kattaleya baṭiya muṟugaḷivenisal</l>
       </lg>
-      <lg n="64">
+      <lg n="64" met="kanda">
 	<l>jalajalisuva beṭṭiṅgaḷ</l>
 	<l>tolagaloḍaṁ mundugeṭṭu śaśimaṇḍaladoḷ</l>
 	<pb n="184"/>
@@ -6081,7 +6075,7 @@
 	<l>dviniyoḷinaṁ pravāsaparikhēdamanāyisidaṁ prabhātadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>anantaraṁ</p>
-      <lg n="68">
+      <lg n="68" met="utpalamālike">
 	<l>pāḍaṭidantaraṅgavirahavyatheyaṁ bare tōḍuvante bā</l>
 	<l>yūḍi podalte kaṇṇaniya mumbadadiṁ ponaloḷ muḻuṅki tēṁ</l>
 	<l>kāḍi koralnoṇarci puḷakaṁ negedappina hammadaṅgaḷiṁ</l>
@@ -6132,16 +6126,16 @@
       <p><label type="metrical">va.</label>antu nityanirantarasukhānubhavabhōgarāgāviḷāsaparimaḷā<lb/>
       dhivāsitakuvaḷayaṁ kuvaḷayadaḷavilōlalōcane <note place="bottom" n="2">yarappa.</note>yappa ratnamāḷāva<lb/>
       hāmahiḷege</p>
-      <lg n="3">
+      <lg n="3" met="campakamāle">
 	<l>udayasi rūpalakṣaṇaviḷāsaguṇāvaḷi tannoḷaccano</l>
 	<l>ttidudene tōrpinaṁ vijayanemba kumārana yauvarājyasaṁ</l>
       </lg>
       <pb n="187"/>
-      <lg n="4">
+      <lg n="4" met="campakamāle">
 	<l>padadoḷamādhirājyanijalīleyoḷaṁ pitr̥vr̥ddharājyasaṁ</l>
 	<l>padadoḷamoppidaṁ siriya muppurivolluvanaikabhūṣaṇaṁ</l>
       </lg>
-      <lg n="5">
+      <lg n="5" met="mattēbhavikrīḍitaṁ">
 	<l>jasadiṁ mauktikamauḷiyaṁ digadhipar sindūrasīmantamaṁ</l>
 	<l>deseveṇḍirnijatējadiṁ mahimeyiṁ rājanvatīnāmamaṁ</l>
 	<l>vasudhāvallabhe tāḷe tāḷidananantaṁ sārasaṁsārasaṁ</l>
@@ -6181,7 +6175,7 @@
 	<l>maṟutaṁsorkinaḷurkkegālivaralaṁ poydaṇṇi kallāḍaluṁ</l>
 	<l>tiṟukallāḍaladēṁ taguḷvuvo manassamprītiyiṁ cātakaṁ</l>
       </lg>
-      <lg n="11">
+      <lg n="11" met="kanda">
 	<l>pūteṟagalumudabinduge</l>
 	<l>bāteṟagalumiṭṭa moṭṭegōteṟagalumēṁ</l>
 	<l>kētakamuṁ cātakamuṁ</l>
@@ -6212,7 +6206,7 @@
 	<l>tnamayāśuktiyoḷetti baytanajavembantāytu hūteddeyoḷ</l>
 	<l>sumanassāyakana saurabharamāsākētakaṁ kētakaṁ</l>
       </lg>
-      <lg n="16">
+      <lg n="16" met="campakamāle">
 	<l>inanidireḍḍe kārmugila bārige biṭṭano taḷta baḷḷimiṁ</l>
 	<l>cina baleyalli sikkidano hoyva siḍilgoḷagāgi nindanō</l>
 	<l>ghanajaḷadhāreyiṁ karagi hōdano tannane kāṇenendu pa</l>
@@ -6271,13 +6265,13 @@
       doḷirda parimugila pāḍuva baḷākada suriva karakada sūsuva tandala<lb/>
       suciva tambelara suttuva cādageya bittarambaḍeda viyattaḷavemba citra<lb/>
       śāleyalli</p>
-      <lg n="17">
+      <lg n="17" met="mattēbhavikrīḍitaṁ">
 	<l>gaganī citrike bālabhānukaramaṁ kaṇṇiṭṭu toydiṭṭa ba</l>
 	<l>ṭṭigeyiṁ kajjaḷasajji tābhraphaḷakaprāgbhāgadoḷ diṭṭigaṁ</l>
 	<l>bagegaṅkautukamappinaṁ barevavoltōṟādudaṁ nōḍidaṁ</l>
 	<l>jagadīśaṁ navanāgabandhaghaṭanāsaudhāmikādhāmamaṁ</l>
       </lg>
-      <lg n="18">
+      <lg n="18" met="kanda">
 	<l>nōḍida kaṇṇaḷa tuḷugeme</l>
 	<l>gūḍada muṁ paredu poṇṇu soṅkida nabhama</l>
 	<l>ḷḷāḍisidudu mastakamaṁ</l>
@@ -6285,13 +6279,13 @@
       </lg>
       <p>
       (pr̥thvi)</p>
-      <lg n="19">
+      <lg n="19" met="pr̥thvi">
 	<l>idēṁ bhrameyo mānavargamama jīvanaṁ jīvana</l>
 	<l>pradakke dore javvanaṁ divijacāpadiṁ cāpaḷaṁ</l>
 	<l>podaṭṭa siriyembudintogeda miñcuvōdañceyo</l>
 	<l>ḷḷadr̥kṣamenalollarī bhavadoḷuṇḍoḍaṁ kaṇḍoḍaṁ</l>
       </lg>
-      <lg n="20">
+      <lg n="20" met="campakamāle">
 	<l>ghanaruciyendoḍaṁ suraśarāsanamendoḍamabbapatrajī</l>
 	<l>vanakaṇamendoḍaṁ honala budbudamendoḍameyde tōrpa miṁ</l>
 	<l>cina poḷapendoḍaṁ jaladharōpalavartulamendoḍaṁ jaḍā</l>
@@ -6314,19 +6308,19 @@
       nāgi sabhābhavanakke bandu sāmrājyabhāramaṁ vijayakumāranoḷḷili<lb/>
       suva bageyiṁ mantri purōhitāntarvaṁśikādiparijanavanitumaṁ barisa<lb/>
       loḍaṁ</p>
-      <lg n="23">
+      <lg n="23" met="mahāsragdhare">
 	<l>janakaṁ śrīsiṁhasēnaṁ nijajanani jayaśyāme bandhupratānaṁ</l>
 	<l>tanujātar mantrigaḷmaṇḍaḷikamakuṭabaddharkaḷendellaruṁ baṁ</l>
 	<l>du nijaśrīpādapīṭhāntadoḷire hr̥dayōdyōgamaṁ pēṟdu kāru</l>
 	<l>ṇyanidānaṁ puṇyasindhuṣṭhavamogetare dantāṁśuvintendanāgaḷ</l>
       </lg>
-      <lg n="24">
+      <lg n="24" met="kanda">
 	<l>kēḷire bhavajaḷanidhika</l>
 	<l>llōḷāvaḷiyoḷage mūḍiyuṁ muṟugiyumā</l>
 	<l>vēḷaṁ dharmabahitrani</l>
 	<l>rāḷambaṁ kudivudakaṭa jaḍajanamanituṁ</l>
       </lg>
-      <lg n="25">
+      <lg n="25" met="kanda">
 	<l>āveḍeyoḷumilla sukhaṁ</l>
 	<l>kaivalyadoḷalladannegaṁ dēhigaḷaṁ</l>
 	<l>tīvuva keḍahuva yantrapu</l>
@@ -6346,26 +6340,26 @@
 	<l>ḷvudu kēḷvaṅgaṇavetti tuttaniṟapalkaivāradamamma ka</l>
 	<l>rmada sāmarthyame dēhigeydisuvuduntānārakāvastheyaṁ</l>
       </lg>
-      <lg n="28">
+      <lg n="28" met="utpalamālike">
 	<l>ōḷiyinirdudēṟu narakaṅgaḷoḷagrimaratnaśarkarā</l>
 	<l>vāḷukapaṅkadhūmaruci nālkeḍeyoḷḷaravittu sīsaku</l>
 	<l>tkīḷamenippagharmamuṭidirda samētatamastamaḥ prabhā</l>
 	<l>bhīḷamahātamaḥ prabheyoḷārasamaṁ balivantu śītaḷaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>alli</p>
-      <lg n="29">
+      <lg n="29" met="utpalamālike">
 	<l>kāgeya gūgeyoṭṭeya sr̥gālada katteya bālgaḷante me</l>
 	<l>yyōgaḍipantu pervaḍukenātada yōnimukhaṅgaḷinde bi</l>
 	<l>blāgaḷanēkaśastramukhadiṁ tanujāḷatiyōdanōvinoḷ</l>
 	<l>kūgiḍe bhavyanārakaranōvade kaṇḍu purāṇanārakar</l>
       </lg>
-      <lg n="30">
+      <lg n="30" met="kanda">
 	<l>mr̥gamaṁ bennaṭṭuva ku</l>
 	<l>nnigaḷantire gūgeyaṁ karaṁ musuṟuva kā</l>
 	<l>gegaḷantire tageyuttuṁ</l>
 	<l>bigiyuttuṁ baydu baggisuttuṁ suttaṁ</l>
       </lg>
-      <lg n="31">
+      <lg n="31" met="mattēbhavikrīḍitaṁ">
 	<l>piḍivarkaṭṭu varikki meṭṭuvaroṟalpuṁ turduvargurduvar</l>
 	<l>suḍavar suṇṭagekāsuvarbbariya bāḍaṁ tōḍuvarkoydu be</l>
 	<pb n="194"/>
@@ -6461,7 +6455,7 @@
 	<l>biḍuva manīṣeyaṁ keḍada nityasukhaṁ biḍadārgadēṁ</l>
 	<l>kiḍuvude keṭṭupōgi kiḍadantuṭu barpoḍe lābhavennirē</l>
       </lg>
-      <lg n="46">
+      <lg n="46" met="kanda">
 	<l>intire besasida divyū</l>
 	<l>dantāmr̥tavarṣamesage harṣamanavanī</l>
 	<l>kāntananantaranantaṁ</l>
@@ -6480,7 +6474,7 @@
 	<l>nnathatege yathā rājā</l>
 	<l>tathā prajā yembinaṁ sabhājanamanituṁ</l>
       </lg>
-      <lg n="49">
+      <lg n="49" met="campakamāle">
 	<l>hr̥dayanimittamitravanitāsutabandhusamūha namma na</l>
 	<l>bhyudayasukhōccaḷatpuṭakasaṅkuḷavarma madīśa divyavā</l>
 	<l>gniditasudharma māsabheyoḷindu viraktanr̥pāḷajāḷami</l>
@@ -6527,7 +6521,7 @@
 	<l>bhavanavanajyōtiḥ ka</l>
 	<l>lpavāsadikṣālajāla hēḷālōḷaṁ</l>
       </lg>
-      <lg n="56">
+      <lg n="56" met="mattēbhavikrīḍitaṁ">
 	<l>kedaluttuṁ kusumōpahāracayamaṁ nānāvimānapratā</l>
 	<l>nada ratnāṁśugaḷindamindradhanuvaṁ bīyittu mairāvatō</l>
 	<l>nmadasaurabhyasugandhigandhavahanaṁ mundaṭṭutuṁ bandanā</l>
@@ -6543,7 +6537,7 @@
       parītakarasarasiruheyaranappareseyaraṁ majjanapīṭhadikkeladoḷḷilisi vr̥ṁ<lb/>
       dārakadundubhigabhīramaṅgaḷācāracārunirghōṣaṁ mārutamārga<lb/>
       maṁ mūvaḷasu vaḷase</p>
-      <lg n="57">
+      <lg n="57" met="mattēbhavikrīḍitaṁ">
 	<l>idu janmābhiṣavakkamaccari sumēruprasthitāyāsami</l>
 	<l>llade celvāytane dugdhavārinidhigaṅgāsindhusītānadī</l>
 	<pb n="199"/>
@@ -6583,7 +6577,7 @@
 	<l>ravadhūkōṭigaḷiṁ mahāmahimanaṁ nīrājanaṁmāḍidaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>tadanantaraṁ</p>
-      <lg n="61">
+      <lg n="61" met="mattēbhavikrīḍitaṁ">
 	<l>puḷakaṁ kaimige nōḍi nōḍi maganaṁ harṣāśruviṁ sēseyaṁ</l>
 	<l>taḷiyattuṁ tegedappikoṇḍu parasuttuṁ ninda tāytandeyaṁ</l>
 	<l>laḷitāpāṅgadayātni taprasaradiṁ taḷvaisi bīḍkoṇḍu maṁ</l>
@@ -6592,21 +6586,21 @@
       <p><label type="metrical">va.</label>āgaḷ</p>
       <p>
       (taraḷa vr̥tta)</p>
-      <lg n="62">
+      <lg n="62" met="taraḷaṁ">
 	<l>neredu motta nr̥pāḷajāḷakirīṭakōṭimaṇiprabhā</l>
 	<l>parikaraṁ dhr̥tamauktikātapavāraṇakke kadambajhu</l>
 	<l>llarigaḷappinamundusāradadante tāḷidudittaluṁ</l>
 	<l>suraśarāsanadinda meṇṇise taṭṭigaṭṭida bhaṅgiyaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>adalladeyuṁ</p>
-      <lg n="63">
+      <lg n="63" met="kanda">
 	<l>maṇḍaḷisida sāsirvar</l>
 	<l>maṇḍaḷikar puṣpakaṅgaḷiṁ pōltudiḷā</l>
 	<l>maṇḍanana śibige tārā</l>
 	<l>maṇḍaḷamaṁ baḷasi ninda śaśimaṇḍaḷamaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>adalladeyuṁ</p>
-      <lg n="64">
+      <lg n="64" met="kanda">
 	<l>nīrājisuvārādhisu</l>
 	<l>vōrantire nindu nōḷpa paurara nayanō</l>
 	<l>dāracchaviyoḷ dugdhapa</l>
@@ -6626,7 +6620,7 @@
 	<l>biḍiyaṁ .................... pottu koṇḍoydarē</l>
 	<l>biḍiyaṁ śakrarepottaraltavatārōdyānadīśambaraṁ</l>
       </lg>
-      <lg n="67">
+      <lg n="67" met="utpalamālike">
 	<l>āḍuva khēcarāmaranarappa madākaralāsyamettaluṁ</l>
 	<l>pāḍuva siddhakimpuruṣakinnarakanneyarimpuvādyadoḷ</l>
 	<l>kūḍuva yakṣarākṣasara keyya ghaṭāvaṇi divyayātreyoḷ</l>
@@ -6642,7 +6636,7 @@
       <p><label type="metrical">va.</label>āmaṇḍapada makaratōraṇaddārōpakaṇṭhadoḷḷondu dēva<lb/>
       rājaṁ rājādhirājanindicidu manujadivijayakṣarākṣasavānavyantarānaṁ<lb/>
       takōṭidundubhidhyānaṁ bānameseye baḷḷaḷabaḷeye bandupokku</p>
-      <lg n="69">
+      <lg n="69" met="kanda">
 	<l>sodelōve meṟeva maṇimā</l>
 	<l>ḍada rannada naḍuvaṇindukāntaśilāpa</l>
 	<l>ṭṭada mēlabhavaṁ vidhubiṁ</l>
@@ -6673,7 +6667,7 @@
 	<l>camagatiyelli sal neṟevudaṁ taṟusandapavargamārgadoḷ</l>
 	<l>samanisidandadiṁ kiṭipidaṁ kuṭilāḷakajāḷakaṅgaḷaṁ</l>
       </lg>
-      <lg n="73">
+      <lg n="73" met="kanda">
 	<l>itta namassiddēbhyaye</l>
 	<l>nuttuṁ pati kitta kuntaḷaṅgaḷanindraṁ</l>
 	<l>muttina paḍaligeyoḷ taḷe</l>
@@ -6691,7 +6685,7 @@
       saruṇiya vivāhōtsavamanānta paramapuruṣanaṁ nivāḷisuvarcisuva<lb/>
       poḍemaḍuva pogaḷva sakaḷajanada jayajayadhyānaṁ divijānakadhvāna<lb/>
       doḍanoḍanatgaḷagamāge</p>
-      <lg n="75">
+      <lg n="75" met="campakamāle">
 	<l>manadanurāgamaṁ paḍeva maṅgaḷalakṣmiya nōḷpa kaṇṇi mō</l>
 	<l>hanakaramintivaṁ paḍevarārenutuṁ divijēndrasaṅkuḷaṁ</l>
 	<l>tanatanagiṭṭu toṭṭu talesutti karaṁ maṇidattananta ji</l>
@@ -6703,7 +6697,7 @@
 	<l>nādaṁ jyēṣṭhada kr̥ṣṇa</l>
 	<l>dvādaśiyaparāṣṭrasamayadoḷ rēvatiyoḷ</l>
       </lg>
-      <lg n="77">
+      <lg n="77" met="kanda">
 	<l>sākṣitrāyakanāgi mu</l>
 	<l>mukṣumahāpadamanānta munibhartr̥ge bō</l>
 	<l>dhākṣimanaḥparyayamaṁ</l>
@@ -6718,7 +6712,7 @@
       <p><label type="metrical">va.</label>ā paramēśvarana caraṇasarasiruhamaṁ bhaktibharadinarcisi<lb/>
       pūjisi pogaldu poḍevaṭnāḍi pāḍi paripuṣṭāntaraṅganāgi</p>
       <pb n="204"/>
-      <lg n="79">
+      <lg n="79" met="mattēbhavikrīḍitaṁ">
 	<l>nayanāmbhōcchritavardhitēśavirahāgnijvāleyaṁ ratnamā</l>
 	<l>leyanindrāṇiyumindranuṁ padepiniṁ santaisi tāytandeyaṁ</l>
 	<l>nayadiṁ rājagr̥hakke tāṁ kaḷisi pōdaṁ dēvadēvēśanaṁ</l>
@@ -6733,7 +6727,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu pūrvanivēditapuṇyāśramāraṇyadiṁ taḷardu ayō<lb/>
       dhyāmukhanāgi barpalli</p>
-      <lg n="81">
+      <lg n="81" met="campakamāle">
 	<l>kramanavanīrajāvaḷigaḷiṁ diḷe nīrajamāge dorlatā</l>
 	<l>samudayahastapallavadineṇṇise pallavitaṅgaḷāge jō</l>
 	<l>lnamr̥taphalaṅgaḷantire kamaṇḍalu jaṅgamapārijātadā</l>
@@ -6765,7 +6759,7 @@
       poḷeva tōraṇada miḷirva keṅguḍiya kaḷaśamukurastabakada phaḷakusuma<lb/>
       visarada maṅgaḷagānada dundubhidhvanitakōkiḷāḷāpada mahōtsavama<lb/>
       ccarivaḍeye ceccaramidirgoṇḍu</p>
-      <lg n="85">
+      <lg n="85" met="campakamāle">
 	<l>mr̥dupadapaṅkajaṁ naḍedu kempu maralnu nijāruṇāṁśu pā</l>
 	<l>sida dugulakke bāsarada māsaramaṁ kuḍe banda yōgirū</l>
 	<l>pada nidhiyaṁ gr̥hāṅgaṇadoḷīye mudaśrujaḷaṅgaḷarthyapā</l>
@@ -6795,13 +6789,13 @@
 	<l>ramaṇaṁ taṇipe sahasraṁ</l>
 	<l>samudāyakkādudeyḍe nairantaryaṁ</l>
       </lg>
-      <lg n="89">
+      <lg n="89" met="kanda">
 	<l>mandāniḷanesagaloḍaṁ</l>
 	<l>vr̥ndārakaniḷayavemba jaḷadharataḷadiṁ</l>
 	<l>bandudalarmace pommade</l>
 	<l>dundubhigambhīragarjitamberasāgaḷ</l>
       </lg>
-      <lg n="90">
+      <lg n="90" met="kanda">
 	<l>amarapaṭahaṅgaḷoḍanoḍa</l>
 	<l>namarara saṅkīrtanaṅgaḷogeduvahōdē</l>
 	<l>yamahōpātramahōdā</l>
@@ -6828,26 +6822,26 @@
       dhanada ruciyaṁ macci biḍalārada maṟuyañceyante kāruṇyajaladhiya<lb/>
       gauravamanāviśākhanr̥pālanagalalārade kaḷisuttuṁ kaḷiya pōgi tadā<lb/>
       nugrahamaṁ māṟalārade kaṇmalaramāleyane baṭigaḷisi bandanittal</p>
-      <lg n="93">
+      <lg n="93" met="kanda">
 	<l>caryāticāramārgado</l>
 	<l>ḷīryāpathaśuddhinegaḍe nindaṁ jagadā</l>
 	<l>cāryaṁ mērumahīdhara</l>
 	<l>dhairyaṁ tadvanada dhavaḷaśuddhōpaladoḷ</l>
       </lg>
-      <lg n="94">
+      <lg n="94" met="mahāsragdhare">
 	<l>samapādanyāsamālambitabhujayugaḷaṁ nāsikākuṭkaḷāgra</l>
 	<l>stimitālōkaṁ suṣumnāparigatamarutaṁ mārutāyattanirvyā</l>
 	<l>pramanaṁ <note place="bottom" n="1">ga. cittā.</note>cintānivr̥ttapraśamitakaraṇaṁ nindu kaiyikkidaṁ sa</l>
 	<l>yyami bāhyāntaryaniṣṭhaṁ pratikr̥tanutayōgaṁ suśuddhōpayōgaṁ</l>
       </lg>
-      <lg n="95">
+      <lg n="95" met="kanda">
 	<l>svaparaprakāśabhāsura</l>
 	<l>maparaṁ munigindukāntapātradoḷaccā</l>
 	<l>ccapayaṁ nindavolesedudu</l>
 	<l>japanavikalpaprapañcahīnadhyānaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu māsaikamātraprakalpitapratimāyōganiratanirdalli</p>
-      <lg n="96">
+      <lg n="96" met="mattēbhavikrīḍitaṁ">
 	<l>divijārādhyana ninda munnaḍige vānavyantarar māṭṭara</l>
 	<l>ppavidhābhyarcanamaṁ vanapramadeyar meṭṭirda kalmāytumā</l>
 	<pb n="208"/>
@@ -6864,7 +6858,7 @@
       <p><label type="metrical">va.</label>matta māmunīndracandranemba himavanmahīdharadinogeda śāṁ<lb/>
       tarasamaruttaraṅgiṇīpravāhaṁ sthāvarajaṅgamaṅgaḷoḷanaṅgavikārave<lb/>
       rasvabhāva <note place="bottom" n="1">ka. ja. dāvapāvaka.</note>dāvapātakanirasanamanoḍarcaloḍane</p>
-      <lg n="98">
+      <lg n="98" met="mattēbhavikrīḍitaṁ">
 	<l>śarabhaṁ kēsarigaḷge kēsari karīndraṅgaḷge kāḍāne bē</l>
 	<l>ḍara karpiṅge puḷindararbisuva śārdūlakke śārdūlama</l>
 	<l>ccari sāraṅgamr̥gakke citrakamr̥gaṁ pāviṅge pāvalli muṁ</l>
@@ -6911,7 +6905,7 @@
 	<l>ṇgoṇarindōvuvanintuṭātmahitavendembītanō tanna mē</l>
 	<l>laṇa mōhaṁ tanagentuṭendaṟiyenītrailōkyamāṇikyanā</l>
       </lg>
-      <lg n="105">
+      <lg n="105" met="kanda">
 	<l>ārēvanāva tattvado</l>
 	<l>ḷārādoḍamoḍane pēḷva kōṣṭhamatipra</l>
 	<l>sphāratarabuddhivr̥ddhiya</l>
@@ -6924,38 +6918,38 @@
 	<l>pariśuddhinimittaṁ muni</l>
 	<l>paramātmaṁ śrēṇicāraṇaprābhavadiṁ</l>
       </lg>
-      <lg n="107">
+      <lg n="107" met="kanda">
 	<l>kaṭṭidiroḷondu vajrada</l>
 	<l>beṭṭareyuṁ naḍeva samayadoḷ tanna padaṁ</l>
 	<l>muṭṭidoḍadoḍevudene nē</l>
 	<l>rpaṭṭudu tanmunige viśrutapratighātaṁ</l>
       </lg>
-      <lg n="108">
+      <lg n="108" met="kanda">
 	<l>māṇade tapadiṁ munigī</l>
 	<l>rvāṇana tanu taptamāgiyuṁ kandade nē</l>
 	<l>rāṇiya poḷepaṁ taḷedudu</l>
 	<l>māṇikamaṁ beḷagidante dahanakriyeyiṁ</l>
       </lg>
-      <lg n="109">
+      <lg n="109" met="kanda">
 	<l>antarmuhūrtadoḷ si</l>
 	<l>ddhāntamanu <note place="bottom" n="1">ga digānta.</note>ditāṅgapūrvamēkākṣarameṁ</l>
 	<l>bantevoluccarisuvana</l>
 	<l>tyantavacōbaladināmumukṣulalāmaṁ</l>
       </lg>
-      <lg n="110">
+      <lg n="110" met="kanda">
 	<l>rōgigaḷa rōgavellama</l>
 	<l>nāgaḷ keḍisuvudu tanna tanuvinamaḷasu</l>
 	<l>yōgamenipauṣadardhiyi</l>
 	<l>nāguṇanidhi sakalaguṇaśubhaṅkaranādaṁ</l>
       </lg>
-      <lg n="111">
+      <lg n="111" met="kanda">
 	<l>rasahīnaṁ keydaḷoḷaṁ</l>
 	<l>rasamayamappudu vicitramēṁ kāṇaloḍaṁ</l>
 	<l>pasiyuṁ tr̥ṣeyuṁ keḍuvudu</l>
 	<l>rasaśuddhiyinā munīndracandrana mukhamaṁ</l>
       </lg>
       <pb n="211"/>
-      <lg n="112">
+      <lg n="112" met="kanda">
 	<l>kaṭakakkamirda nele saṁ .</l>
 	<l>kaṭamenisade telapuguḍuvavol pāneya kūp</l>
 	<l>kaṭakaṁ nereduṇḍoḍamu</l>
@@ -6984,8 +6978,7 @@
       padabhāvadiṁ nūlegedante niyugevaḍeda bāhyasāmagriyoḷ vyagranāgi<lb/>
       samyakjñānadarśanasiddhaparamēṣṭhiguṇāṣṭakaniviṣṭacētasaṁ caturvidha<lb/>
       mappa dharmadhyānadoḷatyantamappa parōkṣasūkṣmapadārthaṅgaḷumaṁ<lb/>
-      sarvajñabhāṣitajñānabaladiṁ niścayisuvājñāvicayadoḷaṁ bhēdābhēda<pb n="212"
-      />
+      sarvajñabhāṣitajñānabaladiṁ niścayisuvājñāvicayadoḷaṁ bhēdābhēda<pb n="212"/>
       ratnatrayabhāvanābaladiṁ svaparakarmanirmūḷanacinteyoḷesaguva<lb/>
       upāyavicayadoḷaṁ śuddhacaitanyarūpaṁ sāṁsārikasukhaduḥkha<lb/>
       svarūpanalla nanādikarmavaśadiṁ narakādiduḥkhakkaṁ puṇyōdayadiṁ<lb/>
@@ -7001,7 +6994,7 @@
       <p><label type="metrical">va.</label>anantaraṁ viśramaṇādiyoḷ nistaraṅganāgi mattaṁ pūrva<lb/>
       kramadinapravr̥ttamapūrvamanivr̥ttavemba karaṇatritayadiṁ mithyātvaṁ<lb/>
       samyagmithyātvaṁ samyakprakr̥tigaḷemba darśanamōhanīyaṁ berasu</p>
-      <lg n="116">
+      <lg n="116" met="kanda">
 	<l>īyēliṁ prakr̥tigaḷuma</l>
 	<l>nīyandadineyde kiḍisi śuddhātmateyiṁ</l>
 	<l>kṣāyikasamyagdhr̥ṣṭi</l>
@@ -7014,8 +7007,7 @@
       guṇasthānadoḷ sthitibandhāpasaraṇasahasraṅgeydu pūrvakaraṇakṣapaka<lb/>
       nāgi pr̥thaktvavitarkavicāradcattvāriṁśadbhēda prathamaśukladhyānādhī<lb/>
       namānasavāyuḥkarmamuṭivinaṁ jñānāvaraṇādisaptavidhakarmaṅgaḷaṁ<lb/>
-      sthityanubhāgakāṇḍakaghātakaguṇaśrēṇinirjharādigaḷananukramadiṁ kiḍi<pb n="213"
-      />
+      sthityanubhāgakāṇḍakaghātakaguṇaśrēṇinirjharādigaḷananukramadiṁ kiḍi<pb n="213"/>
       suttuṁ pratisamayamanantaguṇaprabhāvabhāsuraviśōdhipariṇāmadinani<lb/>
       vr̥ttakaraṇakṣapakatvaṁ kaḷedu pūrvōkta sthitikāṇḍakādikriyegaḷinaṁ<lb/>
       tarmuhūrtadoḷ narakatiryaggatitappayōgyānupūrvivikaḷatraya<lb/>
@@ -7042,7 +7034,7 @@
       rmuhūrtadiṁ bādaralōbhasañjjaḷanamaṁ kiḍisi sāmaikadōpasthā<lb/>
       panāśuddhipariṇāmasamaktvananivr̥takaraṇalakṣaṇakaraṇakṣapakaguṇasthānamaṁ<lb/>
       dāṇṭi samanantaraṁ</p>
-      <lg n="118">
+      <lg n="118" met="kanda">
 	<l>rūvaṭiye sūkṣmalōbhasa</l>
 	<l>māvasthita sūkṣmasāmparāyakṣapakaṁ</l>
 	<pb n="214"/>
@@ -7054,7 +7046,7 @@
       rākhyānadhyānapariṇatanaparimitapradēśanirjharādikriyākaḷāpaṁ nidrā<lb/>
       nidrāpracalāpracalegaḷanucitakatipayasamayadinātmadvicayasamayu<lb/>
       doḷkiḍisi</p>
-      <lg n="119">
+      <lg n="119" met="mattēbhavikrīḍitaṁ">
 	<l>caramāvasthitavītarāgahr̥dayacchadmasthavēḷārujā</l>
 	<l>nyaruṇōdyōtisamudvitīyavaraśukladhyānadindājaga</l>
 	<l>ddurubōdhāramaṇīyapañcakadi kēḍiṁ māḍidaṁ darśanā</l>
@@ -7062,19 +7054,19 @@
       </lg>
       <p><label type="metrical">va.</label>antu ghāticatuṣṭayavemba kaṭṭale kiṭṭale kīṭindaleyāgi<lb/>
       niravaśēṣaṁ paḍeyaloḍaṁ</p>
-      <lg n="120">
+      <lg n="120" met="mattēbhavikrīḍitaṁ">
 	<l>sakaladravyapadārthatattvadhr̥talōkālōkakiñcitkaraṁ</l>
 	<l>ḍakamaṁ keyyoḷagiṭṭu kāṇisuvudī pradyōtidivyāṅgadī</l>
 	<l>pikeyoḷ niścaḷavāgi nindu beḷagittembante viśvapradī</l>
 	<l>pakamembabhradoḷāytu kēvalavibōdhōdbhuddhabhānūdayaṁ</l>
       </lg>
-      <lg n="121">
+      <lg n="121" met="kanda">
 	<l>timbitene caitramāsaṁ</l>
 	<l>pimbagaloḷ caramatāretānarthiyinē</l>
 	<l>kāmbakadiṁ muktiprama</l>
 	<l>dāmbakanīḷābbahimakaraṁ sogayisidaṁ</l>
       </lg>
-      <lg n="122">
+      <lg n="122" met="mattēbhavikrīḍitaṁ">
 	<l>jare rōgaṁ tr̥ṣe nidre mr̥tyu jananaṁ sṭēdaṁ madaṁ cinte bhī</l>
 	<l>ti rati glānate vismayaṁ kṣudhe viṣādaṁ mōhanaṁ dvēṣa rā</l>
 	<pb n="215"/>
@@ -7092,7 +7084,7 @@
     <div type="āśvāsaṁ" n="10">
       <pb n="216"/>
       <head>daśamāśvāsaṁ</head>
-      <lg n="1">
+      <lg n="1" met="kanda">
 	<l>śrīkānteya lōcanakumu</l>
 	<l>dākaramanalarci vimaḷakēvaḷabōdhā</l>
 	<l>lōkade nirmaḷapūrṇasu</l>
@@ -7116,7 +7108,7 @@
 	<l>ṣakr̥tārthikr̥tabhāvamaṁ taḷedasirdallirdu siddha svarū</l>
 	<l>pakanuṁ tānene nindanakṣayananantaṁ nirmaḷaṁ niḥkaḷaṁ</l>
       </lg>
-      <lg n="5">
+      <lg n="5" met="kanda">
 	<l>paramaśrīparyaṅkama</l>
 	<l>niradāyurnāmagōtravēdanavastrā</l>
 	<l>bharaṇaṅgaḷanuṭideṟaga</l>
@@ -7129,13 +7121,13 @@
 	<l>rmodaloḷe dēvakōṭi jaya manmathabhañjana jīvakarmadu</l>
 	<l>rmadahara nandananda bhuvanatrayabhūṣaṇa emba ghōṣaṇaṁ</l>
       </lg>
-      <lg n="7">
+      <lg n="7" met="campakamāle">
 	<l>tiḷidudu nīrgaḷante gaganaṁ gaganasthaḷadante dhātri ni</l>
 	<l>rmaḷataramāytu dhātri rajamaṁ biḍuvandade mandamārutaṁ</l>
 	<l>suḷidudu mandamārutana bembaleyindanalōrmi dakṣiṇaṁ</l>
 	<l>baḷasidudāmahōtsavadoḷaccariyādudu pāñcabhautikaṁ</l>
       </lg>
-      <lg n="8">
+      <lg n="8" met="mattēbhavikrīḍitaṁ">
 	<l>bhavanāvāsadoḷāytu śaṅkharavamuṁ tadvyantarāvāsadoḷ</l>
 	<l>kivi śabdaṅgiḍisittu dundubhininādaṁ jyōtirāvāsadoḷ</l>
 	<l>kavitandattu gajārirāvamogedattā kalpa jāvāsadoḷ</l>
@@ -7147,7 +7139,7 @@
 	<l>jvalamakuṭadīpavartiga</l>
 	<l>ḷolaviṁ kalpāmarēndrareṟagida munnaṁ</l>
       </lg>
-      <lg n="10">
+      <lg n="10" met="kanda">
 	<l>jinacandrana bōdhavilō</l>
 	<l>canacandrike beḷage mecci taledūguvavō</l>
 	<l>lanimiṣapatigānanakaṁ</l>
@@ -7170,7 +7162,7 @@
 	<l>rkaramāḷāvibhradabhraṁ naṭanayuvatigāndharvikāvr̥ndatīrāṁ</l>
 	<l>taravallavēllanaṁ bandudu suravarasaptāṅgasēnāsamudraṁ</l>
       </lg>
-      <lg n="13">
+      <lg n="13" met="campakamāle">
 	<l>surucirakāyakānti navacampakamāle śirīṣamāleyaṁ</l>
 	<l>parapuva tōḷaḷettida namērulatāntada māle nīḷda paṁ</l>
 	<l>karuhada māleyaṁ miguva puṣpakamāle tagultu puṣpamaṁ</l>
@@ -7258,7 +7250,7 @@
 	<l>kramadinde tōṟiyuṁ vya</l>
 	<l>tr̥madiṁ vivarisidanagrapālambaregaṁ</l>
       </lg>
-      <lg n="20">
+      <lg n="20" met="kanda">
 	<l>śrīmaṇḍapanavaratnani</l>
 	<l>kāmadharādharade parida kalyāṇanadī</l>
 	<l>sīmegaḷene meṟedapuvu ma</l>
@@ -7365,14 +7357,14 @@
       karaṇacaraṇaprakṣāḷanakka makṣīṇalakṣyamāgi maṇimayasōpāna sandhānita<lb/>
       mappa nande nandōttare modalāda padināyiṟaṁ sarōvaraṅgaḷoḷamoppa<lb/>
       manappukeydu</p>
-      <lg n="27">
+      <lg n="27" met="kanda">
 	<l>mānini nōḍuge nālkuṁ</l>
 	<l>mānastambhaṅgaḷesedapuvu kāṇaloḍaṁ</l>
 	<l>dānavamānavamithyā</l>
 	<l>mānastambhakke tāṁ jayastambhaṅgaḷ</l>
       </lg>
       <pb n="225"/>
-      <lg n="28">
+      <lg n="28" met="mahāsragdhare">
 	<l>caturasrāṣṭā pravr̥ttōdarakumudakapōtāṁsakaṇṭhaṅgaḷālaṁ</l>
 	<l>bitaghaṇṭācāmarōjjhr̥mbhitamaṇiphaḷakaṅgaḷ caturvakrasiddha</l>
 	<l>pratikr̥tyuttaṁsitaṅgaḷ dhvajamaṇikaḷaśaśvētapatratrayāḷaṁ</l>
@@ -7401,7 +7393,7 @@
       nubadda jyōtīndradvārikanikāyachāyāvacchanna caturdiśāstra sanna<lb/>
       lakṣmīlēpanaviḷāsamaṁ taḷedu</p>
       <pb n="226"/>
-      <lg n="30">
+      <lg n="30" met="kanda">
 	<l>oḷagaṇa hoṟagaṇa vēdiga</l>
 	<l>ḷoḷageḍegoṭṭaṣṭamaṅgaḷaṁ navanidhigaḷ</l>
 	<l>keḷegoṇḍive nōḍive ka</l>
@@ -7425,7 +7417,7 @@
 	<l>panikāyaṁ śrīmahāmaṇḍapamivu sati kēḷīśacāraṅgaḷoḷa</l>
 	<l>ltanuviṁ prākāravēdītati caturadhikaṁ tōraṇaṁ kiñciduccaṁ</l>
       </lg>
-      <lg n="34">
+      <lg n="34" met="mahāsragdhare">
 	<l>sabheyellaṁ honnanīrindare baḷidavolirdappu dē kījagadda</l>
 	<l>llabhanaṅgacchāye pūraṅgavida pasaradindīlatāstambhakalpa</l>
 	<l>prabhavōdyānaprasūnāvaḷige nijada kampalladatyadbhutaṁ sau</l>
@@ -7465,13 +7457,13 @@
       dēśadondu kiñcidavanatakōṭīrabhāranuṁ mukuḷitakarasarō<lb/>
       januṁ vikasitādharapāṇipallavanumāgi</p>
       <pb n="228"/>
-      <lg n="38">
+      <lg n="38" met="kanda">
 	<l>jaya jaya jaya paramēśvara</l>
 	<l>jaya jaya jaya paramapuruṣa jaya jaya jaya du</l>
 	<l>rjaya manmatha madabhañjana</l>
 	<l>jaya jaya jaya dēvadēvanantajinēndrā</l>
       </lg>
-      <lg n="39">
+      <lg n="39" met="kanda">
 	<l>ninna ṟupu ninna mārgaṁ</l>
 	<l>ninnāgamayukti ninna mahimōnnatiyi</l>
 	<l>llenna manavaṟiye mikkaro</l>
@@ -7483,7 +7475,7 @@
 	<l>dyōnna targeṇiyillendoḍe</l>
 	<l>ninnannardevarāranantajinēndrā</l>
       </lg>
-      <lg n="41">
+      <lg n="41" met="kanda">
 	<l>munidoseva koḍuva koḷḷā</l>
 	<l>tane dēvaṁ sēvakaṅgavillada ninnaṁ</l>
 	<l>nenedane nijapadavige bhā</l>
@@ -7527,7 +7519,7 @@
 	<l>ḍuḷacayamāytu pūdurugalāytupahāramāytu dīpamā</l>
 	<l>laiḷasida dhūpamāytu phaḷamāytu manaṁ kavipārijātanā</l>
       </lg>
-      <lg n="48">
+      <lg n="48" met="kanda">
 	<l>navaratnada rāśigaḷiṁ</l>
 	<l>vividhāmbarabhūṣaṇaṅgaḷiṁ śaṅkhamahā</l>
 	<l>ravadiṁ saṅgītasamu</l>
@@ -7566,8 +7558,7 @@
       kaṁ । īmartyalōkadiṁ jyōtirlōkamberasu mēgaṇa bhāgadoḷa<lb/>
       saudharmēśānasanattu māramāhēndra brahmōttaralāntavakāpiṣṭaśukra<lb/>
       mahāśukraśatārasahasrārānataprāṇatāraṇācyutavemba padinālu<lb/>
-      lpaṅkagaḷoḷamombhattuṁ ḍraivēyakaṅgaḷoḷamombhattu manudēśavimā<pb n="231"
-      />
+      lpaṅkagaḷoḷamombhattuṁ ḍraivēyakaṅgaḷoḷamombhattu manudēśavimā<pb n="231"/>
       naṅgaḷoḷamaydu manuttaregaḷoḷaṁ sarvārthasiddhiyoḷumuttarōtta<lb/>
       rasukhāyurādhikyamaṁ taḷedirpudu dēvalōkamata māmadhyalōka<lb/>
       diṁ keḷage madhyabhavanavemba nāgalōkadinatta ratna prabhe śarkaraprabhe śaṅkha<lb/>
@@ -7614,13 +7605,13 @@
 	<l>rmantraṁ nissaṅgaṁ ni</l>
 	<l>santraṁ kāṇbe jagatrayaguruvaṁ</l>
       </lg>
-      <lg n="54">
+      <lg n="54" met="kanda">
 	<l>inneḍeyindaṁ maguṭiṁ</l>
 	<l>tanna ya rūpinde nindanantōhaṁ eṁ</l>
 	<l>banne varamendu pūṇṇini</l>
 	<l>saṁ nillade rājabhavanadiṁ pōṟamaṭṭaṁ</l>
       </lg>
-      <lg n="55">
+      <lg n="55" met="kanda">
 	<l>asusandhāraṇamātrama</l>
 	<l>nasaṅgadiṁ tāḷi mikku daṁ tyajiyisidaṁ</l>
 	<l>kusumavilēpanabhūṣaṇa</l>
@@ -7641,7 +7632,7 @@
 	<l>tarumūladoḷ guhāga</l>
 	<l>hr̥radoḷ parvatanitambadoḷ kandaradoḷ</l>
       </lg>
-      <lg n="58">
+      <lg n="58" met="kanda">
 	<l>nāḍoḷ nagaragrāmaṁ</l>
 	<l>khēḍaṁ kharvaḍamaḍambapattanavembī</l>
 	<l>bīḍundāṇadoḷelliyu</l>
@@ -7653,7 +7644,7 @@
 	<l>danumānadiṁ sahētuka</l>
 	<l>vanadeḍege maguṭṭu bandanāvijayanr̥paṁ</l>
       </lg>
-      <lg n="60">
+      <lg n="60" met="kanda">
 	<l>āvanada naṭṭanaḍuvati</l>
 	<l>pāvanataḷadalli paridu parvidraśca</l>
 	<l>tthāvanijaṁ śaśikānta</l>
@@ -7665,20 +7656,20 @@
 	<l>nandada soḍarguḍigaḷinā</l>
 	<l>nandamanoḍarisuva parikaraṅgaḷanadayoḷ</l>
       </lg>
-      <lg n="62">
+      <lg n="62" met="kanda">
 	<l>antalli kaṇḍu gamana</l>
 	<l>śrāntiyanāyisuva bavaseyiṁ kuḷḷire bhū</l>
 	<l>kāntaṁ bandaradorvar</l>
 	<l>śāntiśubhācāryaremba divyamunīndrar</l>
       </lg>
-      <lg n="63">
+      <lg n="63" met="kanda">
 	<l>āraṇyavāsarēkavi</l>
 	<l>hāravrataśīlaguṇavidānanidhāna</l>
 	<pb n="234"/>
 	<l>rkāruṇyātmarbare kaṁ</l>
 	<l>ḍārājakumāranedige parasi balekkaṁ</l>
       </lg>
-      <lg n="64">
+      <lg n="64" met="kanda">
 	<l>toḷapa daśanāṁśu jāhnavi</l>
 	<l>toḷeye tanūduḥkhapaṅkamaṁ mr̥dumadhurō</l>
 	<l>jvaḷavāṇīdundubhi beṁ</l>
@@ -7717,13 +7708,13 @@
 	<l>bīniyamade ninnaṁ nina</l>
 	<l>gāniyamaṁ saphaḷamappa nōmpiyanusirveṁ</l>
       </lg>
-      <lg n="70">
+      <lg n="70" met="kanda">
 	<l>purunāthadivyabhāṣā</l>
 	<l>viracaneyoḷ vr̥ṣabhasēnagaṇadharadēvar</l>
 	<l>bharataṅge pēṭṭi ruttama</l>
 	<l>purāṇasaṁsiddha mappanantavratamaṁ</l>
       </lg>
-      <lg n="71">
+      <lg n="71" met="kanda">
 	<l>padapinde bhādrapada śu</l>
 	<l>ddhadācaturdaśiyoḷirpudupavāsavanā</l>
 	<l>adoḍēkabhuktamaṁ mā</l>
@@ -7741,7 +7732,7 @@
 	<l>ḍidoḍante tanna mumbage</l>
 	<l>yadu lōkaṁ sūtramadalanavahitapātraṁ</l>
       </lg>
-      <lg n="74">
+      <lg n="74" met="kanda">
 	<l>ācāradinarhaṅgabhi</l>
 	<l>pēcanamaṁ māḍi sūtramaṁ candanagō</l>
 	<l>rōcanakuṅkumakarpū</l>
@@ -7758,13 +7749,13 @@
 	<l>dhāmamberasavanatamukha</l>
 	<l>tāmarasaṁ koḷe kēḷva katheyaṁ baṭiyaṁ</l>
       </lg>
-      <lg n="76">
+      <lg n="76" met="kanda">
 	<l>kramadiṁ dāramanōṁ hrīṁ</l>
 	<l>namōrhatēnantabandhanāśāyānaṁ</l>
 	<l>tamahimme svāhā yeṁ</l>
 	<l>bīmantrava pēṭṭu kaṭṭuvudu baladōḷoḷ</l>
       </lg>
-      <lg n="77">
+      <lg n="77" met="kanda">
 	<l>maṇḍage mēṇ hūrige mē</l>
 	<l>ṇuṇḍaligegaḷakkikaṇikadindaimānaṁ</l>
 	<l>goṇḍippatteṇṭāgire</l>
@@ -7776,7 +7767,7 @@
 	<l>bīyuccāritamantradi</l>
 	<l>nāyurṣmā bhava yenutte koḷḷudu koḷḷaṁ</l>
       </lg>
-      <lg n="79">
+      <lg n="79" met="kanda">
 	<l>vrataśīlaguṇācārā</l>
 	<l>nvitamuṁ munipananoseduṁ parvada dinadoḷ</l>
 	<l>gatanāgi carigeguḍavava</l>
@@ -7791,7 +7782,7 @@
 	<l>ṭṭirisida bāyinadardhama</l>
 	<l>naregōṟeyade nōmpudintu padinālbarisaṁ</l>
       </lg>
-      <lg n="81">
+      <lg n="81" met="kanda">
 	<l>śileyiṁ lōhadinakku</l>
 	<l>jvaḷamappantiralanantanaṁ māḍisi ta</l>
 	<l>tkaḷaśasthāpanavidhimaṁ</l>
@@ -7803,7 +7794,7 @@
 	<l>rājitavastraṁ meṟedire</l>
 	<l>bhōjanamantīvudaṟiyaṁ padinālkaṁ</l>
       </lg>
-      <lg n="83">
+      <lg n="83" met="kanda">
 	<l>kundadanantapurāṇama</l>
 	<l>nondaṁ bareyisi mumukṣugīvudu kēḷtā</l>
 	<l>nandisuva vivēkige tī</l>
@@ -7815,7 +7806,7 @@
 	<l>ḷḷantiranantavratamidu</l>
 	<l>nōnta guṇādhikarigihaparasaukhyakaraṁ</l>
       </lg>
-      <lg n="85">
+      <lg n="85" met="kanda">
 	<l>siri piridappudu rujega</l>
 	<l>ḷpaṟiharipuvu duritamirade paṟevudu putrar</l>
 	<l>paramapavitrar puṭṭuva</l>
@@ -7830,19 +7821,19 @@
 	<l>rantu neleverci sukhadiṁ</l>
 	<l>santōṣamaneydi bāḷviridu paramārthaṁ</l>
       </lg>
-      <lg n="87">
+      <lg n="87" met="kanda">
 	<l>kaḍeyoḷamarēndrapadamaṁ</l>
 	<l>paḍedindrāṇīviḷāsamaṁ taḷedu sukha</l>
 	<l>kkeḍeyillene bhōgaṅga</l>
 	<l>ḷgaḍeyillene nalivarōrmeyuṁ strīpuruṣar</l>
       </lg>
-      <lg n="88">
+      <lg n="88" met="kanda">
 	<l>nīnuṁ nōntīnōmpige</l>
 	<l>bhūnāyakaroḷage kartr̥vāgi yaśaśrī</l>
 	<l>dānaśrī vibhavaśrī</l>
 	<l>mānaśrī verasu tāḷpu rājyaśrīyaṁ</l>
       </lg>
-      <lg n="89">
+      <lg n="89" met="kanda">
 	<l>illigide nūṟayōjana</l>
 	<l>dalli mahāsamavasaraṇavibhavadinarha</l>
 	<l>dvallabhanirdapa nīṁ pō</l>
@@ -7854,7 +7845,7 @@
 	<l>khēcaragatiyindamoyyar</l>
 	<l>sacarācaraguruvanondu nimiṣade kāṇbai</l>
       </lg>
-      <lg n="91">
+      <lg n="91" met="kanda">
 	<l>endāmuni nōnise nōṁ</l>
 	<l>tandāgaḷe samavasaraṇamaṁ pokka tyā</l>
 	<l>nandamayavāge kaṇḍabhi</l>
@@ -7884,13 +7875,13 @@
     <div type="āśvāsaṁ" n="11">
       <pb n="240"/>
       <head>ēkādaśāśvāsaṁ</head>
-      <lg n="1">
+      <lg n="1" met="kanda">
 	<l>śrīmukhapūrṇasudhākara</l>
 	<l>kaumudivāgvāme bhuvanamaṁ tanna tanū</l>
 	<l>dhāmade dhavaḷise mahimō</l>
 	<l>ddāmatevaḍedaṁ vinēyajanamukhatilakaṁ</l>
       </lg>
-      <lg n="2">
+      <lg n="2" met="campakamāle">
 	<l>madanapatākeyemba khacarāṅgane divyasabhāntarāḷadoḷ</l>
 	<l>madanaharaṅge pokkeṟagi mukhyagaṇāgraṇigaḷge bhaktibhā</l>
 	<l>vade gurubhaktibhāvamabhivandisi matte baruttu dhūḷiśā</l>
@@ -7908,13 +7899,12 @@
       <p><label type="metrical">va.</label>embudu mācitralate karṇasubhagamāda vr̥ttakamaṁ kēḷalabhi<lb/>
       mukhiyappuduṁ madanapatākeyintu pēḻpaḷendu samavasaraṇamaṇḍala<lb/>
       memba sanmārgamaṇḍaḷadoḷudisida candramaṇḍaḷadante maṇḍaḷisi<lb/>
-      poḷeva dhavaḷakāyakāntikaumudīprabhege suprabheyaṁ teraḷḷi suprabha<pb n="241" break="no"/><pb break="no"
-      />nemba nālkaneya baladēvaṁ bandu dēvara dēvanananēkārcanegaḷinda<lb/>
+      poḷeva dhavaḷakāyakāntikaumudīprabhege suprabheyaṁ teraḷḷi suprabha<pb n="241" break="no"/><pb break="no"/>nemba nālkaneya baladēvaṁ bandu dēvara dēvanananēkārcanegaḷinda<lb/>
       rcisi poḍevaṭṭu jayanāthagaṇadhararoḷ tanna pūrvajanmavr̥ttakamaṁ<lb/>
       berasu nijānujātaṁ trikhaṇḍamaṇḍaḷādhīśvaraṁ caturdaśavāsudēvaneni<lb/>
       sida paramapuruṣōttamana vr̥ttakamaṁ besagoḷaloḍanāgaṇadharādhī<lb/>
       śvararintendu besasidaradentendoḍe</p>
-      <lg n="4">
+      <lg n="4" met="utpalamālike">
 	<l>mēruvinardhamaṁ jananidhānamanaggada jambudīvamaṁ</l>
 	<l>vāridhisarppanappidudu vāridhivēṣṭitabhūmibhāgadoḷ</l>
 	<l>bhāratavarṣamoppidudu bhāratavarṣada teṅkavakkadoḷ</l>
@@ -7945,7 +7935,7 @@
 	<l>smaratējaprabhe rūpugoṇḍu suṭivantudyānamāḷāniḷaṁ</l>
       </lg>
       <pb n="242"/>
-      <lg n="9">
+      <lg n="9" met="utpalamālike">
 	<l>ūroḷaguyyalāḍuveḷaveṇḍira hūṅkr̥tiyārdupārdu kē</l>
 	<l>dāravanaṅgaḷoḷḷeḷasugāva beḍaṅgiyariṭṭa bhīṅkr̥taṁ</l>
 	<l>kūrisi kūrtu kādalaranābanadoḷsamamāḍiyardhakāṁ</l>
@@ -7957,7 +7947,7 @@
 	<l>pina siri bēḻvēḻ maṇimāḍada tintiṇi bēḻvēḻ naṁ</l>
 	<l>dana late bēḻvēḻ parikhāmaṇitōraṇavapragōpuraṁ</l>
       </lg>
-      <lg n="11">
+      <lg n="11" met="mattēbhavikrīḍitaṁ">
 	<l>paramabrahmana nandanaṁ bharatacakrādhīśadarpāpahaṁ</l>
 	<l>caramāṅgaṁ kusumēpubāhubalidēvaṁ śrīmahāmaṇḍaḷē</l>
 	<l>śvaranāḷirdududāravīravibhavaśrīpādanaṁ pādanaṁ</l>
@@ -7969,7 +7959,7 @@
 	<l>ṭṭidarellaṁ kaḍucāgigaḷtaḍavarellaṁ bhōgigaḷtuṅkaruṁ</l>
 	<l>cadurarleṅkarumāyagāṟaradhamavyādharkaḷuṁ dhārmikar</l>
       </lg>
-      <lg n="13">
+      <lg n="13" met="campakamāle">
 	<l>aramanegimbuvetta raṇamaṇḍaḷamāraṇamaṇḍaḷakke bi</l>
 	<l>ttarisida bīdi vīdhigaḷa kādalegoppuva maṇḍapaṁ manō</l>
 	<l>harataramaṇḍapakke karuviṭṭavolirpa sudhāgr̥haṅgaḷa</l>
@@ -7994,19 +7984,19 @@
 	<l>rinr̥pālaśiraḥkarapā</l>
 	<l>ṇiṣkr̥ṣṭabhujakr̥pāṇakaṁ vasuṣēṇaṁ</l>
       </lg>
-      <lg n="17">
+      <lg n="17" met="mahāsragdhare">
 	<l>raseyaṁ pāḍḍuṇyamitrāñjanaparivr̥teyaṁ tanna tējaḥpratāpaṁ</l>
 	<l>rasavatkāśmīrarāgaṁ śaśiviśadayaśaṁ kṣaumamudyōtakīrti</l>
 	<l>prasaraṁ muktāphalaṁ tāmene sogayise kaigeydaḷaṁ tāḷi koṇḍaṁ</l>
 	<l>vasuṣēṇaṁ stāptacāturbalasamaratanutrāṇanuktipravīṇaṁ</l>
       </lg>
-      <lg n="18">
+      <lg n="18" met="utpalamālike">
 	<l>ūrvaśi rambhe mēnaki tilōttameyembara hāvabhāvamuṁ</l>
 	<l>purvina koṅku kaṇmalara kānti kadampina teḷpu sālkudā</l>
 	<l>rōrvare gelludakkenipa rāṇiya vāsada dēseyāseya</l>
 	<l>yūrvaroḷaṁ sunande piriyaḷ vasuṣēṇana cittavr̥ttiyiṁ</l>
       </lg>
-      <lg n="19">
+      <lg n="19" met="mattēbhavikrīḍitaṁ">
 	<l>darahāsōjjvalacandrikāprasaradoḷ lāvaṇyakēḷīsarō</l>
 	<l>varadoḷ yauvanapuṣpamañjariyoḷañcaccañcarīkaṅgaḷaṁ</l>
 	<l>tire yādōyugaḷaṅgaḷantire rasakrīḍācakōraṅgaḷaṁ</l>
@@ -8027,7 +8017,7 @@
 	<l>dgajacāturdantamēḷāpade peṇivoḍevoṭṭaisi taṭṭippa sūp bhū</l>
 	<l>bhujaraṁ dēvēndranaṁ dhikkarisi meṟedanādhōraṇaṁ dhāriṇīśaṁ</l>
       </lg>
-      <lg n="22">
+      <lg n="22" met="mahāsragdhare">
 	<l>madadhārāsārajambāḷitadharaṇitaḷaṁ tāpakōpaṅgaḷoḷ pu</l>
 	<l>ṭṭida kāyduṁ ghaṭṭisuttirppinamibhapatiyaṁ nīḍe biṭṭikke keyyoḷ</l>
 	<l>biduvandāṁ poydu bhaiyendoḍe benakana bhāvambolāpēcakādhō</l>
@@ -8050,14 +8040,13 @@
       rakīsamārūḍhaneyde vandumavatīrṇa turaṅganāge tanna baravindavakāśa<lb/>
       māytuttuṁ mattagajada biduvanappaḷisuttuṁ ninda vasuṣēṇamahārā<lb/>
       jaṅge darśanōpāyanamanittu poḍevaṭṭu nindu dēvaradēvana sahōda<lb/>
-      raṁ sahapāṁsukrīḍānubandhasaṅgatabandhu makaragrāhapuravarādhīśvaraṁ<pb n="245"
-      />
+      raṁ sahapāṁsukrīḍānubandhasaṅgatabandhu makaragrāhapuravarādhīśvaraṁ<pb n="245"/>
       caṇḍaśāsanadēvaṁ dēvaraṁ paladevasamagallirdu nenedu nōḍalbaru<lb/>
       ttumavasaramanuṟiyalenna naṭṭidanembudumatiprītiyiṁ vistāritavilō<lb/>
       cananāgi bēgamāgaḷe barevēḍendātmanarmasacivamberasātanaṁ kaṭipi<lb/>
       baḷasi ninda gandhasindhūraghaṭāpaṭavanikkelakkedegeda pasāyitaratuḷuṁ<lb/>
       gabaḷanumāsthānīkr̥tarājasutasamājanumāgi sindāgaḷ</p>
-      <lg n="24">
+      <lg n="24" met="mattēbhavikrīḍitaṁ">
 	<l>kṣitiraṅgaṁ bhaṭakōṭipādaturagaśrēṇīkhuravrātasā</l>
 	<l>tkr̥tamāśāvaḷi bhūṣaṇāṁśumr̥ganābhīsārasaurabhyasā</l>
 	<l>tkr̥tamabhraṁ camarījakētupaṭalaśvētātapatraughasā</l>
@@ -8076,14 +8065,14 @@
 	<l>boredaṁ bhūpati biddu pallaṭisitembantāmanōmitranaṁ</l>
       </lg>
       <label type="metrical">mallikāmāle</label>
-      <lg n="26">
+      <lg n="26" met="taraḷaṁ">
 	<l>sarasakāvyavinōdagōṣṭhiyinorme nāṭakanāṭikā</l>
 	<l>parinaṭadrasabhāvabhaṅgiyinorme gītada vādyada</l>
 	<l>ccariya nr̥tyada kēḷveyinnudadorme jaṭṭigarappa ma</l>
 	<l>llara poṇarkeyinorme pottumanorme mēṣaviśēṣadiṁ</l>
       </lg>
       <pb n="246"/>
-      <lg n="27">
+      <lg n="27" met="ujjvaḷa">
 	<l>orme vāhaviḷāsakandukakēḷiyiṁ gajayuddhadiṁ</l>
 	<l>dorme vāruvadaṅkadaggada kāḷegaṅgaḷinorme ma</l>
 	<l>ttorme citravicitrakautukadindamintu negaṭṭidaṁ</l>
@@ -8130,13 +8119,13 @@
 	<l>deḍeyennade pēḻpenī</l>
 	<l>kaḍunaṇṭana satiya rūpu sōlisitennaṁ</l>
       </lg>
-      <lg n="31">
+      <lg n="31" met="mattēbhavikrīḍitaṁ">
 	<l>bhrame pattittu manakke kaṇteṟapi biṭṭantēnumaṁ kāṇavaṁ</l>
 	<l>gamanaṅgōdbhavavagni suṭṭapudu kāṇiṁ prāṇasandhāraṇō</l>
 	<l>dyamamaṁ pēḻsaba bāṭṭupāyamenaginnentorme kāruṇyadiṁ</l>
 	<l>ramaṇīlōcanacumbanaṁ kaḷegumē naṭṭirda hr̥tyalyamaṁ</l>
       </lg>
-      <lg n="32">
+      <lg n="32" met="utpalamālike">
 	<l>āgaḷumāṁ taḷōdarige mēkhaleyāgi nitambadoḷ kucā</l>
 	<l>bhāgada mēge hāralateyāgi radacchadapallavaṅgaḷoḷ</l>
 	<l>rāgaviśēṣavāgi poḷepoḷtoḍeyoḷḷiliyāgi bandu saṁ</l>
@@ -8155,7 +8144,7 @@
       </lg>
       <p><label type="metrical">va.</label>ādoḍēnādudānitambiniyoḷ namma manōrathasiddhigava<lb/>
       kāśamuṇṭadenteyennoḍe</p>
-      <lg n="34">
+      <lg n="34" met="mattēbhavikrīḍitaṁ">
 	<l>nayadiṁ kōkiḷanāde nimmarasarintēkāraṇaṁ bandari</l>
 	<l>lliya kāryāntaramēṁ prayāṇadinaminnendentu tāṁ petta taṁ</l>
 	<l>deya mitraṅgoḍavuṭṭidaṇṇana sahāyaṅgāḍuvantīgaḷe</l>
@@ -8198,7 +8187,7 @@
       </lg>
       <p><label type="metrical">va.</label>bandu keyyoḷirdalagina kōlumaṁ kaṭṭidalagumaṁ dūrāṁ<lb/>
       taradoḷ kīḻtāḷana keyge nīḍuttumeytandu poḍevaṭṭu nindu</p>
-      <lg n="38">
+      <lg n="38" met="kanda">
 	<l>katturimigamaṁ pandiya</l>
 	<l>muttaṁ <note place="bottom" n="2">ka. muttuṁ.</note> pombuliya tovalanāneya kombaṁ</l>
 	<l>kuttaṭisadaḍasi piḍidugi</l>
@@ -8241,8 +8230,7 @@
       rasiverasu bōnamanīnandanavanakke baravēḍendu sūpāytaranarama<lb/>
       nege kaṭipi suva poḷeva pullegaḷa baṭiviḍidu kāpugāḍinoḷ sōhina<lb/>
       bēṇṭeya binadadinīrvara rathamuṁ bēḻvēḻeyadalli caṇḍaśāsanaṁ vasu<lb/>
-      pēṇanarasi barpa baṭṭeyattale sārdukoṇḍirppinaṁ parimitāṅgara<pb n="251"
-      />kṣakaparīteyuṁ paridhāvatpratipayacēṭikāpurōbhāgeyuṁ dōlādaṁ<lb/>
+      pēṇanarasi barpa baṭṭeyattale sārdukoṇḍirppinaṁ parimitāṅgara<pb n="251"/>kṣakaparīteyuṁ paridhāvatpratipayacēṭikāpurōbhāgeyuṁ dōlādaṁ<lb/>
       ḍikōbhayabhāgasambhāṣitasahacarīyugaḷeyuvāgi nijavallabhanaṭṭida<lb/>
       baṭigebaruttumirda sunandādēviyaṁ kaṇḍu</p>
       <lg n="43">
@@ -8253,7 +8241,7 @@
       </lg>
       <p><label type="metrical">va.</label>endu pēḻve kathāntaradoḷātaṅgātaḷōdariyoḍambaṭṭaṁ<lb/>
       taḷegettu citralateyintendaḷ</p>
-      <lg n="44">
+      <lg n="44" met="campakamāle">
 	<l>sudatiyaremba pāpigaḷu māḍadudēnene matte taṅgiyaṁ</l>
 	<l>madanapatākeyendaḷavaḷinde pativrateyilla nōḍa lō</l>
 	<l>kadoḷadanāḍadirkaruḷa kattari naṇṭara māri tuttumiṁ</l>
@@ -8270,7 +8258,7 @@
 	<l>nniyaṅgeydasimūranāḍajanamiṟpeṇṇuyyalaṁ hā suṣē</l>
 	<l>ṇanr̥pa hā nr̥pa nīṟanendabale bāybiṭṭattu huyyalvidaḷ</l>
       </lg>
-      <lg n="46">
+      <lg n="46" met="mattēbhavikrīḍitaṁ">
 	<l>paraveṇṇāṭisi kaḷḷa kātarananāruṁ kāṇarāruṁ kana</l>
 	<l>lvari dikkardhare nuṅgadēṁ noṇiyarīdigdhartiyartinnarē</l>
 	<l>girigaḷbondenanātheyādenenaginnārāseyārkāvarā</l>
@@ -8309,14 +8297,14 @@
       sārathiyaṁ vārijavadanege kāpuvēṭṭu kiṟbāḷoḷamatta paradoḷamava<lb/>
       nītaḷakke laṅghisi caṇḍaśāsananintendaṁ</p>
       <pb n="253"/>
-      <lg n="50">
+      <lg n="50" met="kanda">
 	<l><note place="bottom" n="1">ka. vananara.</note> vānaranēṁ seḷevude pē</l>
 	<l>ṟāneya kaiyiḍida karbbanāṁ piḍidavaḷēṁ <note place="bottom" n="2">ka. ga. ḷaṁ.</note></l>
 	<l>nīne biḍisuveye sāyade</l>
 	<l>pō ninnaṁ ninna patige puyyalgaḷadēṁ</l>
       </lg>
       <p><label type="metrical">va.</label>enda nuḍige kaḷa <note place="bottom" n="3">ga. vaḷisi.</note> kaḷisi nakku siṁhacūḍanintendaṁ</p>
-      <lg n="51">
+      <lg n="51" met="kanda">
 	<l>vasuṣēṇanr̥pana munda</l>
 	<l>ṇṇe sunandādēviverasu ninnaya netta</l>
 	<l>rbasiva tale kāṇkeyāgire</l>
@@ -8324,7 +8312,7 @@
       </lg>
       <p><label type="metrical">va.</label>pādaradoḷḷuṭṭi kaḷavinoḷḷattaticāradarasutanaṁ <note place="bottom" n="4">ga. santa.</note> vyabhi<lb/>
       cāradoḷīgideyadentene</p>
-      <lg n="52">
+      <lg n="52" met="kanda">
 	<l>rase poluvude paraveṇṇā</l>
 	<l>ṭisidoḍe kalloydu kūḍi tandai pulmā</l>
 	<l>nasanāda caṇḍaśāsana</l>
@@ -8347,7 +8335,7 @@
 	<l>baḷayu tararasaṅkavādarantākṣaṇadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>āgaḷoḍavandu nōṭpa nōṭakar tammoḷintendar</p>
-      <lg n="55">
+      <lg n="55" met="kanda">
 	<l>iḷeyoḷage siṁhacūḍane</l>
 	<l>phaḷakāraṁ caṇḍaśāsanaṁ bagevoḍe bhū</l>
 	<l>taḷadoḷkr̥ tamma nivarati</l>
@@ -8368,14 +8356,14 @@
 	<l>yaṁ janapatiyeḍege ninna noyoppisuveṁ</l>
       </lg>
       <p><label type="metrical">va.</label>endavaṣṭambhameseye</p>
-      <lg n="58">
+      <lg n="58" met="utpalamālike">
 	<l>tāḷalayaṅgaḷoḷḷuṇidu laṅghisi kūrisi miñcinante saṁ</l>
 	<l>cāḷisi bhāvabhañjanege bhañjisi rūpaḷavaṭṭa rēkheyu</l>
 	<l>chāḷise nindu kīlisidoḍurvareyorguḍisittu sāgaraṁ</l>
 	<l>vēḷeyi <note place="bottom" n="1">ka. ga. yaṁ.</note> nurki sūsidudu toṭṭukabillavu tārakāḷigaḷ</l>
       </lg>
       <pb n="255"/>
-      <lg n="59">
+      <lg n="59" met="kanda">
 	<l>vahilatanaṁ padagatiyiṁ</l>
 	<l>bahuvike kaimāṟpa navaṟayiṁ sucaramivaṁ</l>
 	<l>bahubhañjaneyoḍḍaṇadiṁ</l>
@@ -8422,7 +8410,7 @@
       parijanamaṁ dūradoḷkaṇḍidēnendaticikitacittanuṁ vissuritavilōca<lb/>
       nanumuddagdhabhrūlatāmūlanumuttānitakarapatākanumāguttumire<lb/>
       yire</p>
-      <lg n="65">
+      <lg n="65" met="utpalamālike">
 	<l>hā lalitāṅgi hā kusumakōmaḷe hā kaḷahaṁsayāne hā</l>
 	<l>nīḷasarōjalōcane sunande nr̥pēndrana rājyalakṣmi bhū</l>
 	<l>pālana bhāgyalakṣmi vasuṣēṇana maṅgaḷalakṣmi rājacāṁ</l>
@@ -8439,14 +8427,14 @@
 	<l>piḍiduyyaṁ kaṟkideḍeyaṁ</l>
 	<l>naḍegeṭṭa baḷakke biṭṭanā nistriṁśaṁ</l>
       </lg>
-      <lg n="67">
+      <lg n="67" met="mattēbhavikrīḍitaṁ">
 	<l>ene kēḷukkida kōpavannige viyōgōdrēkaśōkaprabhaṁ</l>
 	<l>janasantāpavanurkeyaṁ peḍeye kiṅkartavyatāmūḍhanoṁ</l>
 	<pb n="257"/>
 	<l>dinisaṁ jīvitaśaṅke bhōṅkanaḷidāḷāḍuttumirdātmanā</l>
 	<l>thananāptarsacivarnijāṁśukatirōdhānāvilaṁ māḍidar</l>
       </lg>
-      <lg n="68">
+      <lg n="68" met="kanda">
 	<l>maḷayaruhada karpūrada</l>
 	<l>paḷikina paninīra kadalidaḷadiyisila ta</l>
 	<l>ṇṇaḷasada tiḷinīrgaḷa śrī</l>
@@ -8454,7 +8442,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu parāmarśitahr̥dayanāda nr̥pāḷanaṁ narmasacivariṁ<lb/>
       tendare</p>
-      <lg n="69">
+      <lg n="69" met="mattēbhavikrīḍitaṁ">
 	<l>madavadyairikuḷaṁ bhavaddujavibhāspatkhaḍgadhārānadī</l>
 	<l>nadadoḷmunna muṟuṅkaduddhataradurgaṁ ninna kōpapratā</l>
 	<l>padavajñāḷegaḷiṁ muṭuṅkade vr̥thā śōkābdhiyoḷdhīraraṁ</l>
@@ -8502,8 +8490,7 @@
       mantanenipaṁ siṁhacūḍaṅge bīḍundāṇavāda māṇikyapuramaneyēva<lb/>
       rpāgaḷ poḍeva vīravaṟeya piḍiva birudina kāḷeya suttiṟda<lb/>
       muttina taḷeya talege mundaleyāgi leṅkarkuḍuva siḍidaleya saha<lb/>
-      gamanasamutsukateyaṁ kaiviḍise kaiguḍuva kaidubarpa kaiviḍida<pb n="259"
-      />peṇḍira taṇḍada naḍuve potta ponnapariyāṇadoḷage jōḷavāṭiya<lb/>
+      gamanasamutsukateyaṁ kaiviḍise kaiguḍuva kaidubarpa kaiviḍida<pb n="259"/>peṇḍira taṇḍada naḍuve potta ponnapariyāṇadoḷage jōḷavāṭiya<lb/>
       nirvahaṇada nibbaṇakke bīrasiri potta poṅgaḷasadante taḷataḷisi tōrpa<lb/>
       pandaleyaṁ kaṇḍu nindu nōḍāgaḷ</p>
       <lg n="75">
@@ -8512,7 +8499,7 @@
 	<l>sphuritaṁ kaimige bhūtaḷakke parivēṣaṅgoṇḍu bīṟtinda bhā</l>
 	<l>smaranantirdudu siṁhacūḍana śiraṁ pombaṭṭināḷaṭṭinoḷ</l>
       </lg>
-      <lg n="76">
+      <lg n="76" met="mattēbhavikrīḍitaṁ">
 	<l>pageyaṁ kaṇḍaṭiyāsegeydu poredāḷaṅgāturaṁ muṭṭi me</l>
 	<l>ydegedāsthānadoḷārdu pārdu neravaṁ saṅgrāmadoḷ jōḷavā</l>
 	<l>ṭige keyyāmpaḷe vēḷe <note place="bottom" n="1">ga. paḷevēre.</note> pāḷivenasuṁ muyyāmpa sāmantaraṁ</l>
@@ -8521,7 +8508,7 @@
       <p><label type="metrical">va.</label>antu pottu banda vīraṁ vīrapuruṣana śirōmburuha<lb/>
       maṁ dhāriṇīpatige nivāḷisi nindu vanitāharaṇavārteyaṁ sūcisi<lb/>
       baṭiyamintendaṁ</p>
-      <lg n="77">
+      <lg n="77" met="kanda">
 	<l>tāgida palavasimaneyiṁ</l>
 	<l>bhōgambōguttumirdu khaḷanaṁ rathado 1</l>
 	<l>chēgamayanāgi muttada</l>
@@ -8539,13 +8526,13 @@
       dakkaṁ mūdaleyantirda taleyaṁ nōḍi nīḍumodavidalaṁ samuci<lb/>
       tōpacāraṁ vacanakāruṇyaprasādapradānaprasaṅgadiṁ santarjisuttu<lb/>
       mire</p>
-      <lg n="79">
+      <lg n="79" met="kanda">
 	<l>tuṭilātmadrōtrabhavaṁ</l>
 	<l>kaṭidaṁ kalisiṁhacūḍanendavayavadoṁ</l>
 	<l>dalilinde kempu mige nī</l>
 	<l>riṭivantire sūryanaparajalanidhigiḍidaṁ</l>
       </lg>
-      <lg n="80">
+      <lg n="80" met="utpalamālike">
 	<l>ādivasāntamaṁ tagedavol nr̥panalliye biṭṭu vallakī</l>
 	<l>nādeya tōḷa taḷḷadinagallu manōbhavaśastraśaykeyiṁ</l>
 	<l>pōdiruḷaṁ kaṭippi virahavyathanaṁ dviguṇīkr̥tārkaṭiṁ</l>
@@ -8566,8 +8553,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu mūvaḷasuvaḷasi bīḍaṁ biṭṭu marudivasaṁ laggeya<lb/>
       deseyadivasa sadarasidaramumaṁ jantradoḍavaṇigaḷumaṁ bhūmā<lb/>
-      namumaṁ puguva poṟamaḍuva nīrakaṇḍiya kuduregaṇḍiya teṟapu<pb n="261"
-      />gaḷumaṁ vasuṣēṇaṁ baḷasi nōḍuttuṁ, barpannamāgaḷēṟisida timi<lb/>
+      namumaṁ puguva poṟamaḍuva nīrakaṇḍiya kuduregaṇḍiya teṟapu<pb n="261"/>gaḷumaṁ vasuṣēṇaṁ baḷasi nōḍuttuṁ, barpannamāgaḷēṟisida timi<lb/>
       roḷumiṭṭa tilakadoḷaṁ, kaṭṭida deṇḍeyoḷaṁ, arcisida kottaḷa<lb/>
       doḷaṁ arcisidaṭṭaḷeyoḷaṁ, ettida patākeyoḷaṁ, suttida bēvina<lb/>
       deṇḍeyoḷaṁ seṟegeyda sakhiyoḷaṁ, poyisida gāliyoḷaṁ, nikhisida '<lb/>
@@ -8578,7 +8564,7 @@
       yaṁ pūṇisida kontadoḷaṁ, kaigeydu kaṭṭāsuramāge maseda javana<lb/>
       dāḍeyante masagida rakkasara māḍadante nōḍalaridenisida makaramukha<lb/>
       dāḍāyaggadaggaḷikeyaṁ kaṇḍu kaḍumuḷidu</p>
-      <lg n="83">
+      <lg n="83" met="mattēbhavikrīḍitaṁ">
 	<l>noṇiyannuṅgaliḷātaḷaṁ muridu mūriṭṭante durgakke ni</l>
 	<l>ccaṇi sārcundole vīrasētu naḍe sārambaddaraṁ gegge ḍeṁ</l>
 	<l>kaṇi gummaṁ paḍi <note place="bottom" n="1">ka. gōpe.</note> gōṇṭeyemba bahukōṭāyantrasāmagri tiṁ</l>
@@ -8593,8 +8579,7 @@
       baṟidāgi, bulla baḍagoṇḍiyantirāḷōriyaṟdu, kaḍugoyyalāda<lb/>
       keyyante tenemugidu, bīsaravāda rāśiyante pulimogaṅgeṭṭu<lb/>
       kaṭṭugoṇḍu taṭṭuttiṟuva kaṭṭāyada kaḍugaligaḷellamaṇmaṇi nindu<lb/>
-      mummaḷiyāge pōytu pōytu durgaminnēnendoḷagellameṟga<pb n="262"
-      />sarakugaṭṭi poragellamey guḍigaṭṭi sīreyaṁ bīsi bobbiḍākhe<lb/>
+      mummaḷiyāge pōytu pōytu durgaminnēnendoḷagellameṟga<pb n="262"/>sarakugaṭṭi poragellamey guḍigaṭṭi sīreyaṁ bīsi bobbiḍākhe<lb/>
       toṭṭane kaṇḍu</p>
       <lg n="84">
 	<l>raṇamaṇḍaladoḷḷeṟatege</l>
@@ -8635,14 +8620,14 @@
       suva māṅgaḷikada capparisuva paḍiyara nelananugūḍisuva paḍavaḷara<lb/>
       tanna bīramaṁ mannisi pogaṟte kaivārigaḷāḍambaragaḷumbamāge sunaṁ<lb/>
       deyaṁ tandu seṟeyiṭṭa maṇimāḍakke bandu</p>
-      <lg n="86">
+      <lg n="86" met="mattēbhavikrīḍitaṁ">
 	<l>ghananiścāsataraṅgitāḷakiyanagraprāntavārvindulō</l>
 	<l>canapakṣmāvaḷiyaṁ viyōgadahanappuṣṭādharacchāyeyaṁ</l>
 	<l>vinataprāṣṇasudhāṁśubimbamukhiyaṁ cīnōttarīyāvaguṁ</l>
 	<l>ṭhananirbhinnakapōlapāṇḍuruciyaṁ sārdaṁ tadurviśvaraṁ</l>
       </lg>
       <p><label type="metrical">va.</label>āgaḷ</p>
-      <lg n="87">
+      <lg n="87" met="kanda">
 	<l><note place="bottom" n="1">ī padyavu ka. pustakadalli illa.</note> bidiyemba madagajaṁ nr̥pa</l>
 	<l>sadanasarōvaradoḷeḍedu seḷetandu vanāṁ</l>
 	<l>tadoḷikkida bāḷamr̥ṇā</l>
@@ -8665,7 +8650,7 @@
 	<l>poḍeva śikhijvāleyante bāle kanaldaḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antu kanalvonalva sairisalāgide</p>
-      <lg n="90">
+      <lg n="90" met="mattēbhavikrīḍitaṁ">
 	<l>seṟesikkiṁ piḍitanda dēsigitiyaṁ bhōgōpabhōgaṅgaḷaṁ</l>
 	<l>maṟeduṁ kāṇadanātheyaṁ nuḍivavoltonnondu sampattiyiṁ</l>
 	<l>jaṟecuttirdape pāpi ninna taleyuṁ kārāgr̥hadvāradoḷ</l>
@@ -8680,7 +8665,7 @@
       <p><label type="metrical">va.</label>endu beṭṭaveṭṭane baydu biṭṭu birdidaru nuḍida sunaṁ<lb/>
       deya nuḍige caṇḍaśāsananēvaisi muḷiyade lajjeyiṁ caḷiyade matta<lb/>
       mintendaṁ</p>
-      <lg n="92">
+      <lg n="92" met="mattēbhavikrīḍitaṁ">
 	<l>keḷegeṭṭāmpageyādenāgi vasuṣēṇaṁ pōdaniṁnenna ke</l>
 	<l>yoḷadannaṁ baḷiyāseyiṁ nameyadirbēḍāgrahaṁ sattu sa</l>
 	<l>tphaḷamaṁ tōṟuva bāḷeyāgadiru pātivratyadiṁ batti bā</l>
@@ -8689,13 +8674,13 @@
       <p><label type="metrical">va.</label>embudumātaṅge mātaṁ tappinamuttaraṅguḍuttiralēkeyeṁ<lb/>
       dākeyintendaḷ</p>
       <pb n="265"/>
-      <lg n="93">
+      <lg n="93" met="utpalamālike">
 	<l>māvina kombinoḷḷalidu nartipa kōgile pattidaṇṭiniṁ</l>
 	<l>bēvina kombinoḷ nalivudē priyanirdavolipriyarge saṁ</l>
 	<l>bhāvanegeyyarē satiyarēṁ gaḍa vīrana tōḷa bāḷumaṁ</l>
 	<l>nāvida bāḷumaṁ samane pattipa sāṇiyo maddujasrajaṁ</l>
       </lg>
-      <lg n="94">
+      <lg n="94" met="kanda">
 	<l>vasuṣēṇanr̥pane kaiviḍi</l>
 	<l>dasuviṅgoḍeyaṁ citāgnigoḍeyaṁ oḍaliṁ</l>
 	<l>tesedī pātivratyada</l>
@@ -8710,7 +8695,7 @@
 	<l>ḷtoḍe sālkuṁ baṭikappudakke ṟiṇadindambhōjapatrēkṣaṇi</l>
       </lg>
       <p><label type="metrical">va.</label>endu tanniṭipanaḍare cāḷisi nuḍidu pōguttuṁ</p>
-      <lg n="96">
+      <lg n="96" met="campakamāle">
 	<l>paricita nīṁ taḷōdarige meyyaḷiyiṁ manamaṁ toḍaṅke nāṁ</l>
 	<l>tvaripadinirdu nindaṟalanāyisu tōṟisu bhītiyaṁ manaṁ</l>
 	<l>koragade matte santamiḍu gaṇḍana pambalanoyyanāgiyeṁ</l>
@@ -8748,7 +8733,7 @@
 	<l>saurabharuciyiṁ vinēyajanamukhatilakaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu nēsarmūḍaloḍaṁ munna munne mūḍirda virahaparitāpaṁ tīradeyumētaṟayoḷamātaḷōdariyanoḍambaḍisalmāṟadeyumākitavaṁ tanna kaitavadoḷ</p>
-      <lg n="2">
+      <lg n="2" met="campakamāle">
 	<l>patiyire piṅgadāse manadondaṇiyāseyinennanollaḷī</l>
 	<l>satiyivaḷaṁ maraḷḷi dapenendu besaṅguḍe caṇḍaśāsanaṁ</l>
 	<l>pratibaḷameyde keṭṭudaṭidaṁ vasuṣēṇanr̥pēndranemba saṁ</l>
@@ -8769,7 +8754,7 @@
 	<l>dudu karapallavaṁ saramanālisuvante mogaṁ malaṅgitaṁ</l>
 	<l>gadoḷerde śūnyavāgalisuvantasu pōytasitābjanētreyā</l>
       </lg>
-      <lg n="5">
+      <lg n="5" met="kanda">
 	<l>baṭiyaṭṭi bandu munnaṁ</l>
 	<l>puṭavagegoḷagādaḷendu sāvāsigaḷaṁ</l>
 	<l>kaṭipidanellaṁ taleyaṁ</l>
@@ -8788,7 +8773,7 @@
 	<l>nuridennandidenendu bandu bharadiṁ taḷpaise taḷḷāntu ta</l>
 	<l>ttaruṇīgātrada sōṅku sammanipē mūrchāpannanādaṁ khaḷaṁ</l>
       </lg>
-      <lg n="8">
+      <lg n="8" met="kanda">
 	<l>avanaṁ cāmaradaḍapada</l>
 	<l>ḍavakeya kīḷpāḷa mēḷadaṅganeyarbī</l>
 	<l>suva bijjaṇigeya maḷayaja</l>
@@ -8803,7 +8788,7 @@
 	<l>yyūḍuve dhūmasaudhagr̥hadoḷ śikhapallavarāgatalpadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>endu bāyalidu paḍeyisi basamaṟidasuvōṇiyāgi manamanaṟidu kaḷavaḷisi</p>
-      <lg n="10">
+      <lg n="10" met="mattēbhavikrīḍitaṁ">
 	<l>enaginnōlagasāleyēkidu vimānaṁ nandeyaṁ lōlalō</l>
 	<l>caneyaṁ kuḷḷirisilli kūḍe baṭisalpantaḥpurastrīyarā</l>
 	<l>ḷtanamaṁ tōṟuva leṅkaroḷnuḍiyavēṭṭidyājanambarke caṁ</l>
@@ -8819,7 +8804,7 @@
       <p><label type="metrical">va.</label>adalladeyuṁ</p>
       <p>taḍugeyanāyḍu koṇḍuṭidavaṁ sakhiyargiravēṟe bandhugaḷoḍardire mōhamaṁ biḍisuvāśritargādeḍaraṁ kaṟulṭi bī ।</p>
       <pb n="270"/>
-      <lg n="12">
+      <lg n="12" met="campakamāle">
 	<l>ḍoḍisuva ponna māṇikada bāyinamaṁ samakaṭṭuvetti baṁ</l>
 	<l>doḍe hiḍihāramāvaḷaviyaccariyādudu peṇḍavāsadoḷ</l>
       </lg>
@@ -8838,7 +8823,7 @@
 	<l>duḍivondāseyanolladeyḍe nelapittantaḥpurastrījanaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu tammoḷasandu</p>
-      <lg n="15">
+      <lg n="15" met="kanda">
 	<l>prāṇēśvaranoḷ mannaṇi</l>
 	<l>gāṇige gōsanege sūṭapāḍige nammo</l>
 	<l>lyāṇade maccaripantire</l>
@@ -8847,7 +8832,7 @@
       <p><label type="metrical">va.</label>adalladeyuṁ</p>
       <p>pramadavanaṅgaḷoḷarulatāvaḷigaṇṭege kōkiḷakke viśramisuva taṇṇuṭi kr̥takādrige kōḍuva pūgoḷakke ta ।</p>
       <pb n="271"/>
-      <lg n="16">
+      <lg n="16" met="campakamāle">
 	<l>dramaṇiyaralli kaimugiva kaileḍemāḍuva pollakeyyudaṁ</l>
 	<l>kṣamiyisiyemba bīḷkoḍuva koḷḷaravōtkaṭamāytu saṅkaṭaṁ</l>
       </lg>
@@ -8899,7 +8884,7 @@
 	<l>dīnakṣapāṇar kr̥taghnarārennindaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>anantaraṁ pārśvikagrāhakanāgi tannaṁ nemmisikoṇḍirda dayitasāmantanoḷintendaṁ</p>
-      <lg n="24">
+      <lg n="24" met="mattēbhavikrīḍitaṁ">
 	<l>iniyaḷ pōdabacikkamenniravu tārāmaṇḍalaṁ pōda lō</l>
 	<l>canamirpante sugandha pōda kaḷivūvirpante tīvirda jī</l>
 	<l>vanamellaṁ neṟepōda hoṭṭugeṟe tānirpante dainyakke bhā</l>
@@ -8934,13 +8919,13 @@
 	<l>kkarikege duḥkhitē manasisarvamasahyamenippa nītiyaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu nirvēgaparanāgi maguṭṭu bandastaṅgataprabheyante nijamaṇḍalamaṁ pokku</p>
-      <lg n="29">
+      <lg n="29" met="kanda">
 	<l>naḍunāḍa tīrthamenisa</l>
 	<l>lpaḍedindrapraṇayavemba parvatakaṭakaṁ</l>
 	<l>biḍidu nijakaṭakamaṁ tāṁ</l>
 	<l>biḍisi magaṅgittu koḍeyumaṁ paṭṭamumaṁ</l>
       </lg>
-      <lg n="30">
+      <lg n="30" met="mattēbhavikrīḍitaṁ">
 	<l>samabhāgaṁ bare hastivājisahitaṁ bhaṇḍāramaṁ parcugoṁ</l>
 	<l>ḍu magaṅgardhamanittu caityanivahōdyānakke tāṁ bandu dha</l>
 	<pb n="274"/>
@@ -8962,7 +8947,7 @@
 	<l>ggaḷipa tapamaṁ śrēyō..mumukṣusamakṣadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antānr̥pālanonde manadoḷettikoṇḍa tapadoḷeraḍuṁ parigrahamaṁ toṟadu mūruṁ guptiyoḷeṟadu nālkuṁ krōdhādigaḷanokkadduṁ samateyoḷpukku āṟuṁ kriyegaḷoḷḷiṭṭavaṭṭembaṁ bhayaṅgaḷaṁ biṭṭeṇṭuṁ madamanuḍidombattuṁ kaṣāyamaṁ kaḷedu pattuṁ dharmadoḷeṟadu pannondu guṇasthānamaṁ neṟadu negaḻda sāgāradharmamūlamāda panneraḍuṁ tapōmārgadoḷ prāyaścittaṁ modalādābhyantaratapamanācarisuttuṁ anaśanaṁ modalāda bāhyatapakke pokkeḍeyoḷ sākāra nirākāra bhēdamumappa mārgadvayamanettikoṇḍu cāndrāyaṇadoḷatandranumavamōdaradoḷavāryanuṁ ācāmlavardhanadoḷanuvardhananuṁ siṁhaniḥkrīḍitadoḷīḍitēndriyanumāgi</p>
-      <lg n="33">
+      <lg n="33" met="kanda">
 	<l>giḍigiḍijantravidene ta</l>
 	<l>nnoḍaluṁ unmīlanētramene tanna mogaṁ</l>
 	<l>guḍiyuṁ tapadiṁ kṣapiyisi</l>
@@ -8976,14 +8961,14 @@
 	<l>ralagina paṟadōvaloḷirdanantā munipaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu tapastaptaśarīranāgi nijāyuravasānadoḷondu tiṅgaḷ varaṁ marumaṇḍaladantiranatanakṣētranāgi nōntu kaḍeyoḷenna tapada phalamuṇṭappoḍānanyajanmadoḷārgamajēyanumatisubhagarūpasaundaryanumaśēṣadharāvallabhajyāyanumāgi puṭṭuvanakkendu niścayisi</p>
-      <lg n="35">
+      <lg n="35" met="kanda">
 	<l>tōṟu naṭiyisuva jōhama</l>
 	<l>nēkhisi koḷadirda jōhaduddesadiṇḍu</l>
 	<l>jāyisuvantire tapadiṁ</l>
 	<l>tāṟida tanuvaṁ nidhānadiṁ mumbiṭṭaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu muḍupi</p>
-      <lg n="36">
+      <lg n="36" met="kanda">
 	<l>kaṭṭitanārgaṁ kaḷeya</l>
 	<l>lkeṭṭane bāradavolantu negaḻdugratapaṁ</l>
 	<l>kaṭṭida puṇyada phaḷadiṁ</l>
@@ -9008,7 +8993,7 @@
 	<l>madanōnmādasukhaṅgaḷinde nalivaṁ vācapravīcāranā</l>
 	<l>tridasāmaṁ saviḷāsadoḷaṇiva rūvādaṁ <note place="bottom" n="1">ka. rūvāraṁ.</note> sahasrārajaṁ</l>
       </lg>
-      <lg n="40">
+      <lg n="40" met="kanda">
 	<l>navaratnavimānacchavi</l>
 	<l>divamaṁ bāsaṇisi dhavaḷatanuruciyiṁ vā</l>
 	<l>savacāpada maṇḍapadoḷ</l>
@@ -9021,7 +9006,7 @@
 	<l>kāḍisuvudu rāgarasadoḷamarana sabheyaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antādēvaṁ dēvalōkasukhānubhavasudhāmbudhiyoḷōlāḍuttumirdalli tanniṁ munnaṁ pratīndranāgi puṭṭirda mahābalacarāmarēndraṁ prākr̥tajanmadoḷ jambūdvīpada pūrvavidēhada sītānadiya baḍagaṇa taḍiya vatsakāvatīviṣayadoḷānandapuramanāḷva mahābaḷanemba mahīvaḷayavallabhanāgirdu</p>
-      <lg n="42">
+      <lg n="42" met="mahāsragdhare">
 	<l>rasegellaṁ śrīprabhāpālana jinara sabhānavyadivyāmbudaṁ dha</l>
 	<l>rmasudhāmbhōvarṣamaṁ māṇade kaṟeveḍeyoḷ tanna hr̥ccātakaṁ sē</l>
       </lg>
@@ -9030,7 +9015,7 @@
       <l>ṟabisi koṇḍuttuṅgabhōgāvanicaraṇatr̥pākrīḍeyiṁ pīḍeyindaṁ</l>
       <p><label type="metrical">va.</label>antu tiḷida tatvavicāraṁ saṁsāramanasāraṁmāḍe nirvēgaparanāgi</p>
       <label type="metrical">svāgata</label>
-      <lg n="43">
+      <lg n="43" met="svāgataṁ">
 	<l>ītanendu toṟadaṁ bhavadindaṁ</l>
 	<l>jātarūpadharanādanenuttuṁ</l>
 	<l>bhūtaḷaṁ nuḍiye niścalacittaṁ</l>
@@ -9043,7 +9028,7 @@
 	<l>rjaranānirjareyarjayāvatiyumantāsīteyuṁ peṇḍirā</l>
 	<l>gire tējaḥpracuraprabhaṁ dhareyanāḷvaṁ sanda sōmaprabhaṁ</l>
       </lg>
-      <lg n="45">
+      <lg n="45" met="mahāsragdhare">
 	<l>tanuvayyattondu billuddada tanu bareyalbarccisalpāṟadārgaṁ</l>
 	<l>tanibandaṁ nālvateññāsirabarisamadantēkenalnāradābhū</l>
 	<l>pana śaurāṭōpamābhūpana bhuvanajanōddhārakatyāgamābhū</l>
@@ -9075,13 +9060,13 @@
 	<l>pudiyadurōjamēke paricumbise kandana kaidoḍaṅke sū</l>
 	<l>sada kuruḷēke bēṟe pōyoṟekivaṁ kulaveṇṇe lōkadoḷ</l>
       </lg>
-      <lg n="50">
+      <lg n="50" met="mattēbhavikrīḍitaṁ">
 	<l>maganaṁ toṭṭiloḷiṭṭu tūgi nalavindaṁ jōguḷambāḍi me</l>
 	<l>lbageyiṁ muddumogaṁ tuḷuṅke parasuttuṁ nōḍi bā dēva bā</l>
 	<l>jagatīvallabha bāra māṇikave bārennāneyendetti me</l>
 	<l>ydegevannaṁ moleyūḍi tūpiyuva puṇyaṁ nōnadaḷkaḷkumē</l>
       </lg>
-      <lg n="51">
+      <lg n="51" met="kanda">
 	<l>arasana karataḷalīlā</l>
 	<l>sarōjamaṁ bēḍi kuḍadoḍīsi kuḍalmā</l>
 	<pb n="279"/>
@@ -9115,13 +9100,13 @@
 	<l>daramintīparikhēdamētendināytuttānapīnastanī</l>
       </lg>
       <pb n="280"/>
-      <lg n="56">
+      <lg n="56" met="kanda">
 	<l>nīnintu nirsimitta</l>
 	<l>glāninidāghadoḷe marugi bahudādoḍe ma</l>
 	<l>nmānasamarāḷalīlega</l>
 	<l>dēnāse sarōjakumudadaḷamukhanayanē</l>
       </lg>
-      <lg n="57">
+      <lg n="57" met="kanda">
 	<l>mr̥gamadatilakakalaṅkaṁ</l>
 	<l>mogasidudillēke niṭilamr̥gadharakhaṇḍa</l>
 	<l>kkogasugamadilladēkele</l>
@@ -9134,13 +9119,13 @@
 	<l>smaraśaramaṅgulīyamaṇiraśmigaḷiṁ gajugaṭṭavēke pī</l>
 	<l>varakucakokamēkeḷasalollavu hāramr̥ṇāḷanāḷamaṁ</l>
       </lg>
-      <lg n="59">
+      <lg n="59" met="kanda">
 	<l>bāḷe nelemolegaḷaṁ nī</l>
 	<l>nēḷisideyidēkivakke tāmummaḷadiṁ</l>
 	<l>dāḷōkavemba poḷeveḷe</l>
 	<l>vāḷegaḷikkidapuvattu muktāphalamaṁ</l>
       </lg>
-      <lg n="60">
+      <lg n="60" met="kanda">
 	<l>karapallavaśayanīyaṁ</l>
 	<l>dorekoṇḍudidembavol kapōḷagrīgē</l>
 	<l>virahavyatheyaṁ tandudu</l>
@@ -9174,14 +9159,14 @@
       </lg>
       <p><label type="metrical">va.</label>endu nuḍida keḷadiya mātu bhūtaḷādhipana cētōbhūmiyoḷ putralābhōdyōgabījāvāpamanoḍarci biccane suydu ghanaravahitahr̥dayaṁ vallabheyanintendaṁ</p>
       <pb n="282"/>
-      <lg n="65">
+      <lg n="65" met="campakamāle">
 	<l>adu sukr̥tānurūpamadu namma manōrathadante tirdi ba</l>
 	<l>rpude dorekoḷḷudakke dorekoḷḷadudakkadhikarvivēkiga</l>
 	<l>ḷbedavare dēvi māṇa manaduṁmaṟamaṁ bhavadīyadānadha</l>
 	<l>rmada sudr̥ḍhavratācaraṇavr̥ttige kūḍadudēṁ manōrathaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>adalladeyumāgaḷ</p>
-      <lg n="66">
+      <lg n="66" met="campakamāle">
 	<l>aviraḷapakṣmanētre ninagīdivasaṁ modalāgi munde saṁ</l>
 	<l>bhavisuva satpalōdayanimittamanilli barutte kaṇḍenī</l>
 	<l>bhavanada ratnamaṇḍapada śāntavibhāgadoḷirdu tattiyi</l>
@@ -9204,14 +9189,14 @@
 	<l>ḷtanulate koṅke puṣpavati lajjeya pajje toḍaṅki koṅkinoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antu nallaḷānta pallavapāṇitaḷadoḷ mandasmitapallavaracandanarasābhyukṣaṇamaṁ munnamāgine balikke</p>
-      <lg n="69">
+      <lg n="69" met="kanda">
 	<l>anurāgarasaṁ tāmbū</l>
 	<l>lanibaddharasakke kuḍe sudhārasapariṣē</l>
 	<l>canamaṁ sutajanmaśrī</l>
 	<l>vanitege sēsikkuvantirikkidanarasaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu kaṇḍu śubhanimittakke r̥tusamayame nidarśanavendu santasadinirpinamācaturakalabhāṣiṇi caturthadinadoḷ maṅgaḷamajjanapavitrībhūtalatikeyuṁ dhavaḷaprāsādanadimullāsavilāseyumāgi pālgaḍala tereyoḷage muluṅgi negeda candrakaḷālakṣmi śāradanīradaṁ padamanēruvante sejjeyubbalipa davaḷāramanēṟi nijavallabhana sūṟgevandu suratasukhayāminīvirāmasamayadoḷ</p>
-      <lg n="70">
+      <lg n="70" met="mattēbhavikrīḍitaṁ">
 	<l>kaḷaśaṁ kannaḍi bāsigaṁ tiḷigoḷaṁ siṁhāsanaṁ cāmaraṁ</l>
 	<l>kaḷabhaṁ pūrṇasudhāṁśu kēsari gavēndraṁ bhānu ratnākaraṁ</l>
 	<l>beḷegeytoḷḷoḍe lakṣmi ratnatatiyendoppirduvaṁ sīte kaṁ</l>
@@ -9233,13 +9218,13 @@
 	<l>ttridaśēndraṁ vasuṣēṇabhūbhujacaraṁ sītāmbikāgarbhadoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antu nelasida garbhāvatāradoḷ</p>
-      <lg n="73">
+      <lg n="73" met="kanda">
 	<l>ā dēviya baḍanaḍuvino</l>
 	<l>ḷāda rasāyanada sēveyantire vaḷiyēṁ</l>
 	<l>pōdatto keṭṭa nāṭiṟa</l>
 	<l>sādantire madhyadēśamēṁ tīvidudo</l>
       </lg>
-      <lg n="74">
+      <lg n="74" met="kanda">
 	<l>lalaneya bāseya karpēṁ</l>
 	<l>gelevandudo viṣṇu garbhadoḷḷelasaloḍaṁ</l>
 	<l>moleyemba javaḷigoḍega</l>
@@ -9265,7 +9250,7 @@
 	<l>baḷedudu keyya seḷḷugurgaḷante latāṅgiya kuntaḷōtkaraṁ</l>
       </lg>
       <p><label type="metrical">va.</label>asantōṣavardhanāvasaradoḷ</p>
-      <lg n="78">
+      <lg n="78" met="mattēbhavikrīḍitaṁ">
 	<l>sutalābhānubhavakke vallabharataprēmānubhōgakke ta</l>
 	<l>tpratipatnidvayamēkamembinegamantarvatniyāgirdu ga</l>
 	<l>rbhatanūjaṁ poṟamaṭṭanendu nalivannaṁ dhātri munnaṁ jayā</l>
@@ -9280,14 +9265,14 @@
       </lg>
       <p><label type="metrical">va.</label>alliṁmunna māsthānamaṇṭapadoḷiṭisida śaṅkuvinoḷamiṭṭa gaḷigevaṭṭaloḷaṁ śubhamuhūrtamane pāṟtumirda gaṇakagaṇanirūpaṇapradatta mukhāmbhōjaṁ sōmaprabhamahārājanahamahamikāyātaśuddhāntagr̥hamahattarīnikaravijñāpanadoḷaṁ pramōdapramuṣṭaprauḍhavāranārīnijabhujāpahr̥tapārihāryadoḷamaṟadu putramukhadarśanōtsukahr̥dayanavahitaśubhamuhūrtanalliṁ taḷardu rakṣābhiracitaratnabahaḷīprāntapradēśamuṁ siddārthadivyadhūpadhūmadhūsaritamukhadvārābhirāmamuṁ, añjanavilikhitakhaḍgadharapuruṣōbhayabhittibhāgamuṁ, musalahalārpitadvārōpakaṇṭhamuṁ, ratnakaṇṭhījanajinīyamānamaṅgaḷaśaiśikāsaṅgītamukharamumappariṣṭabhavanamaṁ tatsamayasamucitasahāyasamētaṁ pokku mandākṣabhāvasandhānitahastapallavāntaritavadanavanaruheyāda vallabhege mandahāsamandākinīplavanābhiṣavaṇamaṁ māḍuttuṁ nōḍuvāgaḷ</p>
       <pb n="286"/>
-      <lg n="80">
+      <lg n="80" met="kanda">
 	<l>tyaktākhiladōṣaṁ su</l>
 	<l>vyaktāṅgaṁ tāya sōṅkiloḷḷitakāyaṁ</l>
 	<l>śuktikeya sōgeyoḷ nava</l>
 	<l>muktāphaladante toḷagutirdaṁ tanayaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>antu meṟuva bālakana vadanāravindadoḷātmāvalōkaddirēphavābālyarasamakarandadiṁ taṇidu cētōmarāḷaṁ snēhalīleyiṁ nalidu nirvartitajātakarmavidhānanāgi daśamadinadoḷarbhakaṅge nirbharaprabhāvibhāsiyappudaṟiṁ suprabhanuṁ, dōrvaḷadoḷ sarvatōbhadranappuduṟiṁ balabhadranuṁ, lōkāvalōkābhirāmanappudaṟiṁ rāmanemba nvarthanāmaṅgaḷaniṭṭutsavada paramasīmeyindamire</p>
-      <lg n="81">
+      <lg n="81" met="campakamāle">
 	<l>osageya mēle mattosage pokkuṟu percina mēle percu saṁ</l>
 	<l>tasikeya mēle santasike maṅgaḷacārada mēle maṅgaḷaṁ</l>
 	<l>pasarisuvantiragraje tanūbhavanaṁ paḍedutsavānakaṁ</l>
@@ -9326,7 +9311,7 @@
 	<l>biḷiya kariyāliyantu</l>
 	<l>jjaḷisire lōkakke tāme lōcanamādar</l>
       </lg>
-      <lg n="87">
+      <lg n="87" met="kanda">
 	<l>aṅgaṇada pārijātada</l>
 	<l>muṅguḍigaḷa tandetāya nagegaṇṇaḷa pa</l>
 	<l>rvaṁ gaḷene rāmakr̥ṣṇara</l>
@@ -9345,13 +9330,13 @@
 	<l>śaḷamāytintu kumārarurvigavataṁsībhāvadindoppidar</l>
       </lg>
       <pb n="288"/>
-      <lg n="90">
+      <lg n="90" met="kanda">
 	<l>airāvatamu manañjana</l>
 	<l>vāraṇamumanaḍḍamikkidantire balanuṁ</l>
 	<l>nārāyaṇanuṁ jagamaṁ</l>
 	<l>kūrisidar kāya baladoḷaṁ baṇṇadoḷaṁ</l>
       </lg>
-      <lg n="91">
+      <lg n="91" met="kanda">
 	<l>jaguneya kaḍaloḷtārā</l>
 	<l>mr̥gadharamaṇḍalada kānti mārpoḷedavolē</l>
 	<l>nugibagimāṭṭavo peṇḍira</l>
@@ -9363,7 +9348,7 @@
 	<l>lgaḍardāyuḥparimāṇamāge caturāsyaṁ mānavākāradiṁ</l>
 	<l>kaḍedantirpudu gaṇḍagaṇḍa himavatkulanīlādriyaṁ</l>
       </lg>
-      <lg n="93">
+      <lg n="93" met="mattēbhavikrīḍitaṁ">
 	<l>naḷinākṣaṅge kumārarājyamadhināthaṁ tande sōmaprabhaṁ</l>
 	<l>gaḷavaṭṭuttu vidagdharājyamadhirājyaśrīyanāḷpaṁ jaga</l>
 	<l>jjaḷajārkaṁ kavitānaṭīnaṭanaśailūṣaṁ jayaśrīvadhū</l>
@@ -9380,7 +9365,7 @@
     <div type="āśvāsaṁ" n="13">
       <pb n="289"/>
       <p>trayōdaśāśvāsaṁ</p>
-      <lg n="1">
+      <lg n="1" met="kanda">
 	<l>śrīrāmaṁ halahastasa</l>
 	<l>rōruhanavanatanr̥pāladambhōḷiprā</l>
 	<l>kāraṁ nītinadīnada</l>
@@ -9399,7 +9384,7 @@
 	<l>desegeṭṭātana śōkadiṁ baḷasi bandāsuprabhaṁ kaṇḍu bō</l>
 	<l>dhise sōmaprabharalli dīkṣe naḍedāḷvaṁ munde <note place="bottom" n="1">ka gīrvāṇaṁ.</note> nirvāṇamaṁ</l>
       </lg>
-      <lg n="4">
+      <lg n="4" met="kanda">
 	<l>ī katheyaninte kēḷena</l>
 	<l>nākulavendāke pēḻgoḍenagaḷavaḍeyi ;</l>
 	<l>nnā kathanavendu madanapa</l>
@@ -9424,7 +9409,7 @@
 	<l>hasamūhaṁ pugisendu manduramanembaṁ daityanirdanna su</l>
 	<l>ṭṭisi tōrpātana boṭṭu sōṅkuvareguṁ bēguṁ pratāpāgniyiṁ॥ 7</l>
       </lg>
-      <lg n="8">
+      <lg n="8" met="kanda">
 	<l>mēruvina haḷigaḷēṁ bhaṁ</l>
 	<l>ḍārakkennāṇi vajradhāregaḷeṇṭaṁ</l>
 	<l>kārisi salisadoḍendu ba</l>
@@ -9452,7 +9437,7 @@
 	<l>danavanalakṣmigāda sutanaṁ madhuvendu vasantarājanaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>ātrilōkapratāpamārtaṇḍamaṇḍaḷikamakuṭamāṇikyaśōṇāṁśupaṭalapallavōpamaharipīṭhaparisaraprāntapradēśaṁ bhīmabāhudaṇḍōtpātaśumbhatparilatāśākhāyamāna śrīkavakradāḍhākaraniśitāṁśurūkṣarākṣasāṅgarakṣakaparītaṁ prasūnamañjarīpuñjāvanamrakandarpakalpalatābhirāmanirnimēṣayōṣājanahastakisalayacamarajānīkapavanaparinaṭatkandalīkuṇḍalāgrakuntaḷaṁ svāṅgamr̥gamadāmōdavibhramabhramarījhaṅkāraparītakinnarakanyakāṣṭrīyagēyamāna vīravitaraṇaviḷāsaprabandhaṁ jaṅgamamērugiriśr̥ṅgasātmateyanumbāhānnāḷanaḷāhaḷavyākuḷīkr̥tayāmasāmajasōmarājāṅgaṇa kēkarāvalōkanakāntakaumudīvibhramōpātrasiddavidyādharagandharvanāyakamuhurmukuḷitakarakamalapaṇḍamānavadānadvārapālavētradaṇḍāgratiṣṭhōṣṭakriyāpratarjitasēvāsamayābhirāmayātadiśādhināthayūthanoḍōlagaṅgoṭṭirdāprastāvadoḷ</p>
-      <lg n="12">
+      <lg n="12" met="mattēbhavikrīḍitaṁ">
 	<l>dyunadītōyakanatkamaṇḍalukaraṁ yajñōpavītāṁśupā</l>
 	<l>vanapakṣaṁ daśanacchavissuritavakkāmbhōjanuddūtabhū</l>
 	<l>tinimagnaṁ gaganādhvadindiḍidu bandāsthānamaṁ pokkana</l>
@@ -9460,7 +9445,7 @@
       </lg>
       <pb n="292"/>
       <p><label type="metrical">va.</label>antu pugaloḍaṁ parihr̥takēsarīsamāsananuṁ pratyōdapītavapuḥśalākanumānamaurīṭāgrabhāganuṁ saṅghaṭitakarakisalayanumāgi tannuniparivr̥ḍhananarthyapādyapurassaramuccāsanadoḷirisi tānuṁ nīcāsanadoḷirdu baṭiyaṁ kṣēmakuśalasambhāṣaṇānantaraṁ</p>
-      <lg n="13">
+      <lg n="13" met="kanda">
 	<l>emma purākr̥tapuṇyame</l>
 	<l>nimmaṁ tare bandirāvakāryanimittaṁ</l>
 	<l>kemmane sambhavisugumē</l>
@@ -9480,20 +9465,20 @@
 	<l>binamurkindurki dakkundalevarivarivuttirdapardānavēndrā</l>
       </lg>
       <p><label type="metrical">va.</label>ādoḍaṁ</p>
-      <lg n="16">
+      <lg n="16" met="kanda">
 	<l>karikaṁ dvijaroḷḷeñcaṁ</l>
 	<l>parajātiyoḷāge taleya nūṟuvaravari</l>
 	<l>rvaroḷaṁ kr̥ṣṇana kāydu</l>
 	<l>rvaramuridapudomme nilladavanalagoṟeyoḷ</l>
       </lg>
-      <lg n="17">
+      <lg n="17" met="utpalamālike">
 	<l>dānavamāri dānavakuḷāntakanuddhatacakri siṁhaneṁ</l>
 	<l>dāneya kālge peṇḍeyada pāpeyanikkidanātanendu ka</l>
 	<pb n="293"/>
 	<l>ṭṭāneyumantuṭilla sari dikkariyoḷḷirigindu ninna pā</l>
 	<l>dānatamāgadē muḷidu nīnadanēṟaloḍaṁ jagatrayaṁ</l>
       </lg>
-      <lg n="18">
+      <lg n="18" met="mattēbhavikrīḍitaṁ">
 	<l>dhareyaṁ mucci musuṅki koḷḷa tamadoḍḍiṁ kāyamaṁ candrabhā</l>
 	<l>skarariṁ kaṇṇaḷanabjibhaṅgatatiyiṁ karṇaṅgaḷaṁ tārabhū</l>
 	<l>dharadiṁ koḷgaḷanantakāniḷanagurviṁ mēghamaṁ kūḍe kaṁ</l>
@@ -9552,7 +9537,7 @@
 	<l>ḷḷirisi baṭiya nimmondeṭṭaraṁ nammadonde</l>
 	<l>ṭṭaravu posatadendinditta cittaisi bandir</l>
       </lg>
-      <lg n="25">
+      <lg n="25" met="utpalamālike">
 	<l>kṣēmadinirdirē kuśalamē munimāḷege santamē graha</l>
 	<l>stōmada vartanakke sukhamē surakōṭige kalpabhūruhā</l>
 	<l>rāmaphalōdayakke niravagrahamē nijakāmadhēnuvuṁ</l>
@@ -9573,25 +9558,25 @@
 	<l>svīkārapratighātakaṁ kadaḍe tāneyittu lōkaṁ nirā</l>
 	<l>lōkaṁ markaṭahastadustuṭitavallīmālikāvastheyaṁ</l>
       </lg>
-      <lg n="28">
+      <lg n="28" met="kanda">
 	<l>bēḍaṁ taruśākhākhaga</l>
 	<l>nīḍamanaḷḷiyidu dōṇṭiyiṁ kedaruvavo</l>
 	<l>lyūḍe nijatējadindaṁ</l>
 	<l>gūḍāḍisutirpanamaralōkamanasuraṁ</l>
       </lg>
-      <lg n="29">
+      <lg n="29" met="kanda">
 	<l>huta munidu keṭṭu pōdudu</l>
 	<l>kitavāharaṇaṅgaḷinde tapamadhyayana</l>
 	<l>pratiyuṁ smr̥tiyuṁ smr̥tigaṁ</l>
 	<l>skr̥tigaḷ gaṇṭāduvamaramunimaṇḍaladoḷ</l>
       </lg>
-      <lg n="30">
+      <lg n="30" met="kanda">
 	<l>aravarisade madhumadadiṁ</l>
 	<l>suratāsakkeya kucaṅgaḷentante nirā</l>
 	<l>varaṇaṅgaḷāgi parivuvu</l>
 	<l>karapīḍanadindamagrahāracayaṅgaḷ</l>
       </lg>
-      <lg n="31">
+      <lg n="31" met="kanda">
 	<l>gurulaghugaṇanaṁ keṭṭudu</l>
 	<l>piridādudu varṇasaṅkaraṁ dānavaniṁ</l>
 	<l>doreyādudu bhūvalayaṁ</l>
@@ -9603,7 +9588,7 @@
 	<l>nada praśameyappudendati</l>
 	<l>mudadindabhyudayamāge parasalbandeṁ</l>
       </lg>
-      <lg n="33">
+      <lg n="33" met="kanda">
 	<l>kāraṇapuruṣariravanī</l>
 	<l>bhāradhurandharategugraśātravakulasaṁ</l>
 	<pb n="297"/>
@@ -9656,7 +9641,7 @@
 	<l>sārcidudiṁ nimage sakalamaṅgaḷavijayaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>endamōghavacanadiṁ parasi matta maśēṣakāryaparyāptigaḷoḷamavahitacittarumapramattarumappudendāmunīndranaṁ bilōpēndrar poḍemaṭṭu kaḷipe poḍevaṭṭa seṇḍinante gaganakkogedanannegaṁ madhukaiṭabhaṁ kaḷisida dūtaṁ bandu bāgiloḷirdudaṁ dauvārikaparijñātaṁ kañcuki bandu binnavisaloḍamalliṁ taḷardu pariṣanmaṇḍapakke bandu suprabhaṁ sōmaprabhanr̥pēndrapādapadmāntikadoḷ padmanābhasamanvitaparijanaparītanavasaraṅgoṭṭu dūtanaṁ barisi kāṇisaloḍamātaṁ kaṇḍu vinayavinamitōttamāṅganāgi samucitāsanadoḷḷuḷḷirdintendaṁ</p>
-      <lg n="41">
+      <lg n="41" met="campakamāle">
 	<l>abhijanavatsalaṁ nr̥paśirōmaṇipīṭhapadāmbujaṁ bala</l>
 	<l>tribhuvanacakravarti khacarōragakinnaragēyamānadoḷ</l>
 	<l>vibhavadoḷindrasannibhakulōddharaṇaṁ madhukaiṭabhaṁ bhava</l>
@@ -9671,7 +9656,7 @@
 	<l>lagavendaṅkutamitta nāgaḷaduvaṁ kaikoṇḍu nimmalligā</l>
 	<l>jagadēkaprabhu pakkasārigiduvēḷvaṁ takkudenduṭṭidaṁ</l>
       </lg>
-      <lg n="43">
+      <lg n="43" met="campakamāle">
 	<l>kuḍuvudu bēlpudaṁ kaḍidukoḷḷadu vakrateyalladuḷḷudaṁ</l>
 	<l>nuḍivudu lēsanuddhavipa pollameyaṁ maṟevēkavākyado</l>
 	<l>ḷnaḍevudu hānivr̥ddhiyoḷabhēdakanappudu bhōgyavastu baṁ</l>
@@ -9690,8 +9675,7 @@
 	<l>ṟida dānaṁ mantrigaḷḷide nuḍivara mātu nimmōjeyiṁ me</l>
 	<l>ccidavāmātīrke nimmāḷvana manadoḷagirdaṅkuṭaṁ māḍalakkuṁ</l>
       </lg>
-      <p><label type="metrical">va.</label>endu baṭikke lēkhamuṁ pārvadamanabhajjana gāhayantirelōdisidadeyuṁ śōdhisadeyumannegamātanaṁ bīḍiṅge kaḷupiyonda<pb n="300"
-      />
+      <p><label type="metrical">va.</label>endu baṭikke lēkhamuṁ pārvadamanabhajjana gāhayantirelōdisidadeyuṁ śōdhisadeyumannegamātanaṁ bīḍiṅge kaḷupiyonda<pb n="300"/>
       mukundana vacanadiṁ kanakapātraprahitatāmbūlapraśastahastanāda sandhi vigrahiya keyyaṁ nūṅkuttu mātanintendaṁ</p>
       <lg n="46">
 	<l>nittarisade cakrige be</l>
@@ -9699,7 +9683,7 @@
 	<l>potta pōgaṇḍugeyade</l>
 	<l>satta mahībhujaranāranāraṁ pōlpar</l>
       </lg>
-      <lg n="47">
+      <lg n="47" met="utpalamālike">
 	<l>maccaradāyamaṁ maṟedu kaidugaḷaṁ toṟeduṭṭu toṭṭa pe</l>
 	<l>ṇmaccamoḍambaḍaṁ paḍeya maileya naccaneyante sūlamaṁ</l>
 	<l>baccisi pottu gūḍiḍuva gubbigaḷantire bāgilalli pu</l>
@@ -9739,14 +9723,14 @@
 	<l>nīṟirisadittu caranaṁ</l>
 	<l>bīḷkoḍe kr̥ṣṇaṁ baṭikka māhalahastaṁ</l>
       </lg>
-      <lg n="53">
+      <lg n="53" met="kanda">
 	<l>sahajanmanuttaraṅgē</l>
 	<l>ḷu hastināpādayuddhamadu baḷavaddi</l>
 	<l>grahavembavolasamaraṇā</l>
 	<l>grahaṇake beḷagāda tātanaṁ bagegoḷisal</l>
       </lg>
       <p><label type="metrical">va.</label>āsabhāsanadindameddu</p>
-      <lg n="54">
+      <lg n="54" met="mattēbhavikrīḍitaṁ">
 	<l>vigatāntarvalajaṁ vyapētapr̥thukaṁ ninnambaraṅgaṁ nira</l>
 	<l>svagavākṣaṁ vyapasambhratapratiravaṁ niḥkīramāmantraśā</l>
 	<l>lege bāhājayanāṭyaśālegadhirājyaśrīvadhūsūcyaśā</l>
@@ -9768,7 +9752,7 @@
 	<l>gantidu nirvāṇavendu taṟupalguvaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>embudumābhadrabaḷanintendaṁ</p>
-      <lg n="57">
+      <lg n="57" met="mahāsragdhare">
 	<l>sadanaṁ ṣāḍguṇyapuṇyakkavadhi caturupāyakke pañcāṅgamantra</l>
 	<l>kkudayaṁ śaktitrayakkunnati caturupadhāśuddhigaḷgarthisityā</l>
 	<l>bhyudayaṁ siddhitrayaṅgaḷgenisidudu bhavanmārgamēṁ muktigaḷ ni</l>
@@ -9847,13 +9831,13 @@
 	<l>dosadittaṁ nijavidyeyaṁ musalikr̥ṣṇargākhagādhīśvaraṁ</l>
       </lg>
       <p><label type="metrical">va.</label>endu baṭiyanintendaṁ</p>
-      <lg n="68">
+      <lg n="68" met="kanda">
 	<l>rakkasanoḷiruva kāydina</l>
 	<l>takkaṁ negapalte dēva kaṇḍeṁ nimmaṁ</l>
 	<l>rakkasara jōhavēṟida</l>
 	<l>pekkaṇadindindu pōdanāmaṇicūḍaṁ</l>
       </lg>
-      <lg n="69">
+      <lg n="69" met="kanda">
 	<l>madanapatākeyidaṁ kē</l>
 	<l>ḷvudumendaḷ citralatege manadoḷmunna</l>
 	<l>ṭṭida sōmaprabhanāgaḷe</l>
@@ -9908,7 +9892,7 @@
 	<l>dānaḍedu baruttirdare</l>
 	<l>mānumbuṟpar teṟade dinapatigidiraṁ</l>
       </lg>
-      <lg n="77">
+      <lg n="77" met="kanda">
 	<l>endoḍe kōpānaḷaniṁ</l>
 	<l>bendaralantāsyamarale taledūguttuṁ</l>
 	<l>mandasmitamuṁ smaśru</l>
@@ -9949,14 +9933,14 @@
 	<l>ḷvaleviḍikoṭṭidhige nīne māṟilida taleyaṁ</l>
       </lg>
       <p><label type="metrical">va.</label>ene mattōrvaṁ</p>
-      <lg n="83">
+      <lg n="83" met="kanda">
 	<l>orasi bisuṭappenariyaṁ</l>
 	<l>karavāḷindanna besasu besasennaṁ saṁ</l>
 	<l>garadoḷenagidare sōmana</l>
 	<l>taruvaligaḷḷiḷiya kariya narakīṭaṅgaḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antu masagi vīrālāpakōlāhalavanuttambhitahastakaṅkaṇajhaṅkāraṁ munne jhaṅkisi baṭikke madhukaiṭabhanintendaṁ</p>
-      <lg n="84">
+      <lg n="84" met="kanda">
 	<l>puluviṅge kuppe varamēṁ</l>
 	<l>trilōkamondāgi bandu tāguvoḍakkuṁ</l>
 	<l>muḷisuṁ mūdaleyumidēṁ</l>
@@ -9984,7 +9968,7 @@
 	<l>ṭṭuvu diggāhaṅgaḷeṟva madhukaiṭabhanā</l>
       </lg>
       <p><label type="metrical">va.</label>adaṁ kaṇḍu keladoḷ barpa mantrimahattararoḷāda gujugujiyaṁ kivigivigēḷdu divijaddhipaṁ pāvakarṇakana magaṅgintendaṁ</p>
-      <lg n="88">
+      <lg n="88" met="mattēbhavikrīḍitaṁ">
 	<l>idu dal digvijayaṁ raṇājiradoḷārānuṁ bharaṅgeydu tā</l>
 	<l>gidaparbeṭṭudeyābalaṁ vidhubalaṁ tārābalaṁ nōḍa bē</l>
 	<l>ḍida bēḷambamanantakaṅgamenagaṁ tīrdembudēṁ vakrameṁ</l>
@@ -9998,7 +9982,7 @@
 	<l>ṭṭaruṇaṁ vēḷvaisalicchaisidaninahayamaṁ matta mottambadiṁ bi</l>
 	<l>ṭṭareyuṁ mallādoḍoḍḍesidudu kedaṟu pakṣāntarāḷaṁ marāḷaṁ॥89</l>
       </lg>
-      <lg n="90">
+      <lg n="90" met="kanda">
 	<l>biḍuveḍege poḍaviyeydadu</l>
 	<l>naḍeveḍegaiydadu diśātalaṁ śastrāstraṁ</l>
 	<l>biḍuveḍegeydadu cakkane</l>
@@ -10012,8 +9996,7 @@
 	<l>ḍade tūgalpāltumembantire muramathanaṁ nōḍidaṁ tanna mudbaṁ</l>
       </lg>
       <pb n="311"/>
-      <p><label type="metrical">va.</label>āgaḷ vimānayānavāhanapāḷīkētanātapatracamarajakadam-<lb break="no"
-      />bada bambal turugaluṁ tamatamage meṟeye tintiṇigoṇḍu</p>
+      <p><label type="metrical">va.</label>āgaḷ vimānayānavāhanapāḷīkētanātapatracamarajakadam-<lb break="no"/>bada bambal turugaluṁ tamatamage meṟeye tintiṇigoṇḍu</p>
       <lg n="92">
 	<l>inacandrādigaḷīkṣisalpaḍeyarāsaṅgrāmamaṁ chatrakē</l>
 	<l>tanasandōhada sandhiyaṁ bagedu nōḍuttirpinaṁ bānoḷe</l>
@@ -10074,7 +10057,7 @@
 	<l>dolisuttirpinamormodavana jakkandōḷadoḍḍede mu</l>
 	<l>mmaṭeyappantidirēyi taḷḷuvu rathānīkaṁ rathānīkadoḷ</l>
       </lg>
-      <lg n="6">
+      <lg n="6" met="campakamāle">
 	<l>śaradoḷe taṭṭugaṭṭidudu dikkaṭavambina handarikkidaṁ</l>
 	<l>barataḷavembinaṁ tulugi bīḷkoḍeyaccalagambu tāgi ta</l>
 	<l>ḻurivurimālegiccu valegāṇisidattu nabhasthaḷaṁ jitō</l>
@@ -10097,7 +10080,7 @@
       naḍedu banda vīrajaḷappananubhayabalada naḍuve nīḍi biṭṭikke raviya<lb/>
       pāydu tanna balamaṁ bennikkikoṇḍu nindāgaḷ</p>
       <pb n="314"/>
-      <lg n="7">
+      <lg n="7" met="mattēbhavikrīḍitaṁ">
 	<l>naradēvāsurakōṭi kōṭitejadiṁ jīyembinaṁ kaṇṇa kē</l>
 	<l>suriyuṁ purvina taḷta karbogeyumugrēbhapratāpakke mu</l>
 	<l>ppurigūḍuttire vairisainyamuditāmbhōrāśimadhyakke mu</l>
@@ -10126,7 +10109,7 @@
       nitumardhanāriya baladantiraḍaṅgiyuṁ vr̥ddhana baladantiraṭidupōgi<lb/>
       yuṁ haraḍeya baladantiradavalanodavipuvantumalladeyuṁ</p>
       <pb n="315"/>
-      <lg n="8">
+      <lg n="8" met="campakamāle">
 	<l>poḍavi kaḍaṅgi ninduguḷu doḍḍida citrada bhittiyaṁ siḍi</l>
 	<l>ltoḍedudu suṭṭuretti paḍe poydudu nañjinaghāḷiyembinaṁ</l>
 	<l>paḍaliḍe kr̥ṣṇanondu gajadiṁ nijavāhini kaṇḍu dānavaṁ</l>
@@ -10179,7 +10162,7 @@
       </lg>
       <p><label type="metrical">va.</label>antu negedu ninda rajanīcaracakriya niśācarakhēcara<lb/>
       bhūcara camūcakraṁ cakradharāgrajaṅgākramisi kaviyaloḍaṁ</p>
-      <lg n="14">
+      <lg n="14" met="mattēbhavikrīḍitaṁ">
 	<l>iṟiyalloṅguva daityahaṁsatati paṭṭampāytu nārāyaṇaṁ</l>
 	<l>beḷagāguttire nōḷpavardanujarājaṁ darpadāvānalaṁ</l>
 	<l>baḻadōruttire mēredappi rudhirasrōtassinīsaṅkulaṁ</l>
@@ -10222,14 +10205,14 @@
       dhareyuṁ diktaṭamuṁ viyatpaṭalamuṁ dhārākarōtpātadiṁ<lb/>
       tiriguttirpenegaṁ tirippi madhu kōpāṭōpadindiṭṭoḍu ।</p>
       <pb n="318"/>
-      <lg n="19">
+      <lg n="19" met="mattēbhavikrīḍitaṁ">
 	<l>ddharacakraṁ balavandu nīlagiriyaṁ pūrvādrigettirda bhā</l>
 	<l>skaranantirdudu dēva sīṁ besasenuttuṁ kr̥ṣṇanaṁsāgradoḷ</l>
       </lg>
       <p><label type="metrical">va.</label>antātrikhaṇḍamaṇḍaḷādhipatiya rājyalakṣmi cakravartiprabhāva<lb/>
       maṁ tandu tanagōlagisida ratnapātradante balada bhujadoḷ taḷataḷi<lb/>
       sutirda cakraratnamaṁ kaḷedukoṇḍu</p>
-      <lg n="20">
+      <lg n="20" met="campakamāle">
 	<l>anilapathakke pāyi tale pōpina kōvaracakradante ti</l>
 	<l>ṭṭane tiridurvarātaḷake bīḻcinegaṁ tegediṭṭaniṭṭaḷaṁ</l>
 	<l>munidoḍe bhaṭṭaguttana kaṭāradavol neṟe tanna kayduta</l>
@@ -10346,7 +10329,7 @@
 	<l>dade pogaṭuttu moldagalalāgide matte maruḷu pokkaḷā</l>
 	<l>madanapatāke citralategūḍi jinēndrasabhāntarāḷamaṁ</l>
       </lg>
-      <lg n="33">
+      <lg n="33" met="mattēbhavikrīḍitaṁ">
 	<l>avadhijñānadinindranīśvarana dharmaśrīvihārakke saṁ</l>
 	<l>bhavamuṇṭendaṟideṭṭu kaimugididaṁ vijñāpanaṅgeydaniṁ</l>
 	<l>duvaraṁ kandida dharmamaṁ beḷagi dharmādarśamaṁ puṇyadiṁ</l>
@@ -10375,13 +10358,13 @@
 	<l>ḍaḷamaṁ nuṇṇisuvarsamastar̥tugaḷtantamma sompaṁ puduṁ</l>
 	<l>goḷikuṁ sasyasamr̥ddhiyiṁ meṟevudōranturvarāmaṇḍalaṁ</l>
       </lg>
-      <lg n="37">
+      <lg n="37" met="campakamāle">
 	<l>manadanurāgamatyadhikamappudu sarvajanakke vairamaṁ</l>
 	<l>neneyade jīvarāśi keḷegoḷḷudu bhāsuradharmacakrasū</l>
 	<l>ryana kiraṇakke mārmalevutirpudu maṅgaḷavastujālamaṁ</l>
 	<l>tanatanagāntu barpudamarījanamājinarājayātreyoḷ</l>
       </lg>
-      <lg n="38">
+      <lg n="38" met="mattēbhavikrīḍitaṁ">
 	<l>anukūlāniḷanoyyanoyyanaleguṁ dēvēndrarōrōrvaraṁ</l>
 	<l>danigeydarbarevēṭṭu kollaṇigeyoḷ dhātrīsudhāvarṣaṇa</l>
 	<l>svanitaṁ divyaninādameṇṇiseyoḷaṁ kaigaṇṇuguṁ tīrthanā</l>
@@ -10435,13 +10418,13 @@
 	<l>sirameṇṭumberasondulakkeyereḍuṁ lakkaṅgaḷāśrāvakar</l>
 	<l>paramaśrāvakiyarcatuḥpramitalakṣaṁ dēvanāsthānadoḷ</l>
       </lg>
-      <lg n="46">
+      <lg n="46" met="kanda">
 	<l>saṅkhyātatiryagādiya</l>
 	<l>saṅkhyātaṁ dēvadēviyara kōpadoḷe</l>
 	<l>illaṁ khyātaṁ dvādaśagaṇa</l>
 	<l>saṅkhyānamidinituverasu dharmavihāraṁ</l>
       </lg>
-      <lg n="47">
+      <lg n="47" met="mattēbhavikrīḍitaṁ">
 	<l>harinīlōpaḷabaddhasiddhasabhe jīmūtōtkarambōdhasā</l>
 	<l>garadēhaprabheyuṁ prabhāvaḷeyamuṁ vidyudviḷaspūrjadu</l>
 	<l>spuritaṁ divyaninādavāgubhayavarṣaṅgunde saptārdhava</l>
@@ -10459,16 +10442,15 @@
       cāracāruparaṅgaḷpodalvaṭṭeyuṁ podaḷvaḍeda saddharmapīyūṣama<lb/>
       hāpravāhaṁ vaṅgamaṇḍaladoḷ taraṅgaṅgoṇḍu kaḷiṅgamaṇḍaladoḷ<lb/>
       maḍugaṭṭi nindu mahārāṣṭramaṇḍaladoḷaṭṭumbarivaridu maḷaya<lb/>
-      maṇḍaladoḷ vēḷegoṇḍu nelasi gujjaramaṇḍaladoḷojjarambaridu<pb n="325"
-      />marumaṇḍaḷadoḷ paṟepuvaḍedu danujamanujatiryakṣamājamaṁ sukr̥ta<lb/>
+      maṇḍaladoḷ vēḷegoṇḍu nelasi gujjaramaṇḍaladoḷojjarambaridu<pb n="325"/>marumaṇḍaḷadoḷ paṟepuvaḍedu danujamanujatiryakṣamājamaṁ sukr̥ta<lb/>
       bhājanaṁmāḍi permegāśīrmavādudu.</p>
-      <lg n="48">
+      <lg n="48" met="utpalamālike">
 	<l>ā duritēbhasiṁhana sabhāvaḷayaṁ baṟakeydu dattu sa</l>
 	<l>mmēdhamanādirājasagarādi vinirmita caityamāḷikā</l>
 	<l>pādamanāttaviṁśatijinēndra samādhividhānasaukhyasa</l>
 	<l>mmaidadinirda siddha padavījagatipratibaddhabhēdamaṁ</l>
       </lg>
-      <lg n="49">
+      <lg n="49" met="mattēbhavikrīḍitaṁ">
 	<l>nele kālgoḷḷavaghātisaṅkularathāṅgaṁ pōytu muṁ ghātika</l>
 	<l>ṟale bhavyākṣikaroppaḷābdavaraluṁ saṅkōcavāguttira</l>
 	<l>nnelegoṇḍoppire śāntadivyapariṣajyōtistavāḍambaraṁ</l>
@@ -10482,7 +10464,7 @@
 	<l>dyōgisidadomme pratimā</l>
 	<l>yōgade sindano munīndravr̥ndārādhyaṁ</l>
       </lg>
-      <lg n="51">
+      <lg n="51" met="mattēbhavikrīḍitaṁ">
 	<l>paramajñānanidhānadīśvaranoḷāyurnāmagōtraṅgaḷaṁ</l>
 	<l>sarikaṇḍirda mahānubhāvarige kāyōtsargadindāyisā</l>
 	<l>siradainūrvarapāstakarmaranituṁ gōtrādisuttirda maṁ</l>
@@ -10491,8 +10473,7 @@
       <p><label type="metrical">va.</label>antu pūrvābhimukhanāgi nindu nelasida samādhiniṣṭhe<lb/>
       yoḷ prathamasūkṣmakriyāpratipāditamappa śukladhyānamanappu keydu<lb/>
       karmalāghavaparipācanaśaktiyiṁ paramaudārikadēhatriguṇabāhula<lb/>
-      dinantarmūhūrtadoḷ viśvaviṣṭapavistāritadaṇḍakavāṭapratarapūraṇa<pb n="326"
-      />vemba samucchayatacatuṣṭayamananukramadineydisi tattadupasaṁhr̥tivyu<lb/>
+      dinantarmūhūrtadoḷ viśvaviṣṭapavistāritadaṇḍakavāṭapratarapūraṇa<pb n="326"/>vemba samucchayatacatuṣṭayamananukramadineydisi tattadupasaṁhr̥tivyu<lb/>
       tkramadiṁ pūrvaśarīrapramāṇadoḷ nelasi baṭiyamuṭida ghātigaḷaṁ<lb/>
       sthitikarmakke sakka sarimāḍi gupta manōvākkāyayōgadinayōgikē<lb/>
       vaḷiguṇasthānamanaḷaṅkarisi tr̥tīyaśukladhyānadinasūkṣmakāyasthitiyoḷ<lb/>
@@ -10529,13 +10510,13 @@
 	<l>ṭṭada nele viṣṭapādhipana nēvuradante..celpuve</l>
 	<l>ttudu pavanatrayōdaradoḷirdoḍe śuddhasusiddhabhūtaḷaṁ</l>
       </lg>
-      <lg n="56">
+      <lg n="56" met="kanda">
 	<l>paramapavitraṁ śāśvata</l>
 	<l>marujamanindriyavarudramakṣayamajaraṁ</l>
 	<l>nirupadravamadacalama</l>
 	<l>svaramapunarbhavamanantamamr̥tanivāsaṁ</l>
       </lg>
-      <lg n="57">
+      <lg n="57" met="kanda">
 	<l>niravayamanalli paramaṁ</l>
 	<l>caramaśarīraṁ pramāṇamēnānuṅguṁ</l>
 	<l>dire jīvaghanībhūtaṁ</l>
@@ -10555,7 +10536,7 @@
 	<l>rcanamuṁ māṅgalyasaṅgītakamumesevinaṁ bhaktiyiṁ bhāvanēndra</l>
 	<l>rdanujēndrarjyōtirindrarpratigatatr̥partanarbandarākalpajēndrar</l>
       </lg>
-      <lg n="60">
+      <lg n="60" met="campakamāle">
 	<l>madanana mantradēvateyaraḍḍaṇavoḍḍidudemba vaḍḍeyiṁ</l>
 	<l>kedaruva sausavaṁ taḷiva lāje toḍarcuva tōraṇaṅgaḷe</l>
 	<l>ttida guḍi potta kannaḍi negappida poṅgaḷasaṅgaḷoppe baṁ</l>
@@ -10592,7 +10573,7 @@
 	<l>parivēṣṭisidavoleseda</l>
 	<l>ḷurakārmukalakṣmi śaradadaḍakilmugilaṁ</l>
       </lg>
-      <lg n="66">
+      <lg n="66" met="kanda">
 	<l>magamagisuvagarudhūpada</l>
 	<l>pogeya kavalpaḷḷiyendu miḷḷisuvaḷimā</l>
 	<l>legaḷaṁ sōvade muccal</l>
@@ -10631,7 +10612,7 @@
       saudharmēndraṁ niṭilataṭaghaṭitakarakamalakuṭmaḷanuṁ jayajayōttā<lb/>
       ritamukharavamukhamaṇḍaḷanumāgi</p>
       <pb n="330"/>
-      <lg n="70">
+      <lg n="70" met="campakamāle">
 	<l>madanananikki gella pariniṣṭamaṇāyati taḷta ghātiyaṁ</l>
 	<l>bedaṟu subōdhamaṁ beḷagidunnati lōkamanuydu ruṇḍu tē</l>
 	<l>gida javanaṁ javaṅgeḍisi nityanivāsamanāḷda śaktiyo</l>
@@ -10658,7 +10639,7 @@
 	<l>taradoḷīge vinēyasantatige samyagdarśanajñānasa</l>
 	<l>ccaritaśrēyavanuttarōttarasukhaśrīyaṁ jagacchrēyamaṁ</l>
       </lg>
-      <lg n="74">
+      <lg n="74" met="mattēbhavikrīḍitaṁ">
 	<l>suravr̥ndārakavr̥ndanantajinapaśrīpañcakalyāṇabhā</l>
 	<l>smarapūjāvidhiyaṁ negaṭṭi baṭiyaṁ vākpūjeyaṁ matte bi</l>
 	<l>ttarisal tāṁ kavibhāḷalōcana viśēṣākhyānadiṁ tirdidaṁ</l>
@@ -10677,7 +10658,7 @@
 	<l>tparatege bēṟi paṇḍitaranaḷḷuṟi kēḷada nōḍadāseva</l>
 	<l>ṭṭiradasahāyanilte sukaḷānvayadoḷḷi vibhāḷalōcanaṁ</l>
       </lg>
-      <lg n="77">
+      <lg n="77" met="kanda">
 	<l>rannaṁ vaiyākaraṇaṁ</l>
 	<l>jannaṁ mēṇ kavigaḷoḷage vaiyākaraṇaṁ</l>
 	<l>honnana sahāyakavi mēṇ</l>
@@ -10726,7 +10707,7 @@
 	<l>rakadoḷāḍisidaṁ pratiṣṭheyananantaśrīpurāṇakke ka</l>
 	<l>maikulāmbhōruhabhānu jannamarasaṁ sāhityaratnākaraṁ</l>
       </lg>
-      <lg n="85">
+      <lg n="85" met="mattēbhavikrīḍitaṁ">
 	<l>narasiṁhaṁ magadhādirāyalayakālaṁ bhāḷavistārakaṁ</l>
 	<l>sthirarājyōdbhavalakṣmiyinde sukhamirkācandratāraṁ jinē</l>
 	<l>śvaradharmaṁ trijagadvinēyakhaḷakarmadhyāntamaṁ tūḷḷi bhā</l>

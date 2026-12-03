@@ -1,6 +1,4 @@
->[saṁciya honnamma viracita
-hadibadeya dharma
-sāṁgatya]
+[saṁciya honnamma viracita hadibadeya dharma sāṁgatya]
 
 [modalaneya saṁdhi]
 
@@ -314,9 +312,8 @@ honnammanusurda kabbadoḷu
 unnativaḍedogedudu pīṭhikāsaṁdhi
 sannutaguṇasaṁbaṁdhi // HaDha.1.62
 
-
-
 ---------------------------------------------------------------------
+
 [eraḍaneya saṁdhi]
 
 maṁgaḷaguṇagaṇanidhige nirmalanigu
@@ -579,9 +576,8 @@ honnammanusurda kabbadoḷu
 mannaṇevaḍedudoṁdara muṁdaṇa saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.2.52
 
-
-
 ---------------------------------------------------------------------
+
 [mūraneya saṁdhi]
 
 śrībhūminīḷānāthaniganupama
@@ -839,9 +835,8 @@ honnammanusurda kabbadoḷu
 mannaṇevaḍedesedudu mūraneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.3.51
 
-
-
 ---------------------------------------------------------------------
+
 [nālkaneya saṁdhi]
 
 naṁdana mōhada naṁdana sanaka sa
@@ -1099,9 +1094,8 @@ honnammanusurda kabbadoḷu
 unnativaḍedogedudu nālkaneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.4.51
 
-
-
 ---------------------------------------------------------------------
+
 [aidaneya saṁdhi]
 
 amardugaḍeva samayadoḷalli neredi
@@ -1354,9 +1348,8 @@ honnammanusurda kabbadoḷu
 unnativaḍedoppidudaidaneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.5.50
 
-
-
 ---------------------------------------------------------------------
+
 [āraneya saṁdhi]
 
 āvanigiḷeyumāgasamumaḷategoḷu
@@ -1614,9 +1607,8 @@ honnammanusurda kabbadoḷu
 unnativaḍedoppidudāraneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.6.51
 
-
-
 ---------------------------------------------------------------------
+
 [ēḷaneya saṁdhi]
 
 vaṁdāru janake vāṁchita phalagaḷanīva
@@ -1869,9 +1861,8 @@ honnammanusurda kabbadoḷu
 mannaṇevaḍedoppidudēḷaneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.7.50
 
-
-
 ---------------------------------------------------------------------
+
 [eṁṭaneya saṁdhi]
 
 āvaniccheyoḷavatarisidudādiyo
@@ -2129,9 +2120,8 @@ honnammanusurda kabbadoḷu
 unnativaḍedoppidudeṁṭaneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.8.51
 
-
-
 ---------------------------------------------------------------------
+
 [oṁbattaneya saṁdhi]
 
 āvanāṇatiyūḷiga karmayōga ma
@@ -2159,15 +2149,16 @@ dēvalōkavanēridavaru
 dēvaroḍane tāvumaḷivareṁbudanu gī
 tāvacanadoḷu tiḷivudu // HaDha.9.5
 
-adeṁtene:. 
+adeṁtene:
 
 [ślōka]
 ābrahmabhuvanāllōkāḥ
 punarāvartinō ’rjuna
 māmupētya tu kauṁtēya
 punarjanma na vidyatē
+bhagavadgītā : adhyāya 8, ślōka 16
 
-bhagavadgītā : adhyāya 8, ślōka 16parahiṁseyesagade paradhanakaḷupade
+parahiṁseyesagade paradhanakaḷupade
 parapuraṣaṁgāsevaḍade
 siriyarasana pādasēvegaidavarā
 paramapadavanu sēruvaru // HaDha.9.6
@@ -2217,19 +2208,21 @@ nēhābhikrama nāśōssti
 pratyavāyō na vidyatē
 svalpamapyasya dharmasya
 trāyatē mahatō bhayāt‌
+bhagavadgītā : adhyāya 2, ślōka 40
 
-bhagavadgītā : adhyāya 2, ślōka 40īyesakadoḷire śūdrarādoḍamā
+īyesakadoḷire śūdrarādoḍamā
 strīyarādoḍamēnavaru
 ā yōgigaḷaḍaruva paragatige tā
 vāyāsavilladēruvaru // HaDha.9.15
 
-iṁtappudakkaṁ gītāvacanaṁ :. 
+iṁtappudakkaṁ gītāvacanaṁ :
 
 [ślō||]
 strīyōvaiśyāstathā śūdrā
 strēspiyāṁti parāṁgatim
+bhagavadgītā : adhyāya 9, ślōka 32
 
-bhagavadgītā : adhyāya 9, ślōka 32śuciyāgire dēvategaḷu salahuvaru
+śuciyāgire dēvategaḷu salahuvaru
 śuciyanu pitr̥gaḷōvuvaru
 śucigaṁjuvuvu prēta bhūtagaḷadariṁda
 śuciyappudella vēḷeyoḷu // HaDha.9.16
@@ -2340,10 +2333,12 @@ paramō nirmatsarāṇāṁ satāṁ
 vēdyaṁ vāstavamatra vastu
 śivadaṁ tāpatrayōnmūlanaṁ
 
-śrī bhāgavatē prathamaskaṁdē, prathamōdhyāyēśrīmadbhāgavatē mahāmunikr̥tē
+śrī bhāgavatē prathamaskaṁdē, prathamōdhyāyē
+
+śrīmadbhāgavatē mahāmunikr̥tē
 kiṁ vā parairīśvaraḥ
 sadyō hr̥dyavarudhyatētra
-kr̥tibhiḥ śuśrūṣubhistat‌kṣaṇāt‌
+kr̥tibhiḥ śuśrūṣubhistat‌kṣaṇāt‌ // HaDha.9
 
 vēdavyāsanaṇuganā śukamuni
 yādaradiṁdanugaida
@@ -2361,15 +2356,17 @@ sarvakilbiṣanāśanaṁ
 viśiṣṭaṁ sa‍rvaśāstrēbhyaḥ
 puruṣārthōpapādakaṁ
 
-śrī viṣṇu purāṇē ṣaṣṭhē aṁśē caramē adhyāyēyatrādau bhagarvā carācara
+śrī viṣṇu purāṇē ṣaṣṭhē aṁśē caramē adhyāyē
+
+yatrādau bhagarvā carācara
 gururmadhyē tathāṁtē ca saḥ
 brahmajñānamayōcyutōkhilaṁ
-jaganmadhyāṁta sargaprabhuḥ
+jaganmadhyāṁta sargaprabhuḥ // HaDha.9
 
 tacchr̥ṇvanpuruṣaḥ pavitra
 paramaṁ bhaktyā phaṭhandhārayan‌
 prāpnōtyastinatatsama
-strībhuvanēṣvēkāṁtasiddhirhariḥ
+strībhuvanēṣvēkāṁtasiddhirhariḥ // HaDha.9
 
 idanu śrī viṣṇupurāṇaveṁbaru ma
 ttidariṁda pāpa parivudu
@@ -2381,18 +2378,19 @@ rādi madhyāṁtadoḷihanu
 ī divya viṣṇupurāṇava kēḷuva
 rā dēvanaḍiya sēruvaru // HaDha.9.40
 
-[ślō||]
+[ ślō||]
 rāmāyaṇamidaṁ kr̥tsnaṁ
 śr̥ṇvataḥ paṭhatassadā
 prīyatē satataṁ rāma
 ssahiviṣṇussanātanaḥ
-
 pāpānyapi cayaḥ kr̥tvā
 ahanyahani mānavaḥ
 paṭhatyēkapiślōkaṁ
 pāpātsaparimucyatē
 
-śrī madrāmāyaṇē yuddhakāṁḍē caramassargēī rāmāyaṇavellavaneḍeviḍa
+śrī madrāmāyaṇē yuddhakāṁḍē caramassargē
+
+ī rāmāyaṇavellavaneḍeviḍa
 dāraidu tiḷidōduvaranu
 śrīrāmacaṁdranolidu salahuvanādi
 nārāyaṇanavanaise // HaDha.9.41
@@ -2407,13 +2405,14 @@ kārṣṇaṁ vēdamimaṁ sarvaṁ
 śr̥ṇuyādyassamāhitaḥ
 brahmahatyā kr̥taṁ pāpaṁ
 tat‌kṣaṇādēva naśyati
-
 ahnā yadēnaḥ kurutē
 iṁdriyairmanasā girā
 mahābhāratamākhyāya
 sarvapāpaiḥ pramucyatē
 
-śrī mahābhāratē svargārōhaṇa parvaṇi caramē adhyāyēvēdavyāsanolidu pēḷida posa
+śrī mahābhāratē svargārōhaṇa parvaṇi caramē adhyāyē
+
+vēdavyāsanolidu pēḷida posa
 vēdavenipa bhāratavanu
 ōdida mātradoḷaḷivuvu brahmaha
 tyādi mahāpātakagaḷu // HaDha.9.43
@@ -2453,7 +2452,7 @@ pārvaru paduḷadoḷirke
 orvarorvaroḷoḍaverege daṁpatigaḷu
 sarvaru saukhyadoḷirke // HaDha.9.50
 
-‌śrīvēdamārga pratiṣṭhāpanācārya
+śrīvēdamārga pratiṣṭhāpanācārya
 nā vaiṣṇavadharmamūrti
 āvanubhaya vēdāṁtācāryaneṁ
 bī vidhadēḷgevettihanu // HaDha.9.51
@@ -2508,6 +2507,5 @@ honnammanusurda kabbadoḷu
 mannaṇevaḍedoppitoṁbattaneya saṁdhi
 sannuta guṇasaṁbaṁdhi // HaDha.9.61
 
-
-
-hadibadeya dharma saṁpūrṇaṁ
+hadibadeya dharma
+saṁpūrṇaṁ
